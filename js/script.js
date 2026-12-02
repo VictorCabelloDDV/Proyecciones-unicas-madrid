@@ -309,6 +309,90 @@ if (moviesGrid) {
 const moviePage = document.querySelector(".movie-page");
 let currentMovieTitle = "";
 
+function setupSynopsisToggle(synopsisEl) {
+    if (!synopsisEl) return;
+
+    const synopsisBlock = synopsisEl.closest(".synopsis-block");
+    if (!synopsisBlock) return;
+
+    let toggleBtn = synopsisBlock.querySelector(".synopsis-toggle-btn");
+    if (!toggleBtn) {
+        toggleBtn = document.createElement("button");
+        toggleBtn.type = "button";
+        toggleBtn.className = "synopsis-toggle-btn";
+        toggleBtn.setAttribute("aria-expanded", "false");
+        toggleBtn.textContent = "Leer sinopsis completa";
+        synopsisBlock.appendChild(toggleBtn);
+    }
+
+    const evaluateOverflow = () => {
+        if (synopsisEl.classList.contains("is-expanded")) {
+            synopsisEl.classList.remove("is-clamped");
+            synopsisEl.style.maxHeight = `${synopsisEl.scrollHeight}px`;
+            toggleBtn.classList.add("is-visible");
+            toggleBtn.textContent = "Leer menos";
+            toggleBtn.setAttribute("aria-expanded", "true");
+            return;
+        }
+
+        // Medimos primero sin recorte ni degradado para no provocar flash en textos cortos
+        synopsisEl.style.maxHeight = "";
+        synopsisEl.classList.remove("is-clamped");
+        const fullHeight = synopsisEl.scrollHeight;
+
+        synopsisEl.classList.add("is-clamped");
+        const clampedHeight = synopsisEl.clientHeight;
+        const hasOverflow = fullHeight > clampedHeight + 2;
+
+        if (hasOverflow) {
+            toggleBtn.classList.add("is-visible");
+            toggleBtn.textContent = "Leer sinopsis completa";
+            toggleBtn.setAttribute("aria-expanded", "false");
+        } else {
+            synopsisEl.classList.remove("is-clamped");
+            toggleBtn.classList.remove("is-visible");
+            toggleBtn.setAttribute("aria-expanded", "false");
+        }
+    };
+
+    toggleBtn.onclick = () => {
+        const isCurrentlyExpanded = synopsisEl.classList.contains("is-expanded");
+
+        if (isCurrentlyExpanded) {
+            // Fijamos la altura actual exacta antes de encoger para que la transición sea inmediata
+            synopsisEl.style.maxHeight = `${synopsisEl.scrollHeight}px`;
+            synopsisEl.offsetHeight; // fuerza el recálculo del navegador
+
+            synopsisEl.classList.remove("is-expanded");
+            synopsisEl.classList.add("is-clamped");
+            synopsisEl.style.maxHeight = "";
+
+            toggleBtn.textContent = "Leer sinopsis completa";
+            toggleBtn.setAttribute("aria-expanded", "false");
+        } else {
+            // Fijamos la altura plegada actual antes de expandir para que anime suave hacia abajo
+            synopsisEl.style.maxHeight = `${synopsisEl.clientHeight}px`;
+            synopsisEl.offsetHeight; // fuerza el recálculo del navegador
+
+            synopsisEl.classList.remove("is-clamped");
+            synopsisEl.classList.add("is-expanded");
+            synopsisEl.style.maxHeight = `${synopsisEl.scrollHeight}px`;
+
+            toggleBtn.textContent = "Leer menos";
+            toggleBtn.setAttribute("aria-expanded", "true");
+        }
+    };
+
+    evaluateOverflow();
+
+    if (!synopsisEl.dataset.resizeBound) {
+        synopsisEl.dataset.resizeBound = "true";
+        window.addEventListener("resize", () => {
+            evaluateOverflow();
+        });
+    }
+}
+
 if (moviePage) {
 
     const params = new URLSearchParams(window.location.search);
@@ -373,6 +457,7 @@ if (moviePage) {
 
 
         synopsis.textContent = movie.synopsis;
+        setupSynopsisToggle(synopsis);
 
         const now = new Date().getTime();
         const futureScreeningsOnly = movie.screenings.filter(s => getDateTime(s) >= now);
