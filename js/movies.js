@@ -9478,13 +9478,13 @@ const movies = [
             "Cine clásico",
             "Cine-concierto"
         ],
-        "synopsis": "mk2 y Café Kino celebran el Centenario de Metrópolis con la proyección en 35 mm y la música electrónica en directo de Morales. Basada en la novela de Thea von Harbou, cuenta la historia de una ciudad, la ciudad del futuro, donde la máquina es dios. Los obreros, criados de la máquina, viven en una ciudad subterránea, sostenidos en su resignación por una joven pura, enamorada del hijo de su patrón que les presenta como su futuro liberador. Metrópolis es sin duda la obra maestra del expresionismo alemán. La música original, tocada en directo, ha sido creada para la ocasión por el pianista y compositor de música electrónica Morales: tan vibrante como juguetona, con sonidos sintéticos, experimentales y aroma a dreampop.",
+        "synopsis": "Basada en la novela de Thea von Harbou, cuenta la historia de una ciudad del futuro donde la máquina es dios. Los obreros, criados de la máquina, viven en una ciudad subterránea, sostenidos en su resignación por una joven pura, enamorada del hijo de su patrón, a quien les presenta como su futuro liberador.\n\nObra maestra del expresionismo alemán, esta sesión cuenta con música original tocada en directo y creada para la ocasión por el pianista y compositor de música electrónica Morales: una propuesta vibrante y juguetona, con sonidos sintéticos, experimentales y aroma a dreampop.",
         "screenings": [
             {
                 "cinema": "mk2 Cine Paz",
                 "date": "2027-02-06",
                 "time": "20:00",
-                "version": "35mm con música electrónica en directo"
+                "version": "Centenario de Metrópolis (mk2 y Café Kino): proyección en 35mm con música electrónica en directo de Morales"
             }
         ]
     },
@@ -13318,13 +13318,13 @@ const movies = [
             "Bélico",
             "Histórico"
         ],
-        "synopsis": "Barcelona, julio de 1936. María, una joven monja que huye de su convento tras el estallido de la guerra, se refugia en un burdel y acaba unida a un grupo de milicianas anarquistas de Mujeres Libres, con las que marcha al frente de Aragón. Allí descubrirán que tienen que librar dos batallas: contra el enemigo y contra sus propios compañeros, que pretenden devolverlas a la retaguardia. La sesión se completa con la proyección de los cortometrajes documentales 'Reportaje del Movimiento Revolucionario en Barcelona' (Santos Mateo, 1936) y 'La mujer y la guerra' (Mauricio A. Sollin, 1938), sobre la participación femenina y los primeros días del conflicto. Duración total de la sesión 158'.",
+        "synopsis": "Barcelona, julio de 1936. María, una joven monja que huye de su convento tras el estallido de la guerra, se refugia en un burdel y acaba unida a un grupo de milicianas anarquistas de Mujeres Libres, con las que marcha al frente de Aragón. Allí descubrirán que tienen que librar dos batallas: contra el enemigo y contra sus propios compañeros, que pretenden devolverlas a la retaguardia.",
         "screenings": [
             {
                 "cinema": "Cine Doré",
                 "date": "2026-12-27",
                 "time": "17:30",
-                "version": "Sesión acompañada del cortometraje: La mujer y la guerra (Mauricio A. Sollin, 1938, DCP, B/N, 11'). Reportaje sobre el papel jugado por la mujer durante la república y la guerra civil, no solo por aquellas que tuvieron cargos de responsabilidad, sino también por las que lucharon en el frente y desde la retaguardia, sustituyendo estas últimas en trabajos considerados hasta entonces masculinos, a los desplazados al frente. Duración total de la sesión: 136'"
+                "version": "Sesión acompañada del cortometraje:\n\nLa mujer y la guerra (Mauricio A. Sollin, 1938, DCP, B/N, 11'): reportaje sobre el papel jugado por la mujer durante la República y la Guerra Civil, no solo por aquellas que tuvieron cargos de responsabilidad, sino también por las que lucharon en el frente y desde la retaguardia, sustituyendo estas últimas en trabajos considerados hasta entonces masculinos a los desplazados al frente.\n\nDuración total de la sesión: 136'"
             }
         ]
     },
@@ -14816,7 +14816,7 @@ const movies = [
             "Drama",
             "Documental"
         ],
-        "synopsis": "Documental animado sobre la matanza de refugiados palestinos en Sabra y Chatila (Líbano) en 1982. Una noche, en un bar, un viejo amigo le cuenta a Folman una pesadilla recurrente en la que le persiguen siempre 26 perros. Los dos hombres llegan a la conclusión de que la pesadilla tiene que ver con una misión que realizaron para el ejército israelí durante la primera guerra con el Líbano a principios de los años ochenta. A Folman le sorprende el hecho de no recordar nada de ese periodo de su vida. Intrigado, decide hablar con viejos amigos y antiguos compañeros dispersados por el mundo entero. Necesita saber la verdad acerca de esa etapa y de sí mismo. Poco a poco sus recuerdos reaparecen bajo la forma de imágenes surrealistas.",
+        "synopsis": "Documental animado sobre la matanza de refugiados palestinos en Sabra y Chatila (Líbano) en 1982. Una noche, en un bar, un viejo amigo le cuenta a Folman una pesadilla recurrente en la que le persiguen siempre 26 perros.\n\nLos dos hombres llegan a la conclusión de que la pesadilla tiene que ver con una misión que realizaron para el ejército israelí durante la primera guerra con el Líbano a principios de los años ochenta. A Folman le sorprende el hecho de no recordar nada de ese periodo de su vida.\n\nIntrigado, decide hablar con viejos amigos y antiguos compañeros dispersados por el mundo entero. Necesita saber la verdad acerca de esa etapa y de sí mismo. Poco a poco sus recuerdos reaparecen bajo la forma de imágenes surrealistas.",
         "screenings": [
             {
                 "cinema": "Cines Embajadores",
@@ -15375,7 +15375,7 @@ const movies = [
         "genres": [
             "Documental"
         ],
-        "synopsis": "Tras cinco años de producción, esta es la película más extensa jamás realizada sobre este artista revolucionario. Con el testimonio de primera mano del propio artista en vísperas de su misteriosa desaparición, esta película revela a Caravaggio como nunca antes. Con una muestra de sus obras maestras y testimonios de destacados expertos de todo el mundo, Caravaggio sumerge al público en las narrativas ocultas de la vida del artista, desentrañando las pistas incrustadas en su increíble arte. Las obras maestras de Caravaggio son algunas de las más reconocibles al instante. Nadie más utiliza su característica combinación de luz dramática, naturalismo intenso y figuras audaces e impactantes. Sus asombrosas pinturas han cautivado al público durante siglos. Pero existe un misterio más profundo, uno que aún nos invita a explorar. ¿Qué revelan estas obras maestras sobre el hombre tras el pincel? Las intrigantes autorrepresentaciones en sus obras, a veces disimuladas, a veces a plena vista, ofrecen una ventana excepcional a su psique y sus luchas personales. Acompáñenos a desentrañar la historia de una de las figuras más brillantes, complejas y controvertidas de la historia.",
+        "synopsis": "Tras cinco años de producción, esta es la película más extensa jamás realizada sobre este artista revolucionario. Con el testimonio de primera mano del propio artista en vísperas de su misteriosa desaparición, esta película revela a Caravaggio como nunca antes. Con una muestra de sus obras maestras y testimonios de destacados expertos de todo el mundo, Caravaggio sumerge al público en las narrativas ocultas de la vida del artista, desentrañando las pistas incrustadas en su increíble arte.\n\nLas obras maestras de Caravaggio son algunas de las más reconocibles al instante. Nadie más utiliza su característica combinación de luz dramática, naturalismo intenso y figuras audaces e impactantes. Sus asombrosas pinturas han cautivado al público durante siglos.\n\nPero existe un misterio más profundo, uno que aún nos invita a explorar. ¿Qué revelan estas obras maestras sobre el hombre tras el pincel? Las intrigantes autorrepresentaciones en sus obras, a veces disimuladas, a veces a plena vista, ofrecen una ventana excepcional a su psique y sus luchas personales. Acompáñenos a desentrañar la historia de una de las figuras más brillantes, complejas y controvertidas de la historia.",
         "screenings": [
             {
                 "cinema": "Cines Conde Duque",
@@ -16057,12 +16057,13 @@ const movies = [
             "Ciencia ficción",
             "Acción"
         ],
-        "synopsis": "En la pequeña localidad de Perfection, Nevada, algo está a punto de surgir del subsuelo con ganas de devorarlo todo. Los pocos habitantes del pueblo pelearán con uñas y dientes en una de las mejores y más divertidas monster movies de los 80/90 (se estrenó en pleno cambio de década), con la inolvidable pareja de colegas formada por Kevin Bacon y Fred Ward al frente del reparto.\n\nLa proyección se acompañará del cortometraje “Cara de Cona” (2026), presentado por el director Guillermo de Oliveira.",
+        "synopsis": "En la pequeña localidad de Perfection, Nevada, algo está a punto de surgir del subsuelo con ganas de devorarlo todo. Los pocos habitantes del pueblo pelearán con uñas y dientes en una de las mejores y más divertidas monster movies de los 80/90 (se estrenó en pleno cambio de década), con la inolvidable pareja de colegas formada por Kevin Bacon y Fred Ward al frente del reparto.",
         "screenings": [
             {
                 "cinema": "mk2 Cine Paz",
                 "date": "2027-01-30",
-                "time": "22:00"
+                "time": "22:00",
+                "version": "La proyección se acompañará del cortometraje “Cara de Cona” (2026), presentado por el director Guillermo de Oliveira"
             }
         ]
     },
@@ -16086,12 +16087,13 @@ const movies = [
             "Drama",
             "Misterio"
         ],
-        "synopsis": "Yoshimi Matsubara, una mujer recién divorciada, lucha para obtener la custodia legal de su hija de cinco años. Su exmarido no está dispuesto a facilitarle las cosas y saca a relucir su pasado de alucinaciones y tratamiento psiquiátrico. Madre e hija se mudan juntas a un pequeño apartamento, oscuro, triste y mohoso. La pequeña Ikuko comienza a ir a su nueva escuela y Yoshimi ha encontrado un nuevo trabajo. Pero la persistente presencia de agua sucia en el nuevo edificio parece el heraldo de los peores presagios. Agua sucia en el ascensor, en el techo del apartamento, bajo la puerta de uno de los pisos.... Además de la misteriosa presencia de una mochila roja que había pertenecido a una niña que desapareció dos años antes. Aunque Yoshimi lucha desesperadamente para encontrar en su interior fuerzas pensando en Ikuko, su terror va en aumento a medida que se acerca al descubrimiento de la conexión entre todos estos sucesos; y no está nada preparada para la verdad que le depara el futuro.\n\nLa proyección se acompañará del cortometraje “Tinieblas” (2025), presentado por el co-director (junto a Carlos Moriana) Raúl Cerezo.",
+        "synopsis": "Yoshimi Matsubara, una mujer recién divorciada, lucha para obtener la custodia legal de su hija de cinco años. Su exmarido no está dispuesto a facilitarle las cosas y saca a relucir su pasado de alucinaciones y tratamiento psiquiátrico. Madre e hija se mudan juntas a un pequeño apartamento, oscuro, triste y mohoso.\n\nLa pequeña Ikuko comienza a ir a su nueva escuela y Yoshimi ha encontrado un nuevo trabajo. Pero la persistente presencia de agua sucia en el nuevo edificio parece el heraldo de los peores presagios. Agua sucia en el ascensor, en el techo del apartamento, bajo la puerta de uno de los pisos.... Además de la misteriosa presencia de una mochila roja que había pertenecido a una niña que desapareció dos años antes.\n\nAunque Yoshimi lucha desesperadamente para encontrar en su interior fuerzas pensando en Ikuko, su terror va en aumento a medida que se acerca al descubrimiento de la conexión entre todos estos sucesos; y no está nada preparada para la verdad que le depara el futuro.",
         "screenings": [
             {
                 "cinema": "mk2 Cine Paz",
                 "date": "2027-02-27",
-                "time": "22:00"
+                "time": "22:00",
+                "version": "La proyección se acompañará del cortometraje “Tinieblas” (2025), presentado por el co-director (junto a Carlos Moriana) Raúl Cerezo"
             }
         ]
     },
@@ -16115,12 +16117,13 @@ const movies = [
             "Acción",
             "Aventuras"
         ],
-        "synopsis": "Cada cinco años se abre una puerta entre dos dimensiones. En una dimensión existe el universo y la vida; en la otra, un elemento antagónico, una energía de oscuridad y destrucción. Cada cinco años el universo busca un héroe capaz de enfrentarse a este mal. En el siglo XXIII, un ex-soldado reconvertido en taxista en Nueva York, Korben Dallas, se ve envuelto sin pretenderlo en una peligrosa misión cuando una misteriosa mujer cae literalmente en su taxi, convirtiéndose en la clave para salvar a la humanidad. \n \n La proyección se acompañará del cortometraje “Nas ondas do tempo” (Adrián Porima, 2025), en colaboración con Curtas Festival do Imaxinario.",
+        "synopsis": "Cada cinco años se abre una puerta entre dos dimensiones. En una dimensión existe el universo y la vida; en la otra, un elemento antagónico, una energía de oscuridad y destrucción. Cada cinco años el universo busca un héroe capaz de enfrentarse a este mal.\n\nEn el siglo XXIII, un ex-soldado reconvertido en taxista en Nueva York, Korben Dallas, se ve envuelto sin pretenderlo en una peligrosa misión cuando una misteriosa mujer cae literalmente en su taxi, convirtiéndose en la clave para salvar a la humanidad.",
         "screenings": [
             {
                 "cinema": "mk2 Cine Paz",
                 "date": "2027-03-13",
-                "time": "22:00"
+                "time": "22:00",
+                "version": "La proyección se acompañará del cortometraje “Nas ondas do tempo” (Adrián Porima, 2025), en colaboración con Curtas Festival do Imaxinario"
             }
         ]
     },
@@ -16545,7 +16548,7 @@ const movies = [
             "Biográfico",
             "Música"
         ],
-        "synopsis": "Documental sobre la famosa cantante británica Amy Winehouse, que cuenta con imágenes inéditas de archivo y entrevistas con la malograda estrella, que murió en julio del 2011 a los 27 años de edad por parada cardíaca consecuencia de sus excesos con las drogas y el alcohol, adicciones agravadas por su bulimia. Amy Winehouse, ganadora de 6 Premios Grammys, se vio desde muy joven afectada por el divorcio de sus padres. Tenía un talento natural para el jazz y el soul y una voz prodigiosa que pronto la hizo una estrella mundial a pesar de lanzar sólo dos discos, pero la fama, la prensa sensacionalista, los intereses de la industria -y de su entorno- y su turbulento amor con el que fue su pareja Blake Fielder-Civil la condujeron finalmente a su trágico destino en su piso de Camden, Londres.",
+        "synopsis": "Documental sobre la famosa cantante británica Amy Winehouse, que cuenta con imágenes inéditas de archivo y entrevistas con la malograda estrella, que murió en julio del 2011 a los 27 años de edad por parada cardíaca consecuencia de sus excesos con las drogas y el alcohol, adicciones agravadas por su bulimia.\n\nAmy Winehouse, ganadora de 6 Premios Grammys, se vio desde muy joven afectada por el divorcio de sus padres. Tenía un talento natural para el jazz y el soul y una voz prodigiosa que pronto la hizo una estrella mundial a pesar de lanzar sólo dos discos, pero la fama, la prensa sensacionalista, los intereses de la industria -y de su entorno- y su turbulento amor con el que fue su pareja Blake Fielder-Civil la condujeron finalmente a su trágico destino en su piso de Camden, Londres.",
         "screenings": [
             {
                 "cinema": "Cines Verdi",
@@ -18624,7 +18627,7 @@ const movies = [
             "Años 60",
             "Años 70"
         ],
-        "synopsis": "París, 1957. Con apenas 21 años, Yves Saint-Laurent es llamado inesperadamente a supervisar la gran casa de la moda fundada por el recientemente fallecido Christian Dior. Todos los ojos se vuelven hacia este joven asistente cuando presenta su primera colección de alta costura para Dior. Durante el rompedor y exitoso desfile, Yves Saint-Laurent conoce a Pierre Bergé, quien no sólo se convertirá en su socio, sino también el gran amor de su vida. Tres años después, se crea la Empresa Yves Saint-Laurent, que de la noche a la mañana se convierte en una de las marcas mundiales más famosas de la moda y el lujo. Pero plagado de dudas y demonios, Saint-Laurent acabará librando una amarga batalla consigo mismo y contra numerosos factores externos en su cruzada por darle la vuelta al inmovilista mundo de la moda y convertirse en uno de los mayores iconos del siglo XX.",
+        "synopsis": "París, 1957. Con apenas 21 años, Yves Saint-Laurent es llamado inesperadamente a supervisar la gran casa de la moda fundada por el recientemente fallecido Christian Dior. Todos los ojos se vuelven hacia este joven asistente cuando presenta su primera colección de alta costura para Dior.\n\nDurante el rompedor y exitoso desfile, Yves Saint-Laurent conoce a Pierre Bergé, quien no sólo se convertirá en su socio, sino también el gran amor de su vida. Tres años después, se crea la Empresa Yves Saint-Laurent, que de la noche a la mañana se convierte en una de las marcas mundiales más famosas de la moda y el lujo.\n\nPero plagado de dudas y demonios, Saint-Laurent acabará librando una amarga batalla consigo mismo y contra numerosos factores externos en su cruzada por darle la vuelta al inmovilista mundo de la moda y convertirse en uno de los mayores iconos del siglo XX.",
         "screenings": [
             {
                 "cinema": "Academia de Cine",
@@ -19546,7 +19549,7 @@ const movies = [
             "Trabajo/empleo",
             "Teatro"
         ],
-        "synopsis": "Ningún teatro de Madrid sube el telón el 4 de febrero de 1975. \"Por incomparecencia de los actores se suspende la función\", rezaban los carteles que colgaban de sus puertas. Es el primer día de una huelga histórica de actrices y actores que paralizará toda la actividad del país durante nueve días. Exigen lo que marca la ley: librar un día a la semana. Lo que comienza siendo una reivindicación laboral se convierte en un desafío político cuando figuras como Sara Montiel o Lola Flores apoyan el paro. Pese al intento de amordazar a la prensa, la noticia recorre el mundo. Los artistas reciben telegramas de apoyo de más de 80 países, incluidos nombres como Bernardo Bertolucci. La brigada político social se infiltra entre los huelguistas para controlar a los cabecillas y dinamitar la insólita unión de toda una profesión. El 8 de febrero la policía detiene a ocho huelguistas. Cuatro son encarcelados. Se les acusa de pertenecer a grupos terroristas. Ana Belén, Tina Sainz, Juan Diego, José Sacristán, Concha Velasco, Rocío Dúrcal, Marisa Paredes, Juan Margallo o Petra Martínez son solo algunos de los artistas que estuvieron en primera línea arriesgando su carrera e incluso su libertad. Esta es la historia, narrada por sus protagonistas, como nunca antes se ha contado. Sin censura.",
+        "synopsis": "Ningún teatro de Madrid sube el telón el 4 de febrero de 1975. \"Por incomparecencia de los actores se suspende la función\", rezaban los carteles que colgaban de sus puertas. Es el primer día de una huelga histórica de actrices y actores que paralizará toda la actividad del país durante nueve días. Exigen lo que marca la ley: librar un día a la semana.\n\nLo que comienza siendo una reivindicación laboral se convierte en un desafío político cuando figuras como Sara Montiel o Lola Flores apoyan el paro. Pese al intento de amordazar a la prensa, la noticia recorre el mundo. Los artistas reciben telegramas de apoyo de más de 80 países, incluidos nombres como Bernardo Bertolucci.\n\nLa brigada político social se infiltra entre los huelguistas para controlar a los cabecillas y dinamitar la insólita unión de toda una profesión. El 8 de febrero la policía detiene a ocho huelguistas. Cuatro son encarcelados. Se les acusa de pertenecer a grupos terroristas.\n\nAna Belén, Tina Sainz, Juan Diego, José Sacristán, Concha Velasco, Rocío Dúrcal, Marisa Paredes, Juan Margallo o Petra Martínez son solo algunos de los artistas que estuvieron en primera línea arriesgando su carrera e incluso su libertad. Esta es la historia, narrada por sus protagonistas, como nunca antes se ha contado. Sin censura.",
         "screenings": [
             {
                 "cinema": "Cineteca Madrid",
@@ -19608,7 +19611,7 @@ const movies = [
         "genres": [
             "Drama"
         ],
-        "synopsis": "La película cuenta la historia real de Grzegorz Płonka, un músico talentoso que durante años vivió en silencio tras ser diagnosticado erróneamente con autismo, cuando en realidad sufría una profunda pérdida auditiva. Esta emocionante historia acompaña el proceso de descubrimiento de un joven cuya vida cambia al encontrar una nueva forma de relacionarse con el mundo. La música se convierte en una herramienta de comunicación, crecimiento y afirmación personal, mientras la película explora temas como la inclusión, la empatía y la confianza en las propias capacidades. Con un tono cercano y profundamente humano, ofrece un relato esperanzador sobre el poder transformador de las oportunidades y la importancia de reconocer el talento allí donde otros solo perciben limitaciones. Una obra inspiradora que reivindica la perseverancia, el derecho a ser escuchado y la capacidad del arte para cambiar una vida. A lo largo de toda esta hermosa historia, el espectador está acompañado por los pintorescos paisajes de las montañas del sur de Polonia.",
+        "synopsis": "La película cuenta la historia real de Grzegorz Płonka, un músico talentoso que durante años vivió en silencio tras ser diagnosticado erróneamente con autismo, cuando en realidad sufría una profunda pérdida auditiva.\n\nEsta emocionante historia acompaña el proceso de descubrimiento de un joven cuya vida cambia al encontrar una nueva forma de relacionarse con el mundo. La música se convierte en una herramienta de comunicación, crecimiento y afirmación personal, mientras la película explora temas como la inclusión, la empatía y la confianza en las propias capacidades.\n\nCon un tono cercano y profundamente humano, ofrece un relato esperanzador sobre el poder transformador de las oportunidades y la importancia de reconocer el talento allí donde otros solo perciben limitaciones. Una obra inspiradora que reivindica la perseverancia, el derecho a ser escuchado y la capacidad del arte para cambiar una vida. A lo largo de toda esta hermosa historia, el espectador está acompañado por los pintorescos paisajes de las montañas del sur de Polonia.",
         "screenings": [
             {
                 "cinema": "Cineteca Madrid",
@@ -19666,7 +19669,7 @@ const movies = [
             "Animación",
             "Comedia"
         ],
-        "synopsis": "Sesión de clausura y entrega de premios que incluye las proyecciones de 'Cuatro perros' (Néstor Fernández | España, 2026, 9'), donde cuatro perros esperan a la salida de un supermercado y, hartos de quedarse fuera, deciden hacerse pasar por humanos disfrazándose con una gabardina, un sombrero y unas gafas de broma; y 'Blaise' (Jean-Paul Guigue, Dimitri Planchon | Francia, 2026, 81'), una sátira de clase y familia en animación cut-out sobre los miembros de la familia Savage y su hijo Blaise, de 16 años, quien se deja arrastrar por Joséphine a una revuelta tan violenta como absurda.",
+        "synopsis": "Proyecciones incluidas en la sesión:\n\n'Cuatro perros' (Néstor Fernández | España, 2026, 9'): cuatro perros esperan a la salida de un supermercado y, hartos de quedarse fuera, deciden hacerse pasar por humanos disfrazándose con una gabardina, un sombrero y unas gafas de broma.\n\n'Blaise' (Jean-Paul Guigue, Dimitri Planchon | Francia, 2026, 81'): una sátira de clase y familia en animación cut-out sobre los miembros de la familia Savage y su hijo Blaise, de 16 años, quien se deja arrastrar por Joséphine a una revuelta tan violenta como absurda.",
         "screenings": [
             {
                 "cinema": "Cineteca Madrid",
@@ -20233,35 +20236,6 @@ const movies = [
         ]
     },
     {
-        "id": "los-de-la-mesa-10-1960",
-        "title": "Los de la mesa 10",
-        "originalTitle": "Los de la mesa 10",
-        "poster": "images/los-de-la-mesa-10-1960.jpg",
-        "director": "Simón Feldman",
-        "cast": [
-            "Emilio Alfaro",
-            "María Aurelia Bisutti",
-            "Luis Medina Castro",
-            "Menchu Quesada",
-            "Fernando Iglesias"
-        ],
-        "year": 1960,
-        "duration": 83,
-        "country": "Argentina",
-        "genres": [
-            "Drama",
-            "Romance"
-        ],
-        "synopsis": "El romance entre un joven mecánico de origen obrero, José, y una estudiante universitaria perteneciente a una familia acomodada, María, quienes deben enfrentarse con los conflictos que surgen de sus distintos mundos sociales.\n\nSesión acompañada de los cortometrajes:\n\n1. Aleph (Narcisa Hirsch, 2005, Argentina, 1'): collage de imágenes filmadas en distintos momentos de la vida de la artista que evocan la simultaneidad de pasado, presente y futuro, acompañado por su propia voz enumerando fragmentos de lo visto y vivido a modo de traducción visual del Aleph de Borges.\n\n2. Marabunta (Narcisa Hirsch, 1967, Argentina, 8'): registro del happening realizado junto a Marie Louise Alemann y Walter Mejía en octubre de 1967 a la salida del estreno de 'Blow-Up' en Buenos Aires, consistente en un esqueleto gigante femenino cubierto de comida y relleno de palomas vivas pintadas en colores fluorescentes con sonido de sirenas y música de Edgard Varèse.\n\nDuración total de la sesión: 92'",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-12-02",
-                "time": "17:30"
-            }
-        ]
-    },
-    {
         "id": "marichi-tukulpan-2024",
         "title": "Marichi Tukulpan",
         "originalTitle": "Marichi Tukulpan",
@@ -20277,13 +20251,13 @@ const movies = [
             "Documental",
             "Historia"
         ],
-        "synopsis": "Margarita Canío Llanquinao, una joven académica mapuche, descubre en un archivo en Berlín los testimonios de prisioneros mapuche expulsados de sus territorios durante las invasiones militares que fundaron Argentina y Chile. Conmovida por el descubrimiento, emprende un viaje para seguir las rutas de deportación de sus antepasados.\n\nSesión acompañada de los cortometrajes:\n\n1. Culpa (Seba Calfuqueo, 2023, Chile, 9'): la obra trata las relaciones en torno a la colonización del Ngulumapu, territorio mapuche anexado a lo que hoy es Chile, y su impacto en el deterioro de la naturaleza. A través del cuerpo de la artista, acompañado de un relato escrito, pone de manifiesto la historia de usurpación que ha sufrido el pueblo mapuche a manos del Estado chileno, con especial atención al proceso de ocupación militar entre 1851 y 1883, conocido históricamente por el eufemismo “Pacificación de la Araucanía”.\n\n2. Cautín, primer paso (Rubén Ubeira, 1971, Chile, 12'): retrata la realidad de la comunidad de Cautín, mayoritariamente de origen mapuche, que vive en condiciones de pobreza y marginación económica como consecuencia de la usurpación de tierras producida durante el último siglo. A través del proceso de reforma agraria llevado a cabo por el gobierno de la Unidad Popular se busca revertir esta realidad y reconocer el valor histórico de este pueblo originario.\n\n3. Fernando y su gato (Ange Cayuman, 2024, Chile, 7'): Fernando Huaiquil era un niño que vivía en un asentamiento de Galvarino, en la provincia de Cautín, durante el golpe de Estado en Chile. En la película, evoca vívidamente la imagen de sí mismo cargando a su gato mientras formaba parte de una caravana de personas y animales que abandonaban sus hogares tras ser desalojados por los militares y obligados a trasladarse a casa de sus abuelos. Un viaje al territorio histórico a través de la memoria y el relato emocional.\n\nDuración total de la sesión: 135'",
+        "synopsis": "Margarita Canío Llanquinao, una joven académica mapuche, descubre en un archivo en Berlín los testimonios de prisioneros mapuche expulsados de sus territorios durante las invasiones militares que fundaron Argentina y Chile. Conmovida por el descubrimiento, emprende un viaje para seguir las rutas de deportación de sus antepasados.",
         "screenings": [
             {
                 "cinema": "Cine Doré",
                 "date": "2026-12-02",
                 "time": "19:00",
-                "version": "Sesión precedida de presentación a cargo de Ange Cayuman"
+                "version": "Sesión precedida de presentación a cargo de Ange Cayuman\n\nSesión acompañada de los cortometrajes:\n\n1. Culpa (Seba Calfuqueo, 2023, Chile, 9'): la obra trata las relaciones en torno a la colonización del Ngulumapu, territorio mapuche anexado a lo que hoy es Chile, y su impacto en el deterioro de la naturaleza. A través del cuerpo de la artista, acompañado de un relato escrito, pone de manifiesto la historia de usurpación que ha sufrido el pueblo mapuche a manos del Estado chileno, con especial atención al proceso de ocupación militar entre 1851 y 1883, conocido históricamente por el eufemismo “Pacificación de la Araucanía”.\n\n2. Cautín, primer paso (Rubén Ubeira, 1971, Chile, 12'): retrata la realidad de la comunidad de Cautín, mayoritariamente de origen mapuche, que vive en condiciones de pobreza y marginación económica como consecuencia de la usurpación de tierras producida durante el último siglo. A través del proceso de reforma agraria llevado a cabo por el gobierno de la Unidad Popular se busca revertir esta realidad y reconocer el valor histórico de este pueblo originario.\n\n3. Fernando y su gato (Ange Cayuman, 2024, Chile, 7'): Fernando Huaiquil era un niño que vivía en un asentamiento de Galvarino, en la provincia de Cautín, durante el golpe de Estado en Chile. En la película, evoca vívidamente la imagen de sí mismo cargando a su gato mientras formaba parte de una caravana de personas y animales que abandonaban sus hogares tras ser desalojados por los militares y obligados a trasladarse a casa de sus abuelos. Un viaje al territorio histórico a través de la memoria y el relato emocional.\n\nDuración total de la sesión: 135'"
             }
         ]
     },
@@ -20357,13 +20331,13 @@ const movies = [
             "Guerra Civil Española",
             "Histórico"
         ],
-        "synopsis": "Un obrero comunista de Liverpool viaja a España para combatir junto a la República durante la Guerra Civil y acaba enfrentándose no solo al fascismo, sino también a las fracturas internas del propio bando antifranquista.\n\nSesión acompañada del cortometraje:\n\nAguiluchos de la FAI por tierras de Aragón. Estampas de la revolución antifascista (1936, España, 19'): documental sobre la actividad de la columna Durruti en el Frente de Aragón durante los meses de julio y agosto de 1936.\n\nSesión precedida de la presentación del cómic: “España partida en dos” (Crítica), de Julián Casanova, Carlos Esquembre y Miguel Casanova.\n\nDuración total de la sesión: 140'",
+        "synopsis": "Un obrero comunista de Liverpool viaja a España para combatir junto a la República durante la Guerra Civil y acaba enfrentándose no solo al fascismo, sino también a las fracturas internas del propio bando antifranquista.",
         "screenings": [
             {
                 "cinema": "Cine Doré",
                 "date": "2026-12-03",
                 "time": "17:30",
-                "version": "Presentación del cómic 'España partida en dos' a cargo de Julián Casanova, Carlos Esquembre y Miguel Casanova"
+                "version": "Presentación del cómic 'España partida en dos' (Crítica) a cargo de Julián Casanova, Carlos Esquembre y Miguel Casanova\n\nSesión acompañada del cortometraje:\n\nAguiluchos de la FAI por tierras de Aragón. Estampas de la revolución antifascista (1936, España, 19'): documental sobre la actividad de la columna Durruti en el Frente de Aragón durante los meses de julio y agosto de 1936.\n\nDuración total de la sesión: 140'"
             }
         ]
     },
@@ -20482,17 +20456,19 @@ const movies = [
             "Guerra Civil Española",
             "Años 30"
         ],
-        "synopsis": "En vísperas de la guerra civil española en Madrid, Luisito, el hijo adolescente de Luis y Dolores, le pide a su padre que le compre una bicicleta para disfrutar y ligar con ella en verano, pero el padre decide aplazarlo, pues a Luisito le ha quedado la física. Por otra parte, la hermana mayor, Manolita, quiere ser actriz de teatro... Tras el alzamiento de los militares, Madrid queda en la zona republicana.\n\nSesión acompañada del cortometraje:\n\n18 de julio nº2 (Arturo Ruiz Castillo, 1936, 15'): documental sobre la vida en Madrid en los primeros meses de la guerra. La película habla de una ciudad que sigue su ritmo y apoya con entusiasmo el esfuerzo de guerra.\n\nDuración total de la sesión: 115'",
+        "synopsis": "En vísperas de la guerra civil española en Madrid, Luisito, el hijo adolescente de Luis y Dolores, le pide a su padre que le compre una bicicleta para disfrutar y ligar con ella en verano, pero el padre decide aplazarlo, pues a Luisito le ha quedado la física. Por otra parte, la hermana mayor, Manolita, quiere ser actriz de teatro... Tras el alzamiento de los militares, Madrid queda en la zona republicana.",
         "screenings": [
             {
                 "cinema": "Cine Doré",
                 "date": "2026-12-04",
-                "time": "17:30"
+                "time": "17:30",
+                "version": "Sesión acompañada del cortometraje:\n\n18 de julio nº2 (Arturo Ruiz Castillo, 1936, 15'): documental sobre la vida en Madrid en los primeros meses de la guerra. La película habla de una ciudad que sigue su ritmo y apoya con entusiasmo el esfuerzo de guerra.\n\nDuración total de la sesión: 115'"
             },
             {
                 "cinema": "Cine Doré",
                 "date": "2026-12-17",
-                "time": "17:30"
+                "time": "17:30",
+                "version": "Sesión acompañada del cortometraje:\n\n18 de julio nº2 (Arturo Ruiz Castillo, 1936, 15'): documental sobre la vida en Madrid en los primeros meses de la guerra. La película habla de una ciudad que sigue su ritmo y apoya con entusiasmo el esfuerzo de guerra.\n\nDuración total de la sesión: 115'"
             }
         ]
     },
@@ -20605,17 +20581,19 @@ const movies = [
             "Guerra Civil Española",
             "Pintura"
         ],
-        "synopsis": "Al inicio de la Guerra Civil Española los cuadros del Museo del Prado son enviados a Valencia. Sin embargo, Manuel, un celador de la pinacoteca, encontrará un retrato de Goya extraviado y se lo llevará a su casa para conservarlo de la barbarie, una custodia en la que se jugará la vida, al tiempo que dará cobijo también a una joven desesperada, Carmen, cuya familia ha muerto en los bombardeos.\n\nSesión acompañada de los cortometrajes:\n\n1. Defensa de Madrid 1 (Ángel Villatoro, 1936, 12'): la actriz Montserrat Blanch, vestida de \"maja\", recita una arenga patriótica invitando a los madrileños a emular los gloriosos hechos del 2 de mayo de 1808.\n\n2. Defensa de Madrid 2 (Ángel Villatoro, 1937, 10'): tras unas imágenes aéreas de Madrid, parcialmente rodadas sobre una maqueta, la locución presenta una asamblea de vecinos, en un pueblo de los alrededores de Madrid, en la que los agitadores plantean la necesidad de abandonar la zona ante el avance de las fuerzas nacionalistas.\n\nDuración total de la sesión: 135'",
+        "synopsis": "Al inicio de la Guerra Civil Española los cuadros del Museo del Prado son enviados a Valencia. Sin embargo, Manuel, un celador de la pinacoteca, encontrará un retrato de Goya extraviado y se lo llevará a su casa para conservarlo de la barbarie, una custodia en la que se jugará la vida, al tiempo que dará cobijo también a una joven desesperada, Carmen, cuya familia ha muerto en los bombardeos.",
         "screenings": [
             {
                 "cinema": "Cine Doré",
                 "date": "2026-12-05",
-                "time": "19:00"
+                "time": "19:00",
+                "version": "Sesión acompañada de los cortometrajes:\n\n1. Defensa de Madrid 1 (Ángel Villatoro, 1936, 12'): la actriz Montserrat Blanch, vestida de \"maja\", recita una arenga patriótica invitando a los madrileños a emular los gloriosos hechos del 2 de mayo de 1808.\n\n2. Defensa de Madrid 2 (Ángel Villatoro, 1937, 10'): tras unas imágenes aéreas de Madrid, parcialmente rodadas sobre una maqueta, la locución presenta una asamblea de vecinos, en un pueblo de los alrededores de Madrid, en la que los agitadores plantean la necesidad de abandonar la zona ante el avance de las fuerzas nacionalistas.\n\nDuración total de la sesión: 135'"
             },
             {
                 "cinema": "Cine Doré",
                 "date": "2026-12-22",
-                "time": "20:30"
+                "time": "20:30",
+                "version": "Sesión acompañada de los cortometrajes:\n\n1. Defensa de Madrid 1 (Ángel Villatoro, 1936, 12'): la actriz Montserrat Blanch, vestida de \"maja\", recita una arenga patriótica invitando a los madrileños a emular los gloriosos hechos del 2 de mayo de 1808.\n\n2. Defensa de Madrid 2 (Ángel Villatoro, 1937, 10'): tras unas imágenes aéreas de Madrid, parcialmente rodadas sobre una maqueta, la locución presenta una asamblea de vecinos, en un pueblo de los alrededores de Madrid, en la que los agitadores plantean la necesidad de abandonar la zona ante el avance de las fuerzas nacionalistas.\n\nDuración total de la sesión: 135'"
             }
         ]
     },
@@ -20690,12 +20668,13 @@ const movies = [
         "genres": [
             "Drama"
         ],
-        "synopsis": "El libro Campaña en el Ejército Grande de Domingo Faustino Sarmiento es la armadura de clave para esta fantasía sentimental que se organiza alrededor de Mercedes Montt, una joven argentina que trabaja de guía en el Museo de Arte Español Enrique Larreta, pero que ocupa sus ratos libres en la lectura apasionada de este texto sarmientino que aplica desprejuiciadamente a la vida sentimental y laboral de aquellos que la rodean: su pareja, Leandro López Jordán; su amiga, Leticia Lamadrid; el novio de su amiga, Andrés Rademil y la sospechada amiga del novio de la amiga, Clara Virasoro. De esta manera, los complots son posibles; los sistemas casi perfectos y los enredos, entonces, probables.\n\nSesión acompañada del cortometraje:\n\nJ'ai oublié (Eduardo Williams, Nahuel Pérez Biscayart, 2014, Vietnam, Francia, 28'): trépense ahí, saltemos, los campos son verdes y las casas grises. Somos muy chiquitos y siento que los poros de mi piel se están agrandando.\n\nDuración total de la sesión: 119'",
+        "synopsis": "El libro Campaña en el Ejército Grande de Domingo Faustino Sarmiento es la armadura de clave para esta fantasía sentimental que se organiza alrededor de Mercedes Montt, una joven argentina que trabaja de guía en el Museo de Arte Español Enrique Larreta, pero que ocupa sus ratos libres en la lectura apasionada de este texto sarmientino que aplica desprejuiciadamente a la vida sentimental y laboral de aquellos que la rodean: su pareja, Leandro López Jordán; su amiga, Leticia Lamadrid; el novio de su amiga, Andrés Rademil y la sospechada amiga del novio de la amiga, Clara Virasoro.\n\nDe esta manera, los complots son posibles; los sistemas casi perfectos y los enredos, entonces, probables.",
         "screenings": [
             {
                 "cinema": "Cine Doré",
                 "date": "2026-12-09",
-                "time": "17:30"
+                "time": "17:30",
+                "version": "Sesión acompañada del cortometraje:\n\nJ'ai oublié (Eduardo Williams, Nahuel Pérez Biscayart, 2014, Vietnam, Francia, 28'): trépense ahí, saltemos, los campos son verdes y las casas grises. Somos muy chiquitos y siento que los poros de mi piel se están agrandando.\n\nDuración total de la sesión: 119'"
             }
         ]
     },
@@ -20777,7 +20756,7 @@ const movies = [
                 "cinema": "Cine Doré",
                 "date": "2026-12-16",
                 "time": "19:00",
-                "version": "Sesión acompañada del cortometraje: La república protege a sus niños (1938, España, DCP, B/N, 11'). El Ministerio de Instrucción Pública y Sanidad del gobierno republicano realiza este documental sobre el cuidado a los hijos de los caídos en combate. Detalles sobre su estancia en la residencia infantil 'Santiago Rusiñol'. Duración total de la sesión: 108'"
+                "version": "Sesión acompañada del cortometraje:\n\nLa república protege a sus niños (1938, España, DCP, B/N, 11'): el Ministerio de Instrucción Pública y Sanidad del gobierno republicano realiza este documental sobre el cuidado a los hijos de los caídos en combate y los detalles sobre su estancia en la residencia infantil 'Santiago Rusiñol'.\n\nDuración total de la sesión: 108'"
             }
         ]
     },
@@ -20802,12 +20781,13 @@ const movies = [
             "Drama",
             "Adolescencia"
         ],
-        "synopsis": "Cuando Tano reincide en un delito es enviado a vivir con su padre al campo, donde se hace amigo de un tímido joven mapuche llamado Cheo. Un conflicto político y las turbulentas relaciones con sus padres los desafían a enfrentarse a los prejuicios con los que cargan en su complicada adolescencia.\n\nSesión acompañada de los cortometrajes:\n\n1. Mapu Kufüll (Seba Calfuqueo, 2020, Chile, 5'): Mapu Kufüll (mariscos terrestres) es la forma de designar a los hongos en mapudungun. Este “cuento” animado reflexiona sobre la perspectiva cosmológica del pueblo mapuche en relación con la recolección de hongos y cómo estos han sido un símbolo de resistencia para esta comunidad.\n\n2. Trankal kura / Piedra trueno (Francisco Huichaqueo, 2022, Chile, 9'): filmada en la localidad de Chamichaco, en Ercilla (Chile), la película recoge los bailes del choike purün y del kollón purün. Estas danzas tuvieron lugar en un territorio familiar que hoy está ocupado por una empresa forestal.\n\nDuración total de la sesión: 100'",
+        "synopsis": "Cuando Tano reincide en un delito es enviado a vivir con su padre al campo, donde se hace amigo de un tímido joven mapuche llamado Cheo. Un conflicto político y las turbulentas relaciones con sus padres los desafían a enfrentarse a los prejuicios con los que cargan en su complicada adolescencia.",
         "screenings": [
             {
                 "cinema": "Cine Doré",
                 "date": "2026-12-10",
-                "time": "19:00"
+                "time": "19:00",
+                "version": "Sesión acompañada de los cortometrajes:\n\n1. Mapu Kufüll (Seba Calfuqueo, 2020, Chile, 5'): Mapu Kufüll (mariscos terrestres) es la forma de designar a los hongos en mapudungun. Este “cuento” animado reflexiona sobre la perspectiva cosmológica del pueblo mapuche en relación con la recolección de hongos y cómo estos han sido un símbolo de resistencia para esta comunidad.\n\n2. Trankal kura / Piedra trueno (Francisco Huichaqueo, 2022, Chile, 9'): filmada en la localidad de Chamichaco, en Ercilla (Chile), la película recoge los bailes del choike purün y del kollón purün. Estas danzas tuvieron lugar en un territorio familiar que hoy está ocupado por una empresa forestal.\n\nDuración total de la sesión: 100'"
             }
         ]
     },
@@ -20933,17 +20913,19 @@ const movies = [
             "Documental",
             "Guerra Civil Española"
         ],
-        "synopsis": "Documental que recoge el espíritu y el trabajo cotidiano de la familia del campesino Aalami. El recorrido de éste por la zona en busca de trabajo, su contacto con la ciudad, los zocos, las fiestas, los pueblos nómadas, su aislamiento en el ejército, y su intervención en la Guerra Civil Española. Tiene la intención de rendir homenaje a la participación del pueblo marroquí al lado de las tropas franquistas durante la contienda española.\n\nSesión acompañada del cortometraje:\n\n¡En pie la juventud! (por la independencia de España) (1937, España, 17'): documental producido durante la Guerra Civil Española por el bando republicano, con el fin de animar a la movilización a los jóvenes españoles para luchar frente al avance de las tropas nacionales.\n\nDuración total de la sesión: 119'",
+        "synopsis": "Documental que recoge el espíritu y el trabajo cotidiano de la familia del campesino Aalami. El recorrido de éste por la zona en busca de trabajo, su contacto con la ciudad, los zocos, las fiestas, los pueblos nómadas, su aislamiento en el ejército, y su intervención en la Guerra Civil Española. Tiene la intención de rendir homenaje a la participación del pueblo marroquí al lado de las tropas franquistas durante la contienda española.",
         "screenings": [
             {
                 "cinema": "Cine Doré",
                 "date": "2026-12-12",
-                "time": "19:00"
+                "time": "19:00",
+                "version": "Sesión acompañada del cortometraje:\n\n¡En pie la juventud! (por la independencia de España) (1937, España, 17'): documental producido durante la Guerra Civil Española por el bando republicano, con el fin de animar a la movilización a los jóvenes españoles para luchar frente al avance de las tropas nacionales.\n\nDuración total de la sesión: 119'"
             },
             {
                 "cinema": "Cine Doré",
                 "date": "2026-12-",
-                "time": "19:00"
+                "time": "19:00",
+                "version": "Sesión acompañada del cortometraje:\n\n¡En pie la juventud! (por la independencia de España) (1937, España, 17'): documental producido durante la Guerra Civil Española por el bando republicano, con el fin de animar a la movilización a los jóvenes españoles para luchar frente al avance de las tropas nacionales.\n\nDuración total de la sesión: 119'"
             }
         ]
     },
@@ -21040,12 +21022,13 @@ const movies = [
             "Guerra Civil Española",
             "Franquismo"
         ],
-        "synopsis": "Salamanca, verano de 1936. Miguel de Unamuno, rector de la universidad, apoya públicamente la sublevación militar con la esperanza de que ponga orden en el país, y el gobierno republicano lo destituye. La detención y el fusilamiento de amigos y colegas le harán replantearse su postura.\n\nSesión acompañada del cortometraje:\n\nFranco en Salamanca I y II (1937, 11'): materiales producidos para su oferta a noticiarios extranjeros. La banda sonora consta nada más de sonido ambiente y diálogos, lo que indica que en la mezcla final se pondría la locución en el idioma concreto del país al que fueran finalmente destinadas las imágenes.\n\nExisten dos versiones muy similares de esta obra:\n\nLa versión I \"A los niños alemanes\" recoge la recepción al embajador alemán en Salamanca, Franco trabajando en su despacho habla a la cámara, y termina con un pequeño discurso de la niña Carmen Franco Polo \"Carmencita\", que acaba con la frase \"un beso a todos los niños del mundo\".\n\nLa versión II \"A los niños españoles\" incluye los planos de Franco trabajando en su despacho y su discurso hablando a cámara. Además, la niña \"Carmencita\" da un pequeño discurso, que termina, a diferencia de la versión I, con la frase: \"¡Viva España!\".",
+        "synopsis": "Salamanca, verano de 1936. Miguel de Unamuno, rector de la universidad, apoya públicamente la sublevación militar con la esperanza de que ponga orden en el país, y el gobierno republicano lo destituye. La detención y el fusilamiento de amigos y colegas le harán replantearse su postura.",
         "screenings": [
             {
                 "cinema": "Cine Doré",
                 "date": "2026-12-13",
-                "time": "20:30"
+                "time": "20:30",
+                "version": "Sesión acompañada del cortometraje:\n\nFranco en Salamanca I y II (1937, 11'): materiales producidos para su oferta a noticiarios extranjeros. La banda sonora consta nada más de sonido ambiente y diálogos, lo que indica que en la mezcla final se pondría la locución en el idioma concreto del país al que fueran finalmente destinadas las imágenes.\n\nExisten dos versiones muy similares de esta obra:\n\nLa versión I \"A los niños alemanes\" recoge la recepción al embajador alemán en Salamanca, Franco trabajando en su despacho habla a la cámara, y termina con un pequeño discurso de la niña Carmen Franco Polo \"Carmencita\", que acaba con la frase \"un beso a todos los niños del mundo\".\n\nLa versión II \"A los niños españoles\" incluye los planos de Franco trabajando en su despacho y su discurso hablando a cámara. Además, la niña \"Carmencita\" da un pequeño discurso, que termina, a diferencia de la versión I, con la frase: \"¡Viva España!\"."
             }
         ]
     },
@@ -21070,12 +21053,13 @@ const movies = [
         "genres": [
             "Drama"
         ],
-        "synopsis": "Sebastián es un diseñador gráfico de treinta y pico que vive en Buenos Aires junto a su perra Rita. Cuando la deja sola, Rita llora sin parar, provocando constantes quejas de los vecinos. Ante la imposibilidad de resolver el problema, Sebastián la lleva a la oficina, pero su jefa le plantea un ultimátum: el trabajo o la mascota. Sin dudarlo, elige a Rita y renuncia. Este gesto marca el inicio de un recorrido impredecible que lo llevará a reinventarse en diversos trabajos y lugares.\n\nSesión acompañada del cortometraje:\n\nFragmentos desde el exilio (Pablo Martín Weber, 2018, Argentina, 24'): una dictadura intergaláctica envía a un Agente a La Tierra para estudiar a los humanos. Éste se radica en Córdoba, durante las elecciones del 2015. Juntando información descubre un misterioso secreto sobre los orígenes del Universo. El Agente se contacta con sus compañeros a espaldas de su gobierno poniendo en peligro su vida.\n\nDuración total de la sesión: 97'",
+        "synopsis": "Sebastián es un diseñador gráfico de treinta y pico que vive en Buenos Aires junto a su perra Rita. Cuando la deja sola, Rita llora sin parar, provocando constantes quejas de los vecinos. Ante la imposibilidad de resolver el problema, Sebastián la lleva a la oficina, pero su jefa le plantea un ultimátum: el trabajo o la mascota. Sin dudarlo, elige a Rita y renuncia. Este gesto marca el inicio de un recorrido impredecible que lo llevará a reinventarse en diversos trabajos y lugares.",
         "screenings": [
             {
                 "cinema": "Cine Doré",
                 "date": "2026-12-15",
-                "time": "19:00"
+                "time": "19:00",
+                "version": "Sesión acompañada del cortometraje:\n\nFragmentos desde el exilio (Pablo Martín Weber, 2018, Argentina, 24'): una dictadura intergaláctica envía a un Agente a La Tierra para estudiar a los humanos. Éste se radica en Córdoba, durante las elecciones del 2015. Juntando información descubre un misterioso secreto sobre los orígenes del Universo. El Agente se contacta con sus compañeros a espaldas de su gobierno poniendo en peligro su vida.\n\nDuración total de la sesión: 97'"
             }
         ]
     },
@@ -21164,12 +21148,13 @@ const movies = [
         "genres": [
             "Documental"
         ],
-        "synopsis": "La figura de la “detención por sospecha” —una práctica que permitía a la policía detener a personas por su apariencia o comportamiento— llevó al artista Bernardo Oyarzún a autorretratarse como “delincuente”, reivindicando su apariencia indígena frente al racismo de la sociedad chilena. Su sobrino Daniel Díaz, aprendiz y heredero, nos guía a través de una reflexión íntima por la carrera de su tío, narrando en mapudungún el reencuentro con sus antepasados.\n\nSesión acompañada de los cortometrajes:\n\n1. Regreso a la tierra (José Ancán, 1994, Chile, 25'): documental que aborda la construcción de la identidad de jóvenes mapuche nacidos en Santiago de Chile, cuyos padres les han ocultado su herencia indígena. La cinta trata el descubrimiento de la identidad mapuche y el conflicto de pertenecer a dos tradiciones culturales.\n\n2. Wüfko (Neyen Pailamilla, 2019, Chile, 3' 45''): en la deriva por el bosque nativo encontramos al wüfko, un pozo natural de agua cristalina, lugar de abundante humedad y verdor. En su orilla se enraíza un antiguo y grueso triwe (laurel). Aquí tiene origen el sueño de Gabriela, que nos da a conocer su profunda conexión con el territorio.\n\n3. Las quilas (Seba Calfuqueo, 2021, Chile, 2' 30''): la obra propone una relación del cuerpo humano con la quila, planta endógena del Wallmapu, hermafrodita y bisexual. Su florecimiento es sincrónico a otras quilas e indica el fin de su ciclo de vida. Las quilas fueron el muro que la naturaleza impuso para evitar la colonización del bosque nativo. Esta videoperformance desarticula las lógicas binarias que se han construido sobre la naturaleza y los cuerpos, viendo en la quila una potencia no binaria.\n\nDuración total de la sesión: 102'",
+        "synopsis": "La figura de la “detención por sospecha” —una práctica que permitía a la policía detener a personas por su apariencia o comportamiento— llevó al artista Bernardo Oyarzún a autorretratarse como “delincuente”, reivindicando su apariencia indígena frente al racismo de la sociedad chilena. Su sobrino Daniel Díaz, aprendiz y heredero, nos guía a través de una reflexión íntima por la carrera de su tío, narrando en mapudungún el reencuentro con sus antepasados.",
         "screenings": [
             {
                 "cinema": "Cine Doré",
                 "date": "2026-12-17",
-                "time": "19:00"
+                "time": "19:00",
+                "version": "Sesión acompañada de los cortometrajes:\n\n1. Regreso a la tierra (José Ancán, 1994, Chile, 25'): documental que aborda la construcción de la identidad de jóvenes mapuche nacidos en Santiago de Chile, cuyos padres les han ocultado su herencia indígena. La cinta trata el descubrimiento de la identidad mapuche y el conflicto de pertenecer a dos tradiciones culturales.\n\n2. Wüfko (Neyen Pailamilla, 2019, Chile, 3' 45''): en la deriva por el bosque nativo encontramos al wüfko, un pozo natural de agua cristalina, lugar de abundante humedad y verdor. En su orilla se enraíza un antiguo y grueso triwe (laurel). Aquí tiene origen el sueño de Gabriela, que nos da a conocer su profunda conexión con el territorio.\n\n3. Las quilas (Seba Calfuqueo, 2021, Chile, 2' 30''): la obra propone una relación del cuerpo humano con la quila, planta endógena del Wallmapu, hermafrodita y bisexual. Su florecimiento es sincrónico a otras quilas e indica el fin de su ciclo de vida. Las quilas fueron el muro que la naturaleza impuso para evitar la colonización del bosque nativo. Esta videoperformance desarticula las lógicas binarias que se han construido sobre la naturaleza y los cuerpos, viendo en la quila una potencia no binaria.\n\nDuración total de la sesión: 102'"
             }
         ]
     },

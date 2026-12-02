@@ -1,4 +1,11 @@
 // =====================================================
+// CONFIGURACIÓN CAMPO VERSION Y MODAL
+// =====================================================
+
+const MAX_VERSION_LENGTH = 18;
+
+
+// =====================================================
 // ELEMENTOS DE LA PÁGINA PRINCIPAL
 // =====================================================
 
@@ -44,9 +51,9 @@ if (moviesGrid) {
             card.className = "movie-card";
 
             card.innerHTML = `
-                <img src="${movie.poster}" alt="${movie.title}">
-                <h2>${movie.title}</h2>
-                <p>${movie.originalTitle}</p>
+                <img src="${movie.poster}" alt="${escapeHtml(movie.title)}">
+                <h2>${escapeHtml(movie.title)}</h2>
+                <p>${escapeHtml(movie.originalTitle)}</p>
             `;
 
             card.addEventListener("click", () => {
@@ -212,7 +219,6 @@ if (moviesGrid) {
 
         displayMovies(sortedMovies);
     }
-    
 
 
     // =================================================
@@ -261,7 +267,7 @@ if (moviesGrid) {
 
     if (savedSearch) {
         searchInput.value = savedSearch;
-        sessionStorage.removeItem("movieSearchPreference"); // Limpiar para que no persista eternamente al abrir nueva pestaña
+        sessionStorage.removeItem("movieSearchPreference");
     }
 
     if (savedSort) {
@@ -272,12 +278,10 @@ if (moviesGrid) {
         cinemaSelect.value = savedCinema;
     }
 
-    // Asegurarnos de recuperar y aplicar el tipo guardado ANTES de actualizar la vista
     if (savedType) {
         typeSelect.value = savedType;
     }
 
-    // Ejecutar renderizado inicial con todos los filtros restaurados
     updateMovies();
 
 
@@ -303,6 +307,7 @@ if (moviesGrid) {
 // =====================================================
 
 const moviePage = document.querySelector(".movie-page");
+let currentMovieTitle = "";
 
 if (moviePage) {
 
@@ -312,6 +317,8 @@ if (moviePage) {
 
 
     if (movie) {
+
+        currentMovieTitle = movie.title || "";
 
         const poster = document.querySelector(".movie-poster img");
         const title = document.querySelector(".movie-info h1");
@@ -367,7 +374,6 @@ if (moviePage) {
 
         synopsis.textContent = movie.synopsis;
 
-        // Pasamos a la vista individual solo las proyecciones que no hayan caducado
         const now = new Date().getTime();
         const futureScreeningsOnly = movie.screenings.filter(s => getDateTime(s) >= now);
 
@@ -390,6 +396,38 @@ if (moviePage) {
 // PROYECCIONES AGRUPADAS POR CINE
 // =====================================================
 
+function renderVersionField(screening, movieTitle) {
+    if (!screening.version || !screening.version.trim()) {
+        return "";
+    }
+
+    const rawVersion = screening.version.trim();
+    const isTooLong = rawVersion.length > MAX_VERSION_LENGTH;
+
+    if (!isTooLong) {
+        return `<span class="screening-version">${escapeHtml(rawVersion)}</span>`;
+    }
+
+    const subtitleParts = [
+        movieTitle,
+        screening.cinema,
+        screening.date ? formatDate(screening.date) : "",
+        screening.time || ""
+    ].filter(Boolean);
+
+    return `
+        <button
+            type="button"
+            class="screening-version-btn screening-version-btn--highlighted"
+            data-open-version-modal
+            data-version-text="${escapeHtml(rawVersion)}"
+            data-version-subtitle="${escapeHtml(subtitleParts.join(" · "))}"
+        >
+            Info extra de la sesión
+        </button>
+    `;
+}
+
 function displayScreenings(screeningList, container) {
 
     const cinemas = {};
@@ -409,12 +447,10 @@ function displayScreenings(screeningList, container) {
         return;
     }
 
-    // Asegurarnos de que las sesiones de cada cine estén ordenadas de más cercana a más lejana
     Object.keys(cinemas).forEach(cinema => {
         cinemas[cinema].sort((a, b) => getDateTime(a) - getDateTime(b));
     });
 
-    // Ordenar la lista de cines según la fecha de su PRIMERA proyección disponible
     const sortedCinemas = Object.keys(cinemas).sort((cinemaA, cinemaB) => {
         const earliestA = getDateTime(cinemas[cinemaA][0]);
         const earliestB = getDateTime(cinemas[cinemaB][0]);
@@ -429,30 +465,27 @@ function displayScreenings(screeningList, container) {
 
         html += `
             <div class="cinema-group">
-                <h3>${cinema}</h3>
+                <h3>${escapeHtml(cinema)}</h3>
                 <div class="cinema-screenings">
         `;
 
-screenings.forEach(screening => {
-    html += `
-        <div class="screening">
-            <strong>
-                ${formatDate(screening.date)}
-            </strong>
+        screenings.forEach(screening => {
+            html += `
+                <div class="screening">
+                    <strong>
+                        ${formatDate(screening.date)}
+                    </strong>
 
-            <span class="screening-version-container">
-                ${screening.version
-                    ? `<span class="screening-version">${screening.version}</span>`
-                    : ""
-                }
-            </span>
+                    <span class="screening-version-container">
+                        ${renderVersionField(screening, currentMovieTitle)}
+                    </span>
 
-            <span class="screening-time">
-                ${screening.time}
-            </span>
-        </div>
-    `;
-});
+                    <span class="screening-time">
+                        ${escapeHtml(screening.time)}
+                    </span>
+                </div>
+            `;
+        });
 
         html += `
                 </div>
@@ -465,8 +498,83 @@ screenings.forEach(screening => {
 
 
 // =====================================================
-// FUNCIONES AUXILIARES DE FECHA Y HORA
+// POP-UP / MODAL PARA CAMPO VERSION LARGO
 // =====================================================
+
+let lastFocusedVersionTrigger = null;
+
+function openVersionModal(versionText, subtitleText, triggerEl = null) {
+    const modal = document.getElementById("version-modal");
+    const subtitleEl = document.getElementById("version-modal-subtitle");
+    const contentEl = document.getElementById("version-modal-content");
+    const closeBtn = document.getElementById("version-modal-close");
+
+    if (!modal || !contentEl) return;
+
+    lastFocusedVersionTrigger = triggerEl || document.activeElement;
+
+    if (subtitleEl) {
+        subtitleEl.textContent = subtitleText || "";
+    }
+
+    contentEl.textContent = versionText || "";
+    modal.hidden = false;
+    document.body.classList.add("version-modal-open");
+
+    if (closeBtn) {
+        closeBtn.focus();
+    } else {
+        contentEl.focus();
+    }
+}
+
+function closeVersionModal() {
+    const modal = document.getElementById("version-modal");
+    if (!modal || modal.hidden) return;
+
+    modal.hidden = true;
+    document.body.classList.remove("version-modal-open");
+
+    if (lastFocusedVersionTrigger && typeof lastFocusedVersionTrigger.focus === "function") {
+        lastFocusedVersionTrigger.focus();
+        lastFocusedVersionTrigger = null;
+    }
+}
+
+document.addEventListener("click", (event) => {
+    const openBtn = event.target.closest("[data-open-version-modal]");
+    if (openBtn) {
+        event.stopPropagation();
+        const versionText = openBtn.getAttribute("data-version-text") || "";
+        const subtitleText = openBtn.getAttribute("data-version-subtitle") || "";
+        openVersionModal(versionText, subtitleText, openBtn);
+        return;
+    }
+
+    if (event.target.closest("[data-close-version-modal]")) {
+        closeVersionModal();
+    }
+});
+
+document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+        closeVersionModal();
+    }
+});
+
+
+// =====================================================
+// FUNCIONES AUXILIARES DE FECHA, TEXTO Y CINES
+// =====================================================
+
+function escapeHtml(value) {
+    return String(value ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+}
 
 function hasFutureScreenings(movie) {
     const now = new Date().getTime();

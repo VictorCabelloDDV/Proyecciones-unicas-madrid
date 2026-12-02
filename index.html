@@ -34,6 +34,7 @@
                     <input
                         type="search"
                         id="search-input"
+                        aria-label="Buscar película, director o actor"
                         placeholder="Buscar película, director, actor..."
                         autocomplete="off"
                     >
@@ -59,40 +60,40 @@
                 </div>
             </div>
 
-<!-- 3. FILTRO POR CINE -->
-<div class="controls">
-    <label for="cinema-select">Cine</label>
+            <!-- 3. FILTRO POR CINE -->
+            <div class="controls">
+                <label for="cinema-select">Cine</label>
 
-    <select id="cinema-select">
-        <option value="">Todos los cines</option>
-    </select>
-</div>
+                <select id="cinema-select">
+                    <option value="">Todos los cines</option>
+                </select>
+            </div>
 
-<!-- FILTRO POR TIPO (CINE / DOCUMENTAL) -->
-<div class="controls">
-    <label for="type-select">Tipo</label>
+            <!-- FILTRO POR TIPO (CINE / DOCUMENTAL) -->
+            <div class="controls">
+                <label for="type-select">Tipo</label>
 
-    <select id="type-select">
-        <option value="all">Todos los formatos</option>
-        <option value="movie">Películas / Ficción</option>
-        <option value="doc">Documentales</option>
-    </select>
-</div>
+                <select id="type-select">
+                    <option value="all">Todos los formatos</option>
+                    <option value="movie">Películas / Ficción</option>
+                    <option value="doc">Documentales</option>
+                </select>
+            </div>
 
-<!-- 4. ORDENAR POR -->
-<div class="controls">
-    <label for="sort-select">Ordenar por</label>
+            <!-- 4. ORDENAR POR -->
+            <div class="controls">
+                <label for="sort-select">Ordenar por</label>
 
-    <select id="sort-select">
-        <option value="next-screening">Próxima proyección</option>
-        <option value="title-asc">Título: A-Z</option>
-        <option value="title-desc">Título: Z-A</option>
-        <option value="duration-asc">Duración: menor a mayor</option>
-        <option value="duration-desc">Duración: mayor a menor</option>
-        <option value="release-asc">Estreno: más antiguo primero</option>
-        <option value="release-desc">Estreno: más reciente primero</option>
-    </select>
-</div>
+                <select id="sort-select">
+                    <option value="next-screening">Próxima proyección</option>
+                    <option value="title-asc">Título: A-Z</option>
+                    <option value="title-desc">Título: Z-A</option>
+                    <option value="duration-asc">Duración: menor a mayor</option>
+                    <option value="duration-desc">Duración: mayor a menor</option>
+                    <option value="release-asc">Estreno: más antiguo primero</option>
+                    <option value="release-desc">Estreno: más reciente primero</option>
+                </select>
+            </div>
 
         </div>
 
@@ -105,6 +106,25 @@
         </p>
 
     </main>
+
+    <!-- POP-UP DE INFORMACIÓN EXTRA DE LA SESIÓN (CAMPO VERSION LARGO) -->
+    <div id="version-modal" class="version-modal" hidden role="dialog" aria-modal="true" aria-labelledby="version-modal-title">
+        <div class="version-modal-backdrop" data-close-version-modal></div>
+        <div class="version-modal-dialog" role="document">
+            <button
+                type="button"
+                class="version-modal-close"
+                id="version-modal-close"
+                data-close-version-modal
+                aria-label="Cerrar ventana"
+            >
+                &times;
+            </button>
+            <h2 id="version-modal-title" class="version-modal-title">Información de la versión</h2>
+            <p id="version-modal-subtitle" class="version-modal-subtitle"></p>
+            <div class="version-modal-textbox" id="version-modal-content" tabindex="0"></div>
+        </div>
+    </div>
 
     <script src="js/movies.js"></script>
     <script src="js/script.js"></script>
