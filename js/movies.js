@@ -180,6 +180,11 @@ const movies = [
                 "cinema": "mk2 Cine Paz",
                 "date": "2026-12-03",
                 "time": "20:00"
+            },
+            {
+                "cinema": "mk2 Palacio de Hielo",
+                "date": "2026-12-03",
+                "time": "20:00"
             }
         ]
     },
@@ -366,23 +371,6 @@ const movies = [
         "screenings": [
             {
                 "cinema": "Cines Embajadores",
-                "date": "2026-11-28",
-                "time": "16:00"
-            },
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-11-29",
-                "time": "18:15",
-                "version": "Presentación y coloquio con SoyUnaPringada"
-            },
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-11-29",
-                "time": "20:30",
-                "version": "Presentación y coloquio con SoyUnaPringada"
-            },
-            {
-                "cinema": "Cines Embajadores",
                 "date": "2026-12-03",
                 "time": "22:15"
             }
@@ -558,7 +546,14 @@ const movies = [
             "Thriller"
         ],
         "synopsis": "Después de escapar de un extraño accidente, un adolescente comienza a tener visiones de una misteriosa figura con disfraz de conejo que parece conocer el futuro y le empuja hacia una serie de acontecimientos inquietantes.",
-        "screenings": []
+        "screenings": [
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-06",
+                "time": "22:25",
+                "version": "Embajadores Río"
+            }
+        ]
     },
     {
         "id": "et",
@@ -627,13 +622,7 @@ const movies = [
             "Romance"
         ],
         "synopsis": "Un modesto empleado de una compañía de seguros asciende en su trabajo prestando su apartamento a sus jefes para sus citas amorosas, hasta que se enamora de la ascensorista del edificio, que resulta ser la amante de uno de ellos.",
-        "screenings": [
-            {
-                "cinema": "mk2 Cine Paz",
-                "date": "2026-11-30",
-                "time": "20:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "el-bazar-de-las-sorpresas",
@@ -659,6 +648,11 @@ const movies = [
             {
                 "cinema": "mk2 Cine Paz",
                 "date": "2026-12-14",
+                "time": "20:00"
+            },
+            {
+                "cinema": "mk2 Palacio de Hielo",
+                "date": "2026-12-15",
                 "time": "20:00"
             }
         ]
@@ -898,6 +892,11 @@ const movies = [
                 "cinema": "mk2 Cine Paz",
                 "date": "2026-12-10",
                 "time": "20:00"
+            },
+            {
+                "cinema": "mk2 Palacio de Hielo",
+                "date": "2026-12-10",
+                "time": "20:00"
             }
         ]
     },
@@ -994,6 +993,11 @@ const movies = [
                 "cinema": "mk2 Cine Paz",
                 "date": "2026-12-17",
                 "time": "20:00"
+            },
+            {
+                "cinema": "mk2 Palacio de Hielo",
+                "date": "2026-12-17",
+                "time": "20:00"
             }
         ]
     },
@@ -1042,7 +1046,13 @@ const movies = [
             "Romance"
         ],
         "synopsis": "En el Hong Kong de 1962, dos vecinos descubren que sus respectivas parejas mantienen una relación y desarrollan entre ellos un vínculo íntimo que nunca llega a convertirse en una relación convencional.",
-        "screenings": []
+        "screenings": [
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-03",
+                "time": "22:40"
+            }
+        ]
     },
     {
         "id": "isla-de-perros",
@@ -1136,7 +1146,7 @@ const movies = [
         "screenings": [
             {
                 "cinema": "Cines Embajadores",
-                "date": "2026-12-02",
+                "date": "2026-12-05",
                 "time": "22:30",
                 "version": "Embajadores Río"
             }
@@ -1400,7 +1410,12 @@ const movies = [
         ],
         "synopsis": "Durante las veinticuatro horas posteriores a un violento enfrentamiento con la policía, tres jóvenes de los suburbios de París afrontan la tensión, la frustración y la violencia de su entorno.",
         "screenings": [
-            
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-07",
+                "time": "16:00",
+                "version": "Embajadores Río"
+            }
         ]
     },
     {
@@ -1710,30 +1725,6 @@ const movies = [
             "Aventura"
         ],
         "synopsis": "Ponyo, una pequeña criatura marina que sueña con convertirse en humana, conoce al niño Sosuke y desarrolla un fuerte vínculo con él, desencadenando una serie de acontecimientos mágicos junto al mar.",
-        "screenings": []
-    },
-    {
-        "id": "por-un-punado-de-dolares",
-        "title": "Por un puñado de dólares",
-        "originalTitle": "Per un pugno di dollari",
-        "poster": "images/por-un-punado-de-dolares.jpg",
-        "director": "Sergio Leone",
-        "cast": [
-            "Clint Eastwood",
-            "Gian Maria Volontè",
-            "Marianne Koch",
-            "José Calvo",
-            "Margarita Lozano"
-        ],
-        "year": 1964,
-        "duration": 99,
-        "country": "Italia, España, Alemania",
-        "genres": [
-            "Western",
-            "Acción",
-            "Drama"
-        ],
-        "synopsis": "Un pistolero sin nombre llega a un pueblo fronterizo dominado por dos familias rivales y decide enfrentar a ambas para sacar provecho de su enfrentamiento.",
         "screenings": []
     },
     {
@@ -2206,7 +2197,14 @@ const movies = [
             "Drama"
         ],
         "synopsis": "Fred Madison, un músico de jazz que vive con su esposa Renee, recibe unos misteriosos vídeos que muestran lo que ocurre dentro de su propia casa. Tras ser acusado del asesinato de su mujer, Fred desaparece inexplicablemente de su celda y en su lugar aparece un joven mecánico que lleva una vida completamente diferente.",
-        "screenings": []
+        "screenings": [
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-04",
+                "time": "22:15",
+                "version": "Embajadores Río"
+            }
+        ]
     }, 
     {
         "id": "la-virgen-de-agosto",
@@ -2413,13 +2411,7 @@ const movies = [
             "Baile"
         ],
         "synopsis": "Documental que explora los hilos invisibles que conectan culturas y generaciones a través de la danza, tendiendo un puente entre la danza española y las danzas clásicas del sur de la India. La historia sigue a Mónica de la Fuente y su hija Nazaré, ambas bailarinas, en un viaje artístico y vital que une pasado y presente. Hace tres décadas, Mónica descubrió las artes escénicas del sur de la India; ahora es Nazaré quien emprende ese mismo camino para nutrirse de esa tradición y crear junto a su madre una nueva obra coreográfica.",
-        "screenings": [
-            {
-                "cinema": "Sala Equis",
-                "date": "2026-11-28",
-                "time": "19:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "bohemian-rhapsody",
@@ -2526,6 +2518,12 @@ const movies = [
                 "cinema": "Kinépolis Ciudad de la Imagen",
                 "date": "2026-12-17",
                 "time": "19:00"
+            },
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-13",
+                "time": "11:45",
+                "version": "Presentación con Juan Sanguino - Embajadores Río"
             }
         ]
     },
@@ -4839,7 +4837,7 @@ const movies = [
         "screenings": [
             {
                 "cinema": "Cines Embajadores",
-                "date": "2026-11-27",
+                "date": "2026-12-07",
                 "time": "22:30",
                 "version": "Embajadores Río"
             }
@@ -4989,23 +4987,7 @@ const movies = [
         "Comedia"
     ],
     "synopsis": "Ambientada en Italia durante el periodo de entreguerras, la historia sigue a Marco Pagot, un piloto veterano de la Primera Guerra Mundial que ha sufrido una extraña maldición convirtiéndolo en un hombre con cabeza de cerdo. Conocido como 'Porco Rosso', trabaja como cazarrecompensas persiguiendo a los piratas aéreos en el mar Adriático mientras lidia con su pasado y con un rival estadounidense.",
-    "screenings": [
-            {
-                "cinema": "Cines Verdi",
-                "date": "2026-11-27",
-                "time": "20:30"
-            },
-            {
-                "cinema": "Cines Verdi",
-                "date": "2026-11-28",
-                "time": "11:30"
-            },
-            {
-                "cinema": "Cines Verdi",
-                "date": "2026-11-29",
-                "time": "22:30"
-            }
-        ]
+    "screenings": []
     },
     {
     "id": "midsommar",
@@ -5819,7 +5801,13 @@ const movies = [
             "Música"
         ],
         "synopsis": "Retrato íntimo, libre y musical de Chicho Sánchez Ferlosio, un singular autor, poeta y compositor anarquista que vivía al margen de la industria comercial, cantando sus coplas, canciones populares y reflexiones sobre la vida, la política y la libertad. La película vuelve a las salas tras una restauración llevada a cabo por la ECAM, bajo la supervisión de Javier Mosqueda, a partir del negativo original en 16 mm.",
-        "screenings": []
+        "screenings": [
+            {
+                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
+                "date": "2026-12-03",
+                "time": "21:30"
+            }
+        ]
     },
     {
         "id": "scanners-ii-the-new-order",
@@ -6056,7 +6044,20 @@ const movies = [
             "Metacine"
         ],
         "synopsis": "Durante la representación teatral de 'Cinco horas con Mario', la actriz Lola Herrera y su expareja, el también actor Daniel Dicenta, discuten y exponen públicamente sus verdaderos conflictos conyugales, su separación y las huellas del pasado. Josefina Molina dirige este ejercicio pionero y catártico que borra los límites entre la ficción y la dolorosa realidad íntima.",
-        "screenings": []
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-15",
+                "time": "17:30",
+                "version": "Sesión en colaboración con RTVE, con presencia de la actriz protagonista Lola Herrera y de la presentadora Elena Sánchez."
+            },
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-30",
+                "time": "19:00",
+                "version": "Sesión en colaboración con RTVE, con presencia de la actriz protagonista Lola Herrera y de la presentadora Elena Sánchez."
+            }
+        ]
     },
     {
         "id": "esquilache-1989",
@@ -8329,13 +8330,7 @@ const movies = [
             "Deporte"
         ],
         "synopsis": "Un emocionante recorrido documental que rescata la historia de las primeras mujeres que, desafiando los prejuicios, las prohibiciones y la censura de principios de los años setenta en España, se atrevieron a romper barreras para jugar al fútbol y abrir el camino al deporte femenino en el país.",
-        "screenings": [
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-11-29",
-                "time": "12:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "corredora-2026",
@@ -9071,14 +9066,7 @@ const movies = [
             "Thriller psicológico"
         ],
         "synopsis": "Marie, una joven niñera y criada, está a punto de casarse con Christian, un rico viudo de mayor edad para quien trabaja. Pero Marie guarda un secreto vergonzoso. Durante la Segunda Guerra Mundial, mantuvo una relación íntima con un soldado alemán. Ahora, el pasado de Marie amenaza con alcanzarla y se ve obligada a hacer todo lo que esté en su mano para conservar su nueva posición como señora de la casa en medio de la anarquía de la posguerra.",
-        "screenings": [
-            {
-                "cinema": "Academia de Cine",
-                "date": "2026-11-27",
-                "time": "19:00",
-                "version": "Encuentro tras la proyección con la directora May el-Toukhy"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "timestamp-2025",
@@ -9949,7 +9937,14 @@ const movies = [
             "Cine de autor"
         ],
         "synopsis": "Toni, un chico gitano de 15 años, vive en el asentamiento irregular más grande de Europa, a las afueras de Madrid. Orgulloso de pertenecer a una familia de chatarreros, sigue a su abuelo a todas partes. Pero los derribos se acercan a su parcela y su abuelo se niega a marcharse, sea cual sea el sacrificio. En oscuras noches sin electricidad, mientras las leyendas de su infancia cobran vida, Toni debe elegir: enfrentarse a un futuro incierto o aferrarse a un mundo que se desvanece.",
-        "screenings": []
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-11",
+                "time": "17:30",
+                "version": "Sesión precedida de presentación y coloquio con la productora Marina García López, los actores Antonio Fernández Gabarre y Bilal Sedraoui, y la investigadora María García Mayo."
+            }
+        ]
     },
     {
         "id": "spain-is-not-different-2026",
@@ -10459,7 +10454,23 @@ const movies = [
             "Drama familiar"
         ],
         "synopsis": "A finales de los años 90, Sasha, una niña de ocho años, y su familia se mudan a una nueva casa en la isla de Vancouver. Esta nueva vida se verá afectada por el comportamiento cada vez más impredecible de Jeremy, el hijo mayor. Desesperados, sus padres se enfrentarán a una decisión complicada.",
-        "screenings": []
+        "screenings": [
+            {
+                "cinema": "Sala Equis",
+                "date": "2026-12-04",
+                "time": "20:00"
+            },
+            {
+                "cinema": "Sala Equis",
+                "date": "2026-12-08",
+                "time": "19:30"
+            },
+            {
+                "cinema": "Sala Equis",
+                "date": "2026-12-11",
+                "time": "18:00"
+            }
+        ]
     },
     {
         "id": "nosferatu-cine-con-piano-1922",
@@ -10537,13 +10548,7 @@ const movies = [
             "Cine de autor"
         ],
         "synopsis": "En la Upsala de principios del siglo XX, los hermanos Fanny y Alexander Ekdahl viven felices en el seno de una gran, teatral y acomodada familia dirigida por la matriarca Helena. Sin embargo, tras la repentina muerte de su padre, su madre Emilie contrae matrimonio con un austero, rígido y puritano obispo. Los niños se mudan a la sombriza residencia episcopal, donde el férreo control y los castigos del padrastro sumergen sus vidas en una pesadilla de la que intentarán escapar con la ayuda de la magia y el amor de los suyos.",
-        "screenings": [
-            {
-                "cinema": "Cines Renoir",
-                "date": "2026-12-01",
-                "time": "20:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "sesion-cortometrajes-terror-renoir-2026",
@@ -10769,13 +10774,7 @@ const movies = [
             "Cine clásico"
         ],
         "synopsis": "Durante la época de la Ley Seca, Leo es el capo irlandés que controla una ciudad norteamericana gracias a su astucia y a la ayuda de su mano derecha y consejero, Tom Reagan. Sin embargo, la frágil paz entre bandas se tambalea cuando Leo y Tom se disputan los favores de la misma mujer, la enigmática Verna, y estalla una guerra abierta contra el clan del gánster italiano Johnny Caspar. En medio de un laberinto de dobles juegos, chantajes y lealtades cruzadas, Tom tendrá que caminar por la cuerda floja para sobrevivir.",
-        "screenings": [
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-11-29",
-                "time": "12:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "salvar-al-soldado-ryan-1998",
@@ -12453,14 +12452,7 @@ const movies = [
             "Drama"
         ],
         "synopsis": "Roberto es un vividor que lleva una vida desordenada y bohemia en bares y tabernas de los barrios bajos, en donde se dedica a cantar y a jugar a las cartas, intentando embaucar a pardillos para sacar una tajada. Un día Alina, una joven profesora de piano, le oye cantar y le presenta una nueva perspectiva profesional que puede cambiar la vida de Roberto para siempre.",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-11-28",
-                "time": "19:00",
-                "version": "Presentación del libro “¡Al Hollywood parisino!” a cargo de Santiago Aguilar y Felipe Cabrerizo"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "a-santanotte-1922",
@@ -12782,28 +12774,6 @@ const movies = [
         "screenings": []
     },
     {
-        "id": "el-amor-solfeando-1930",
-        "title": "El amor solfeando",
-        "originalTitle": "El amor solfeando",
-        "poster": "images/el-amor-solfeando.jpg",
-        "director": "Robert Florey",
-        "cast": [
-            "Imperio Argentina",
-            "Estrellita Castro",
-            "Gabriel Gabrio",
-            "Lucien Callamand"
-        ],
-        "year": 1930,
-        "duration": 67,
-        "country": "España, Francia, Alemania",
-        "genres": [
-            "Comedia",
-            "Musical"
-        ],
-        "synopsis": "Sara es una mujer coqueta, casada, que mantiene una aventura con Fernando. En sus ausencias, le dice a su marido que va a ver al profesor de canto Ribera, que vive en el edificio. Y poco a poco ese “affaire” se entremezclará con varios líos amorosos y equívocos con otros vecinos implicados, como el portero de la finca, la vedette Lulú o diferentes estudiantes de canto.",
-        "screenings": []
-    },
-    {
         "id": "la-mujer-y-el-pelele-1929",
         "title": "La mujer y el pelele",
         "originalTitle": "La femme et le pantin",
@@ -12903,13 +12873,7 @@ const movies = [
             "Drama"
         ],
         "synopsis": "Tras varios años de matrimonio con Fanny, muere Honoré Panisse. Fanny entonces acabará contando a su hijo Cesariot que su verdadero padre no era Panisse, sino Marius, que dejó Marsella veinte años atrás y marchó durante mucho tiempo al extranjero y que ahora vive en una ciudad cercana a Marsella.",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-11-27",
-                "time": "19:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "no-quiero-volver-a-casa-2000",
@@ -13002,19 +12966,33 @@ const movies = [
         "poster": "images/la-dolorosa.jpg",
         "director": "Jean Grémillon",
         "cast": [
-            "Agustín Godoy",
             "Rosita Díaz Gimeno",
-            "Tulio Carminati",
-            "María Dalbaicín"
+            "Agustín Godoy",
+            "Mary Amparo Bosch",
+            "Pilar García",
+            "Eva López",
+            "María Anaya",
+            "Maruja Berges",
+            "Ramón Cebrián"
         ],
         "year": 1934,
         "duration": 85,
         "country": "España, Francia, Alemania",
         "genres": [
-            "Drama"
+            "Drama",
+            "Musical",
+            "Vida rural",
+            "Religión",
+            "Zarzuela"
         ],
         "synopsis": "Rafael es un pintor que acude a un monasterio para restaurar un fresco de La dolorosa. La modelo de la pintura obsesiona a Rafael, que se enamora de ella. Pero Dolores mantiene relaciones con Natalio. Rafael decidirá entonces ingresar como novicio en el monasterio. Pero Dolores será engañada por Natalio.",
-        "screenings": []
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-04",
+                "time": "19:00"
+            }
+        ]
     },
     {
         "id": "marcello-mio-2024",
@@ -13268,14 +13246,7 @@ const movies = [
             "Autobiografía"
         ],
         "synopsis": "Autorretrato del director Leos Carax, que responde sobre sí mismo con una panorámica de su filmografía y de su relación con el cine a lo largo de cuarenta años de carrera. Duración total de la sesión 90'.",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-11-27",
-                "time": "17:30",
-                "version": "Presentación y coloquio con el director Leos Carax"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "pusher-un-paseo-por-el-abismo-1996",
@@ -13299,42 +13270,7 @@ const movies = [
             "Crimen"
         ],
         "synopsis": "Frank es un criminal que trafica con drogas en las calles de Copenhague. Cuando le surge una oportunidad con un cliente, se da cuenta de que, si logra una buena negociación, podrá dar el golpe de su vida. Sin embargo, en medio de la operación irrumpe la policía. Frank tiene ahora que saldar su deuda, pues se ha quedado sin droga y sin dinero. La empresa va a resultar complicada.",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-11-27",
-                "time": "20:30"
-            }
-        ]
-    },
-    {
-        "id": "mientras-dure-la-guerra-2019",
-        "title": "Mientras dure la guerra",
-        "originalTitle": "Mientras dure la guerra",
-        "poster": "images/mientras-dure-la-guerra.jpg",
-        "director": "Alejandro Amenábar",
-        "cast": [
-            "Karra Elejalde",
-            "Santi Prego",
-            "Patricia López Arnaiz",
-            "Inen Cuesta",
-            "Mikel Bustamante"
-        ],
-        "year": 2019,
-        "duration": 107,
-        "country": "España, Argentina",
-        "genres": [
-            "Drama",
-            "Histórico"
-        ],
-        "synopsis": "Salamanca, verano de 1936. Miguel de Unamuno, rector de la universidad, apoya públicamente la sublevación militar con la esperanza de que ponga orden en el país, y el gobierno republicano lo destituye. La detención y el fusilamiento de amigos y colegas le harán replantearse su postura. La sesión se completa con la proyección de los cortometrajes documentales 'Franco en Salamanca I y II' (1937), material de archivo de noticiarios sobre la recepción a embajadores y discursos de la época. Duración total de la sesión 118'.",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-11-28",
-                "time": "17:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "pusher-ii-con-las-manos-ensangrentadas-2004",
@@ -13358,13 +13294,7 @@ const movies = [
             "Crimen"
         ],
         "synopsis": "Tonny sale de prisión y vuelve a estar en libertad. Esta vez, se ha propuesto hacer las cosas bien y no regresar a la cárcel; el primer paso es acudir a su padre. Aunque a éste no le hace ninguna gracia tener de vuelta a la oveja negra de la familia, decide darle una última oportunidad y le ofrece un puesto en su negocio. Tonny necesita el dinero y le atrae la idea de ser el padre del hijo de Charlotte, una prostituta. No obstante, el padre no llega a estar convencido del valor de su hijo; tanto es así, que llega a dar su visto bueno a un negocio de drogas bastante turbio...",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-11-28",
-                "time": "20:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "libertarias-1996",
@@ -13392,8 +13322,9 @@ const movies = [
         "screenings": [
             {
                 "cinema": "Cine Doré",
-                "date": "2026-11-29",
-                "time": "17:30"
+                "date": "2026-12-27",
+                "time": "17:30",
+                "version": "Sesión acompañada del cortometraje: La mujer y la guerra (Mauricio A. Sollin, 1938, DCP, B/N, 11'). Reportaje sobre el papel jugado por la mujer durante la república y la guerra civil, no solo por aquellas que tuvieron cargos de responsabilidad, sino también por las que lucharon en el frente y desde la retaguardia, sustituyendo estas últimas en trabajos considerados hasta entonces masculinos, a los desplazados al frente. Duración total de la sesión: 136'"
             }
         ]
     },
@@ -13419,13 +13350,7 @@ const movies = [
             "Crimen"
         ],
         "synopsis": "Milo ya no es el que era, ha envejecido y ganado peso. Le acompañamos a lo largo de un solo día, y desde luego no es uno de sus mejores días. Se encuentra bajo una enorme presión, ya que debe organizar la fiesta del 25 cumpleaños de su exigente hija, además de hacerse cargo de toda la comida. Además, se ve envuelto en un negocio de drogas; esta vez, algo nuevo: éxtasis. Milo no conoce esta sustancia –prefiere la clásica heroína– y las cosas no salen como esperaba. Es estafado con las pastillas y debe hacer grandes esfuerzos para salir de esa situación tan precaria.",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-11-29",
-                "time": "20:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "piscina-por-la-tarde-2026",
@@ -13559,14 +13484,7 @@ const movies = [
             "Documental"
         ],
         "synopsis": "Tras sufrir una agresión sexual durante un masaje en una sala de masajes de Madrid, la actriz Bàrbara Mestanza transforma su trauma en una obra de teatro para confrontar la pregunta que todos le hacen: «¿Por qué no hiciste nada?».",
-        "screenings": [
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-11-28",
-                "time": "12:00",
-                "version": "Coloquio con Bàrbara Mestanza"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "la-perra-2026",
@@ -14107,13 +14025,7 @@ const movies = [
             "Thriller"
         ],
         "synopsis": "Susana y Jorge deciden mudarse a una mansión frente a un lago, en busca de tranquilidad que les permita convertirse en padres. La obsesión de ella por quedar embarazada acaba por atraer al fantasma de una niña que busca una madre.",
-        "screenings": [
-            {
-                "cinema": "Casa de México",
-                "date": "2026-11-28",
-                "time": "19:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "no-me-sigas-2025",
@@ -14184,13 +14096,7 @@ const movies = [
             "Folk Horror"
         ],
         "synopsis": "Un hombre herido escapa de un ataque. En un pueblo, un policía investiga escalofriantes asesinatos de niños con los dientes extraídos. El caso revela un misterio de misticismo y leyendas sobre nahuales.",
-        "screenings": [
-            {
-                "cinema": "Casa de México",
-                "date": "2026-11-27",
-                "time": "19:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "soy-frankelda-2025",
@@ -14830,13 +14736,7 @@ const movies = [
             "Drama"
         ],
         "synopsis": "Esta es la historia de Willka y Phaxsi, una pareja de ancianos de más de ochenta años que viven abandonados en un lugar remoto de los Andes del Perú, a más de cinco mil metros de altura. Enfrentan la miseria y el inclemente paso del tiempo, rogando a sus dioses para que por fin llegue su único hijo a rescatarlos.",
-        "screenings": [
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-11-27",
-                "time": "17:45"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "cuelgamuros-una-historia-inexplicable-2026",
@@ -14852,14 +14752,7 @@ const movies = [
             "Documental"
         ],
         "synopsis": "En los años 60, un cruce de circunstancias permiten que el hijo de una familia represaliada por el franquismo acabe en el colegio-escolanía de niños cantores del Valle de Cuelgamuros, un capricho del dictador, recinto construido en gran parte por presos políticos republicanos. La geopolítica internacional une el interés de esa dictadura por romper su aislamiento, con el de Occidente por instalar una serie de bases militares en plena Guerra Fría. Al poco de la inauguración, llega a Cuelgamuros un destacado magnate japonés que posibilita una gira de conciertos de los niños cantores por el país del sol naciente lo que, al enterarse por un familiar, atrae la atención de aquel niño de un barrio obrero. Años más tarde, su familia rompe el silencio e informa a su joven hijo de las crímenes y calamidades sufridas como represaliados por la dictadura. A partir de ahí, Pepe comienza a documentar aquello de lo que entonces nadie hablaba: los crímenes impunes de la dictadura.",
-        "screenings": [
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-11-27",
-                "time": "19:45",
-                "version": "Coloquio con Pepe Galán (director)"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "todo-lo-que-fuimos-2024",
@@ -14880,14 +14773,7 @@ const movies = [
             "Drama"
         ],
         "synopsis": "Durante una protesta en Cisjordania, un adolescente palestino se ve implicado en un conflicto que sacude la vida de toda su familia. Conmocionada, su madre Hanan narra la historia familiar que abarca tres generaciones durante 70 años, a través de las tensiones políticas y emocionales que les condujeron a tan fatídico momento.",
-        "screenings": [
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-11-30",
-                "time": "19:30",
-                "version": "Embajadores Río - Coloquio con Amnistía Internacional"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "pon-tu-alma-en-la-mano-y-anda-2026",
@@ -15344,13 +15230,7 @@ const movies = [
             "Cine independiente"
         ],
         "synopsis": "Un grupo de jóvenes en plena época de drogas, en la que tomar ácido es la moda, comienza a experimentar. Pronto acabarán siendo esclavos de su propia locura, llegando a «estar presentes en abducciones alienígenas», olas de suicidios colectivos, actos de bisexualidad…",
-        "screenings": [
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-11-30",
-                "time": "22:15"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "iron-boy-2026",
@@ -15376,25 +15256,7 @@ const movies = [
             "Familiar"
         ],
         "synopsis": "Christophe, un chico de 11 años, intenta seguir los pasos de su padre ayudando en la granja familiar en la que viven. Pero todo cambia el día que tiene que llevar un corsé metálico por prescripción médica, que le obliga a desatender las tareas cotidianas de la granja. Este cambio repentino, sin embargo, dará a Christophe la oportunidad de descubrir nuevas pasiones como la natación o la música y hacer amistades que marcarán su vida para siempre.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-13",
-                "time": "12:00"
-            },
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-11-28",
-                "time": "15:50",
-                "version": "Doblada al español - Embajadores Río"
-            },
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-11-29",
-                "time": "15:50",
-                "version": "Doblada al español - Embajadores Río"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "con-hasan-en-gaza-2026",
@@ -15429,15 +15291,15 @@ const movies = [
         "screenings": [
             {
                 "cinema": "Cines Embajadores",
-                "date": "2026-11-30",
-                "time": "20:15",
-                "version": "Coloquio con Rubén Seca y Marta Medina"
-            },
-            {
-                "cinema": "Cines Embajadores",
                 "date": "2026-12-03",
                 "time": "20:15",
                 "version": "Coloquio con Rubén Seca"
+            },
+            {
+                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
+                "date": "2026-12-05",
+                "time": "17:00",
+                "version": "Presentación y coloquio con Rubén Seca"
             }
         ]
     },
@@ -15463,14 +15325,7 @@ const movies = [
             "Intriga"
         ],
         "synopsis": "Cuando naves extraterrestres comienzan a llegar a la Tierra, los altos mandos militares piden ayuda a una experta lingüista (Amy Adams) para intentar averiguar si los alienígenas vienen en son de paz o suponen una amenaza. Poco a poco la mujer intentará aprender a comunicarse con los extraños invasores, poseedores de un lenguaje propio, para dar con la verdadera y misteriosa razón de la visita extraterrestre… Adaptación del relato corto «The Story of Your Life» del escritor Ted Chiang, ganador de los reconocidos premios de ciencia ficción Hugo y Nebula.",
-        "screenings": [
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-12-01",
-                "time": "20:15",
-                "version": "Embajadores Río"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "prisioneros-2013",
@@ -16356,24 +16211,7 @@ const movies = [
             "Fantasía"
         ],
         "synopsis": "Por orden imperial, la familia Atreides debe hacerse cargo de la explotación del desértico planeta Arrakis, también llamado \"Dune\". Es el único planeta donde se encuentra la especia, una potente droga que es indispensable para los vuelos espaciales. Antes el planeta había sido gobernado por los Harkonen, cuyo despotismo había dejado una huella indeleble en la población. Cuando, con el beneplácito del emperador, los Harkonen atacan el planeta para recuperar el poder perdido, Paul, el hijo del duque Leto Atreides, tiene que huir al desierto. Allí, además de afrontar múltiples peligros, se le presenta una oportunidad de derrocar a los Harkonen.",
-        "screenings": [
-            {
-                "cinema": "Artistic Metropol",
-                "date": "2026-11-29",
-                "time": "19:40",
-                "version": "Doblada al español"
-            },
-            {
-                "cinema": "Artistic Metropol",
-                "date": "2026-11-30",
-                "time": "22:00"
-            },
-            {
-                "cinema": "Artistic Metropol",
-                "date": "2026-12-01",
-                "time": "22:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "erase-una-vez-el-diablo-1985",
@@ -16452,7 +16290,13 @@ const movies = [
             "Terror"
         ],
         "synopsis": "Karl es un escrupuloso propietario que cuida a sus jóvenes y atractivas inquilinas: Jessica, una ascendente estrella de la televisión; Harriet, una sensual y dinámica secretaria, y Sophie, una pianista de talento que disfruta de desenfrenadas fantasías sexuales con su novio... Todas ellas viven en los bien cuidados apartamentos de Karl. La única molestia es el \"tap tap tap\" de un ruido que se oye por las noches y que parece venir del ático que está encima de las habitaciones. Karl les ha dicho que son ratas, pero en realidad es él quien las está espiando. Una tras otra, las jóvenes serán sus víctimas.",
-        "screenings": []
+        "screenings": [
+            {
+                "cinema": "Artistic Metropol",
+                "date": "2026-12-07",
+                "time": "22:00"
+            }
+        ]
     },
     {
         "id": "llevate-mis-amores-2014",
@@ -16577,40 +16421,7 @@ const movies = [
             "Guerra Fría"
         ],
         "synopsis": "La relación entre el escritor ganador del Premio Nobel Thomas Mann y su hija Erika, actriz, escritora y piloto de carreras. En el apogeo de la Guerra Fría, y tras regresar a casa tras dieciséis años de exilio en Estados Unidos, Mann y su hija emprenden un desafiante y emotivo viaje por carretera atravesando una patria tan dividida como su propia familia.",
-        "screenings": [
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-12-04",
-                "time": "17:00"
-            },
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-12-05",
-                "time": "19:15"
-            },
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-12-06",
-                "time": "17:00"
-            },
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-12-03",
-                "time": "19:45",
-                "version": "Embajadores Río"
-            },
-            {
-                "cinema": "mk2 Cine Paz",
-                "date": "2026-12-14",
-                "time": "18:00",
-                "version": "Doblada al español"
-            },
-            {
-                "cinema": "mk2 Cine Paz",
-                "date": "2026-12-14",
-                "time": "20:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "recuerdo-tu-nombre-2025",
@@ -16628,14 +16439,7 @@ const movies = [
             "Feminismo"
         ],
         "synopsis": "La arqueóloga Laura Muñoz lucha contra el tiempo y el olvido para descubrir la verdad oculta en las fosas comunes de la Guerra Civil española. Sus manos descubren las historias de mujeres asesinadas y desaparecidas por ser libres, por ser valientes y por ser mujeres. Una investigación que revela cómo el cuerpo femenino ha sido históricamente un campo de batalla y cómo el silencio aún pesa sobre esa violencia en las guerras del presente.",
-        "screenings": [
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-11-29",
-                "time": "12:00",
-                "version": "Coloquio con Silvia Venegas"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "el-dia-mas-corto-2026",
@@ -16963,13 +16767,7 @@ const movies = [
             "Drama social"
         ],
         "synopsis": "Radu Jude realiza una versión libre, mordaz y clarividente del clásico de Octave Mirbeau, también filmado por Jean Renoir y Luis Buñuel. Un retrato de los días previos a Navidad de una empleada doméstica rumana apasionada por el teatro al servicio de una pareja acomodada de Burdeos interpretada por Mélanie Thierry y Vincent Macaigne. Estrenada en Cannes, la última película del provocador cineasta rumano es una sátira social mordaz sobre las contradicciones de una Europa que se proclama igualitaria.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-11-27",
-                "time": "18:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "adios-rios-2026",
@@ -16994,14 +16792,7 @@ const movies = [
             "Vida rural"
         ],
         "synopsis": "Los habitantes de una aldea de montaña resisten a la despoblación y el aislamiento. Eladio, el guarda forestal de la comarca, va en busca de una osa que deambula por el valle. Cuando Xacobo, un anciano de la aldea, se pierde en el monte, los acontecimientos se suceden de forma inesperada mientras se traman historias de cuidado, pérdida y resistencia. Con fotografía de Ion de Sosa, el debut de Sebastián Uría reúne memoria y paisaje en una película de aliento poético donde la naturaleza sigue su curso, sin que la nostalgia lo ocupe todo.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-11-27",
-                "time": "20:00",
-                "version": "Con la presencia del director"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "the-dreamed-adventure-2026",
@@ -17026,13 +16817,7 @@ const movies = [
             "Crimen"
         ],
         "synopsis": "En Svilengrad, una pequeña ciudad de Bulgaria en la frontera con Turquía y Grecia, Veska, una arqueóloga, se cruza con Said, un viejo conocido al que le han robado el coche. A medida que se reencuentran, Veska se ve cada vez más inmersa en el turbio mundo del que Said ha salido, y pronto se embarca en su propia exploración sobre las redes criminales que se esconden bajo la superficie de esta ciudad aparentemente inocente en las afueras de Europa. Cuando figuras de su pasado comienzan a acecharla, Veska se ve obligada a enfrentarse a la verdad. Tras Western, la cineasta alemana Valeska Grisebach vuelve al género con un thriller fronterizo que combina ficción y documental.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-11-27",
-                "time": "20:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "escaner-sesion-de-cortometrajes-2026",
@@ -17048,14 +16833,7 @@ const movies = [
             "Cortometraje"
         ],
         "synopsis": "Sesión de cortometrajes compuesta por tres obras:\n\n- A planet painted by hand (Martí Madaula, España-EE. UU.-Francia-Alemania, 2026, 18’): En el silencioso desierto del suroeste de Estados Unidos, un grupo de científicas simulan la colonización de Marte. Siguen protocolos, registran datos y viven sujetos a horarios precisos; y, sin embargo, en las pausas, lo ordinario se vuelve extraño. Se detiene en esos momentos para preguntarse cómo imaginamos la vida en un mundo que nunca hemos pisado.\n\n- School Shooters: Tú me mataste primero (Miguel Ariza, España-Alemania, 2026, 22’): Tras graduarse, Jaime y Chloe preparan durante el verano una matanza en su instituto. Con el eco de Elephant, de Gus Van Sant, el director vuelve la mirada a una juventud que encuentra en la rebeldía una forma de afirmarse. Un relato atravesado por la angustia adolescente, la nostalgia, el miedo y el amor, donde la pérdida de la amistad duele tanto como crecer.\n\n- 68 metros (Xacio Baño, España, 2026, 20’): Un túnel marca la frontera entre una pequeña aldea del interior de Galicia y el resto del mundo. Entre la posibilidad de salir y el deseo de inventar otro mundo, el cineasta vuelve sobre las imágenes que filmó allí años atrás para adentrarse en el territorio imaginario de la infancia.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-11-28",
-                "time": "17:00",
-                "version": "Con la presencia de los/as directores/as"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "un-arbre-es-un-arbre-2025",
@@ -17074,14 +16852,7 @@ const movies = [
             "Naturaleza"
         ],
         "synopsis": "Old Tjikko: un árbol de 9.550 años que se yergue solitario en la tundra sueca. Surtsey: una isla nacida hace apenas 63 años frente a las costas de Islandia. Lotus gomerythus: el último y único ejemplar conocido de una especie vegetal descubierta en las Islas Canarias. A través de estos tres principales ejes de observación, y de muchas otras imágenes reunidas mediante un proceso que se prolongó durante más de diez años, el fotógrafo Aleix Plademunt y el cineasta Carlos Marqués-Marcet plantean una meditación sobre cómo construimos nuestro mundo a partir de la mirada y sobre la compleja relación entre las imágenes y la palabra hablada.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-11-28",
-                "time": "18:30",
-                "version": "Con la presencia de los directores"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "le-vertige-unidentified-nonflying-objects-uno-2026",
@@ -17099,13 +16870,7 @@ const movies = [
             "Cortometraje"
         ],
         "synopsis": "Sesión doble compuesta por dos obras:\n\n- Unidentified Nonflying Objects (UNO) (Unidentifizierte Unflugobjekte (UUO)) (Sasha Svirsky, Alemania, 2026, 12'): Por duradero y estable que parezca, todo orden puede acabar desmoronándose cuando la realidad que queda fuera del sistema irrumpe en él y, como la materia orgánica, crece hasta atravesar los límites que ese orden impone.\n\n- Le vertige (Quentin Dupieux, Francia, 2026, 67'): Jacques va a casa de su amigo Bruno para darle una noticia importante: toda la humanidad vive en una simulación. El siempre provocador y delirante cineasta francés firma una comedia absurda y existencial en animación 3D sobre la filosofía barata y las teorías conspirativas.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-11-28",
-                "time": "19:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "seize-moments-de-ma-vie-ghazal-e-sorkh-2026",
@@ -17126,14 +16891,7 @@ const movies = [
             "Cortometraje"
         ],
         "synopsis": "Sesión doble compuesta por dos obras:\n\n- Ghazal-e Sorkh (Maryam Tafakory, Irán-Reino Unido-Francia, 2026, 19'): En 1976 se hizo un llamamiento a boicotear el Festival de Artes de Shiraz. Algunos artistas de renombre internacional se sumaron de inmediato. Otros lo hicieron a regañadientes. «Los gigantes no vienen este año», escribió el diario iraní Kayhan. Entre fragmentos de películas encargadas por el sah y las películas y los libros prohibidos en aquellos mismos años, se entretejen historias que nacen de poemas «generadores de delitos». Todas vuelven a un fuego que nunca dejó de arder.\n\n- Seize moments de ma vie (Albert Serra, Francia-España, 2026, 86'): En un gesto apoteósico, Ingrid Caven y los bañolinos Molforts se encuentran en un concierto único, catártico y anárquico que conmemora toda una vida dedicada al arte. Lejos de ser una recapitulación crepuscular o el testamento de una carrera, Seize moments de ma vie celebra la vanguardia, la pulsión creativa y la inspiración que trasciende en una experiencia cinematográfica singular.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-11-28",
-                "time": "21:00",
-                "version": "Con la presencia del director"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "heil-jupiter-2026",
@@ -17156,13 +16914,7 @@ const movies = [
             "Drama"
         ],
         "synopsis": "Rodeados por las grandiosas rocas de una playa mexicana, dos parejas de jóvenes pintores se saltan las normas morales establecidas, mientras una extraña y oscura figura los observa. Su audacia será juzgada y castigada, sellando sus destinos para siempre. El cineasta mexicano vuelve a ensanchar los límites del cine en este ataque frontal al poder, la falsa moral y a la violencia.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-11-29",
-                "time": "16:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "the-end-of-it-2026",
@@ -17189,13 +16941,7 @@ const movies = [
             "Drama"
         ],
         "synopsis": "La inmortalidad también cansa. En un futuro distópico donde la vida eterna ya es una realidad, Claire, una reconocida artista convertida en joyera de lujo, decide poner fin a una existencia consumida por el aburrimiento justo antes de cumplir 250 años. Decidida a convertir su despedida en una última reivindicación artística, su deseo choca con quienes no están preparados para dejarla marchar. Con Rebecca Hall, Gael García Bernal y Noomi Rapace al frente del reparto, esta ópera prima combina humor, terror y ciencia ficción para explorar la obsesión por la eterna juventud.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-11-29",
-                "time": "17:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "inauguracion-viva-carmen-daughters-of-the-late-colonel-2026",
@@ -17612,11 +17358,6 @@ const movies = [
         "screenings": [
             {
                 "cinema": "Sala Berlanga",
-                "date": "2026-12-01",
-                "time": "18:30"
-            },
-            {
-                "cinema": "Sala Berlanga",
                 "date": "2026-12-05",
                 "time": "20:30"
             }
@@ -17653,11 +17394,6 @@ const movies = [
         ],
         "synopsis": "Totó es un bondadoso huérfano que vive, igual que otros muchos desharrapados, en un mísero barrio de chabolas en las afueras de Milán. Cuando en los terrenos donde viven se descubre petróleo, Totó, tan ingenuo como bienintencionado, decide enfrentarse al poderoso señor Mobbi, el dueño del suelo. Aunque contiene elementos fantásticos, constituye con \"Ladrón de bicicletas\" y \"Umberto D.\" la gran trilogía neorrealista de De Sica.",
         "screenings": [
-            {
-                "cinema": "Sala Berlanga",
-                "date": "2026-12-01",
-                "time": "21:00"
-            },
             {
                 "cinema": "Sala Berlanga",
                 "date": "2026-12-04",
@@ -17898,23 +17634,7 @@ const movies = [
             "Trabajo/empleo"
         ],
         "synopsis": "Misael trabaja solo. Armado con su hacha, tala árboles en el bosque, acompañado de su perro. Una responsabilidad inesperada trastoca su vida, y el ritmo de sus días se va disolviendo poco a poco en una naturaleza salvaje donde la razón humana ya no tiene sentido.",
-        "screenings": [
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-11-27",
-                "time": "21:30"
-            },
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-11-28",
-                "time": "21:30"
-            },
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-11-29",
-                "time": "17:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "hester-street-1975",
@@ -17950,14 +17670,7 @@ const movies = [
             "Siglo XIX"
         ],
         "synopsis": "Drama de época sobre los inmigrantes judíos que llegaron a América a finales de 1800.",
-        "screenings": [
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-11-27",
-                "time": "19:00",
-                "version": "Presentación de Amalia Ulman"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "screening-lav-36-no-vi-que-se-movieran-los-petalos-1975-2025",
@@ -17974,14 +17687,7 @@ const movies = [
             "Cortometraje"
         ],
         "synopsis": "Sesión de cine experimental en 16 mm comisariada por Sofía Gil de Biedma y Alicia del Real (organizada por Master LAV y Círculo de Bellas Artes) compuesta por cuatro obras:\n\n- Elliptic (Els Van Riel, 2025, 30 min [16 mm])\n\n- Seeing the Rain (Chris Gallagher, 1981, 10 min [16 mm])\n\n- 31/75 Asyl (Kurt Kren, 1975, 8 min 26 s [16 mm])\n\n- Natura obscura (Paolo Gioli, 2003-2013, 8 min 10 s [16 mm])",
-        "screenings": [
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-11-28",
-                "time": "19:30",
-                "version": "16 mm — Presentación de Sofía Gil de Biedma y Alicia del Real (comisarias)"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "el-septimo-cielo-1927",
@@ -18012,13 +17718,7 @@ const movies = [
             "Cine mudo"
         ],
         "synopsis": "Chico (Charles Farrell) es un joven que trabaja en la limpieza de las alcantarillas de Paris. Diane (Janet Gaynor) es una chica muy desgraciada que es víctima de los abusos de su atrabiliaria hermana mayor. Un día, mientras ésta la golpea, Chico la rescata y se la lleva a vivir con él a su buhardilla, en el séptimo piso de un edificio de Montmartre.",
-        "screenings": [
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-11-29",
-                "time": "19:15"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "ensayo-final-para-utopia-2012",
@@ -18185,6 +17885,11 @@ const movies = [
                 "cinema": "Cines Renoir",
                 "date": "2026-12-22",
                 "time": "20:00"
+            },
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-23",
+                "time": "20:30"
             }
         ]
     },
@@ -18370,13 +18075,7 @@ const movies = [
             "Melodrama"
         ],
         "synopsis": "José Luis es el hijo de un acaudalado matrimonio que posee una fábrica de ropa interior masculina, en la que trabaja su novia Silvia. Cuando ella se queda embarazada, él promete casarse con ella a pesar de la oposición de sus padres. Con el fin de frustrar esa boda no deseada, la madre decide contratar a un joven aspirante a torero para que seduzca a la joven.",
-        "screenings": [
-            {
-                "cinema": "Cines Callao",
-                "date": "2026-11-27",
-                "time": "16:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "kiro-2026",
@@ -18441,13 +18140,7 @@ const movies = [
             "Religión"
         ],
         "synopsis": "En la ermita madrileña de San Antonio de la Florida, las jóvenes sumergían trece alfileres en agua bendita para adivinar cuántos pretendientes tendrían en el futuro. Desde la Lisboa medieval hasta las fiestas del Madrid actual, pasando por los frescos de Goya, 13 alfileres revive un milagro atribuido al santo para jugar con la fe y el deseo.",
-        "screenings": [
-            {
-                "cinema": "La Casa Encendida",
-                "date": "2026-11-28",
-                "time": "19:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "we-are-fugazi-from-washington-dc-2023",
@@ -18463,13 +18156,7 @@ const movies = [
             "Documental"
         ],
         "synopsis": "La película está compuesta por las grabaciones realizadas y aportadas por el público de la última actuación en directo de Fugazi, el 4 de noviembre de 2002 en The Forum de Londres, junto con material de archivo poco habitual de la banda, seleccionado por Joe Gross, Joseph Pattisall y Jeff Krulik. La película rinde homenaje a la extraordinaria fuerza de Fugazi como banda en directo: para que sus antiguos seguidores puedan recordarla y para que una nueva generación descubra lo que se perdió.",
-        "screenings": [
-            {
-                "cinema": "La Casa Encendida",
-                "date": "2026-11-28",
-                "time": "21:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "piel-de-asno-1970",
@@ -18705,13 +18392,7 @@ const movies = [
             "Colonialismo"
         ],
         "synopsis": "En 1819, Lázaro, un joven heredero español, Mei, una tejedora china, y Baptiste, un desertor del ejército haitiano luchan por encontrar su lugar y su humanidad en el tenso cruce de culturas del Caribe colonial, mientras se embarcan en la ambiciosa empresa de establecer una fábrica de seda en pleno corazón de la isla La Española.",
-        "screenings": [
-            {
-                "cinema": "Academia de Cine",
-                "date": "2026-11-27",
-                "time": "16:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "un-cabo-suelto-2025",
@@ -18739,13 +18420,7 @@ const movies = [
             "Policíaco"
         ],
         "synopsis": "Santiago, un cabo de la policía argentina, cruza la frontera hacia Uruguay huyendo de otros agentes policiales que lo andan buscando. Valiéndose de su uniforme, va inspeccionando puestos de comida regional, probando lácteos y embutidos para sobrevivir, al tiempo que intenta pasar desapercibido entre los lugareños. Sin dinero ni hospedaje, pero con empatía y astucia, comienza a tramar una nueva vida, recibiendo la ayuda de personajes locales que va cruzando en el camino e, incluso, encuentra a quien cree puede ser el amor de su vida.",
-        "screenings": [
-            {
-                "cinema": "Academia de Cine",
-                "date": "2026-11-30",
-                "time": "16:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "la-escopeta-nacional-1978",
@@ -18774,14 +18449,7 @@ const movies = [
             "Comedia negra"
         ],
         "synopsis": "Un fabricante catalán de porteros electrónicos viaja a Madrid, acompañado de su amante, para asistir a una cacería que él mismo ha organizado. Lo que pretende es relacionarse con gente de la alta sociedad española para promocionar su negocio. En la finca del marqués de Leguineche conoce a diversos personajes y vive multitud de situaciones tan absurdas como disparatadas.",
-        "screenings": [
-            {
-                "cinema": "Academia de Cine",
-                "date": "2026-11-30",
-                "time": "19:00",
-                "version": "Centenario Azcona (Encuentro tras la proyección con Cristóbal Garrido y Adolfo Valor)"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "el-pez-que-fuma-2025",
@@ -19025,13 +18693,7 @@ const movies = [
             "Drama"
         ],
         "synopsis": "Arménio, un antiguo combatiente de la guerra colonial portuguesa marcado por los recuerdos de Angola, es ingresado en una residencia de ancianos tras sufrir un problema de salud. Allí entabla una estrecha relación con Hermínia, una cuidadora de origen caboverdiano que lo obliga a confrontar los fantasmas de su pasado colonial y familiar.",
-        "screenings": [
-            {
-                "cinema": "Artistic Metropol",
-                "date": "2026-11-30",
-                "time": "20:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "el-cerebro-1988",
@@ -19061,13 +18723,7 @@ const movies = [
             "Televisión"
         ],
         "synopsis": "Al rebelde estudiante Tom Majelewski le envían a un famoso instituto de investigación psicológica en donde le someten, a pesar suyo, a experimentos de control mental dirigidos por el misterioso fundador del centro: el Dr. Blake. Plagado de alucinaciones, Tom pronto se entera del terrible secreto del instituto; un enorme cerebro capaz de provocar arbitrariamente en la gente actos de terrible violencia. Cuando el hambre del cerebro se hace insaciable, sólo queda Tom entre los hipnotizados ciudadanos para luchar contra la cruel amenaza.",
-        "screenings": [
-            {
-                "cinema": "Artistic Metropol",
-                "date": "2026-12-01",
-                "time": "22:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "la-virgen-de-la-tosquera-2025",
@@ -19098,14 +18754,7 @@ const movies = [
             "Familia"
         ],
         "synopsis": "Natalia, Mariela y Josefina son tres inseparables amigas que viven en las afueras de Buenos Aires y están locamente enamoradas de Diego, su amigo de la infancia. En un verano caluroso de 2001, tras el estallido de violencia que terminó en una profunda crisis económica y social, aparece Silvia, más mayor y más mundana, que cautiva a Diego. Natalia, decidida a reconquistar a Diego, pide ayuda a su abuela, Rita, que la adentrará en el reino de los hechizos y la magia negra.",
-        "screenings": [
-            {
-                "cinema": "Casa de América",
-                "date": "2026-11-30",
-                "time": "18:00",
-                "version": "Presentación de la productora Valeria Bistagnino"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "la-invasio-dels-barbars-2025",
@@ -19377,6 +19026,2489 @@ const movies = [
                 "version": "Proyección precedida del cortometraje 'El adiós' (Clara Roquet, 2015) + Coloquio con Sandra Tapia moderado por Lucía Tello"
             }
         ]
-    }
-
+    },
+    {
+    "id": "vampiros-a-la-sombra-1990",
+    "title": "Vampiros a la sombra",
+    "originalTitle": "Sundown: The Vampire in Retreat",
+    "poster": "images/vampiros-a-la-sombra-1990.jpg",
+    "director": "Anthony Hickox",
+    "cast": [
+        "David Carradine",
+        "Morgan Brittany",
+        "Bruce Campbell",
+        "Jim Metzler",
+        "Maxwell Caulfield",
+        "Deborah Foreman",
+        "M. Emmet Walsh",
+        "John Ireland",
+        "Dana Ashbrook"
+    ],
+    "year": 1990,
+    "duration": 104,
+    "country": "Estados Unidos",
+    "genres": [
+        "Comedia",
+        "Terror",
+        "Western"
+    ],
+    "synopsis": "Una comunidad de vampiros se establece en el oeste norteamericano, donde están lejos del apetito por la sangre humana. Pero la llegada de una familia de humanos se convierte en una gran tentación para ellos.",
+    "screenings": [
+            {
+            "cinema": "Artistic Metropol",
+            "date": "2026-12-08",
+            "time": "22:00"
+        }
+        ]
+    },
+    {
+        "id": "navidades-infernales-1980",
+        "title": "Navidades infernales",
+        "originalTitle": "You Better Watch Out",
+        "poster": "images/navidades-infernales-1980.jpg",
+        "director": "Lewis Jackson",
+        "cast": [
+            "Brandon Maggart",
+            "Jeffrey DeMunn",
+            "Dianne Hull",
+            "Andy Fenwick",
+            "Brian Neville",
+            "Joe Jamrog",
+            "Wally Moran",
+            "Gus Salud",
+            "Ellen McElduff",
+            "Brian Hartigan",
+            "Peter Neuman",
+            "Lance Holcomb"
+        ],
+        "year": 1980,
+        "duration": 100,
+        "country": "Estados Unidos",
+        "genres": [
+            "Terror",
+            "Slasher",
+            "Navidad"
+        ],
+        "synopsis": "Esta es la historia de un niño que ama la Navidad y que se queda traumatizado cuando se entera que Papá Noel no es real. Durante el resto de su vida, fabricará juguetes para intentar hacer realidad el espíritu navideño. Se obsesiona con el comportamiento de los niños y la calidad de los juguetes que fabrica. Cuando se encuentra con la hipocresía y el cinismo de muchas personas, reacciona provocando una ola de asesinatos navideños. En opinión del realizador de Pink Flamingos, John Waters, \"la mejor película navideña de todos los tiempos\".",
+        "screenings": [
+            {
+                "cinema": "Artistic Metropol",
+                "date": "2026-12-09",
+                "time": "22:00"
+            }
+        ]
+    },
+    {
+        "id": "el-samurai-y-el-prisionero-2026",
+        "title": "El samurái y el prisionero",
+        "originalTitle": "Kokurojo (The Samurai and the Prisoner)",
+        "poster": "images/el-samurai-y-el-prisionero-2026.jpg",
+        "director": "Kiyoshi Kurosawa",
+        "cast": [
+            "Masahiro Motoki",
+            "Masaki Suda",
+            "Yuriko Yoshitaka",
+            "Munetaka Aoki",
+            "Jô Odagiri",
+            "Tasuku Emoto",
+            "Ryōta Miyadate"
+        ],
+        "year": 2026,
+        "duration": 147,
+        "country": "Japón",
+        "genres": [
+            "Thriller",
+            "Drama",
+            "Intriga",
+            "Japón feudal",
+            "Crimen",
+            "Whodunit"
+        ],
+        "synopsis": "Cuando el señor Murashige Araki se rebela contra el tiránico Nobunaga Oda, se ve asediado entre los muros de su propio castillo. Aislado, se enfrenta a una serie de misteriosos crímenes que hacen añicos el frágil orden de su corte, sumiendo a la fortaleza en el miedo y la desconfianza. Con el ejército de Oda cada vez más cerca y un traidor escondido entre sus filas, Murashige se ve obligado a forjar una incómoda alianza con Kanbei Kuroda, un brillante pero peligroso estratega que se encuentra prisionero en las mazmorras. Con la ayuda de su esposa Chiyoho y de sus generales más leales, Murashige debe descubrir la verdad antes de que el castillo caiga.",
+        "screenings": [
+            {
+                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
+                "date": "2026-12-02",
+                "time": "21:15",
+                "version": "Precio reducido"
+            }
+        ]
+    },
+    {
+        "id": "fomos-ficando-sos-2025",
+        "title": "Fomos ficando sós",
+        "originalTitle": "Fomos ficando sós",
+        "poster": "images/fomos-ficando-sos-2025.jpg",
+        "director": "Adrián Canoura",
+        "cast": [
+            "Raúl Canoura"
+        ],
+        "year": 2025,
+        "duration": 81,
+        "country": "España",
+        "genres": [
+            "Documental"
+        ],
+        "synopsis": "Adrián se embarca en el barco donde su padre navegó durante más de treinta años: busca entender el silencio y la distancia que los marcó. Un retrato poético sobre la soledad, la memoria, las herencias de los oficios y el vínculo entre generaciones.",
+        "screenings": [
+            {
+                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
+                "date": "2026-12-03",
+                "time": "17:00",
+                "version": "Presentación y coloquio con Adrián Canoura e Irene Castro"
+            }
+        ]
+    },
+    {
+        "id": "espantapajaros-1973",
+        "title": "Espantapájaros",
+        "originalTitle": "Scarecrow",
+        "poster": "images/espantapajaros-1973.jpg",
+        "director": "Jerry Schatzberg",
+        "cast": [
+            "Al Pacino",
+            "Gene Hackman",
+            "Dorothy Tristan",
+            "Ann Wedgeworth",
+            "Richard Lynch",
+            "Eileen Brennan",
+            "Penelope Allen",
+            "Richard Hackman",
+            "Al Cingolani",
+            "Rutanya Alda"
+        ],
+        "year": 1973,
+        "duration": 112,
+        "country": "Estados Unidos",
+        "genres": [
+            "Drama",
+            "Road Movie",
+            "Buddy Film",
+            "Pobreza"
+        ],
+        "synopsis": "Max, un presidiario recién salido de la cárcel, maduro, camorrista y pendenciero, encuentra en la carretera, mientras hace autostop, a Lionel, un vagabundo sin destino, mucho más joven que él y de una gran ingenuidad y candidez, al que ofrece la posibilidad de unirse a él como socio en el negocio de lavado de automóviles que pretende montar en Pittsburgh, y con el que aspira a poner fin a su carrera de habitante perpetuo de todo tipo de prisiones. Lionel acepta y, a partir de ese momento, ambos inician un particular periplo viajando como autostopistas o colándose en los furgones de carga de los trenes.",
+        "screenings": [
+            {
+                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
+                "date": "2026-12-03",
+                "time": "19:00"
+            }
+        ]
+    },
+    {
+        "id": "out-of-the-blue-1980",
+        "title": "Out of the Blue",
+        "originalTitle": "Out of the Blue",
+        "poster": "images/out-of-the-blue-1980.jpg",
+        "director": "Dennis Hopper",
+        "cast": [
+            "Linda Manz",
+            "Dennis Hopper",
+            "Sharon Farrell",
+            "Don Gordon",
+            "Raymond Burr",
+            "Eric Allen",
+            "Fiona Brody",
+            "David L. Crowley",
+            "John Anderson",
+            "Jim Byrnes"
+        ],
+        "year": 1980,
+        "duration": 93,
+        "country": "Estados Unidos",
+        "genres": [
+            "Drama",
+            "Cine independiente USA",
+            "Drama social",
+            "Familia"
+        ],
+        "synopsis": "Cebe es una adolescente rebelde obsesionada con Elvis. Su padre está en prisión tras haber estrellado, en estado de ebriedad, su camión contra un autobús escolar, y su madre es una camarera adicta a las drogas. Con la puesta en libertad de Don, la familia intenta retomar el vínculo, pero el trauma del pasado se hace presente con fuerza.",
+        "screenings": [
+            {
+                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
+                "date": "2026-12-04",
+                "time": "19:00",
+                "version": "4K restaurado"
+            }
+        ]
+    },
+    {
+        "id": "el-amanecer-del-impresionismo-paris-1874-2025",
+        "title": "El amanecer del impresionismo, París 1874",
+        "originalTitle": "Dawn of Impressionism: Paris 1874",
+        "poster": "images/el-amanecer-del-impresionismo-paris-1874-2025.jpg",
+        "director": "Ali Ray",
+        "cast": [],
+        "year": 2025,
+        "duration": 90,
+        "country": "Reino Unido",
+        "genres": [
+            "Documental",
+            "Pintura"
+        ],
+        "synopsis": "En París en 1874 los impresionistas organizaron su primera exposición. Un momento clave de la historia del arte, narrado por la prensa, los artistas y los parisinos de la época.",
+        "screenings": [
+            {
+                "cinema": "Cines Conde Duque",
+                "date": "2027-02-04",
+                "time": "19:00"
+            }
+        ]
+    },
+    {
+        "id": "los-ojos-sin-rostro-1960",
+        "title": "Los ojos sin rostro",
+        "originalTitle": "Les Yeux sans visage",
+        "poster": "images/los-ojos-sin-rostro-1960.jpg",
+        "director": "Georges Franju",
+        "cast": [
+            "Pierre Brasseur",
+            "Alida Valli",
+            "Juliette Mayniel",
+            "Edith Scob",
+            "François Guérin",
+            "Alexandre Rignault",
+            "Béatrice Altariba"
+        ],
+        "year": 1960,
+        "duration": 90,
+        "country": "Francia",
+        "genres": [
+            "Terror",
+            "Thriller",
+            "Crimen",
+            "Asesinos en serie",
+            "Película de culto"
+        ],
+        "synopsis": "En París, un brillante y desquiciado cirujano rapta chicas con el fin de utilizar su piel para reconstruir la belleza de su hija, destrozada por un trágico accidente del que él se siente culpable.",
+        "screenings": [
+            {
+                "cinema": "Cines Renoir",
+                "date": "2026-12-17",
+                "time": "20:30"
+            }
+        ]
+    },
+    {
+        "id": "entre-fronteras-2025",
+        "title": "Entre fronteras",
+        "originalTitle": "Between Borders",
+        "poster": "images/entre-fronteras-2025.jpg",
+        "director": "Mark Freiburger",
+        "cast": [
+            "Stelio Savante",
+            "Gabriel Spahiu",
+            "Michael Paul Chan",
+            "Jude S. Walko",
+            "Alina Berzunteanu",
+            "Adrian Titieni",
+            "Ioan Paraschiv",
+            "Elizabeth Mitchell"
+        ],
+        "year": 2025,
+        "duration": 87,
+        "country": "Estados Unidos",
+        "genres": [
+            "Drama",
+            "Inmigración",
+            "Familia",
+            "Basado en hechos reales"
+        ],
+        "synopsis": "En pleno colapso de la Unión Soviética, la familia Petrosyan se ve obligada a abandonar su hogar en Azerbaiyán debido a la persecución que sufre por sus raíces armenias. Ivan, Violetta y sus dos hijas buscan comenzar una nueva vida en Rusia, pero allí vuelven a enfrentarse al rechazo y la discriminación.",
+        "screenings": [
+            {
+                "cinema": "Cines Verdi",
+                "date": "2026-12-02",
+                "time": "16:30"
+            },
+            {
+                "cinema": "Cines Verdi",
+                "date": "2026-12-03",
+                "time": "16:30"
+            }
+        ]
+    },
+    {
+        "id": "el-coleccionista-danes-de-delacroix-a-gauguin-2021",
+        "title": "El coleccionista danés: de Delacroix a Gauguin",
+        "originalTitle": "Exhibition On Screen: The Danish Collector - Delacroix To Gauguin",
+        "poster": "images/el-coleccionista-danes-de-delacroix-a-gauguin-2021.jpg",
+        "director": "David Bickerstaff",
+        "cast": [
+            "David Rintoul"
+        ],
+        "year": 2021,
+        "duration": 82,
+        "country": "Reino Unido",
+        "genres": [
+            "Documental",
+            "Pintura"
+        ],
+        "synopsis": "Durante muchos años nadie se interesó por el arte de los impresionistas. Artistas como Monet, Degas y Renoir fueron atacados y despreciados por la crítica y la sociedad quedando en la ruina como resultado. Entonces ocurrió algo extraordinario. Surgió una nueva corriente de coleccionistas y, en poco tiempo, estaban luchando por adquirir cualquier obra que pudieran encontrar de estos nuevos artistas radicales. Entre ellos estaba el visionario danés Wilhelm Hansen. Fue un momento en la historia del arte; lleno de drama, intriga y subterfugios.",
+        "screenings": [
+            {
+                "cinema": "Cines Verdi",
+                "date": "2026-12-09",
+                "time": "11:30"
+            },
+            {
+                "cinema": "Cines Verdi",
+                "date": "2026-12-09",
+                "time": "18:30"
+            }
+        ]
+    },
+    {
+        "id": "el-dulce-porvenir-1997",
+        "title": "El dulce porvenir",
+        "originalTitle": "The Sweet Hereafter",
+        "poster": "images/el-dulce-porvenir-1997.jpg",
+        "director": "Atom Egoyan",
+        "cast": [
+            "Ian Holm",
+            "Caerthan Banks",
+            "Sarah Polley",
+            "Tom McCamus",
+            "Gabrielle Rose",
+            "Alberta Watson",
+            "Maury Chaykin",
+            "Stephanie Morgenstern"
+        ],
+        "year": 1997,
+        "duration": 112,
+        "country": "Canadá",
+        "genres": [
+            "Drama",
+            "Drama judicial / Abogados/as",
+            "Vida rural",
+            "Zonas frías/polares"
+        ],
+        "synopsis": "Un autobús escolar se despeña montaña abajo y se hunde en un lago helado. En el accidente mueren todos los niños del pueblo. El abogado Mitchell Stevens se entrevista con los padres, reabre sus heridas del pasado y les propone llevar el caso a los tribunales.",
+        "screenings": [
+            {
+                "cinema": "Cines Verdi",
+                "date": "2026-12-10",
+                "time": "11:30"
+            },
+            {
+                "cinema": "Cines Verdi",
+                "date": "2026-12-10",
+                "time": "20:30"
+            }
+        ]
+    },
+    {
+        "id": "los-monaguillos-2025",
+        "title": "Los monaguillos",
+        "originalTitle": "Ministranci",
+        "poster": "images/los-monaguillos-2025.jpg",
+        "director": "Piotr Domalewski",
+        "cast": [
+            "Tobiasz Wajda",
+            "Bruno Blach-Baar",
+            "Mikolaj Juszczyk",
+            "Slawomir Orzechowski",
+            "Filip Juszczyk",
+            "Daria Kalinchuk",
+            "Tomasz Schuchardt",
+            "Kamila Urzedowska",
+            "Artur Paczesny",
+            "Katarzyna Pietruska",
+            "Dominika Bednarczyk",
+            "Michal Majnicz",
+            "Karolina Adamczyk"
+        ],
+        "year": 2025,
+        "duration": 106,
+        "country": "Polonia",
+        "genres": [
+            "Comedia",
+            "Drama"
+        ],
+        "synopsis": "A través de la mirada de un grupo de monaguillos, la película retrata el momento en que la infancia empieza a dejar paso a una comprensión más compleja del mundo. Entre la tradición religiosa, la familia y las expectativas de la comunidad, los jóvenes protagonistas descubren las contradicciones de los adultos mientras intentan definir sus propios principios. Con una puesta en escena natural y una gran sensibilidad hacia sus personajes, ofrece una reflexión sobre la pérdida de la inocencia, la amistad, la fe y la construcción de la identidad moral, componiendo un retrato honesto y profundamente humano del tránsito hacia la madurez. Una trama trepidante y sorprendente, junto con las soluciones poco convencionales a las que recurren los protagonistas, mantienen al espectador en vilo. En algunos momentos también provocan la risa, ya que la película contiene una buena dosis de humor.",
+        "screenings": [
+            {
+                "cinema": "Cineteca Madrid",
+                "date": "2026-12-02",
+                "time": "19:30"
+            }
+        ]
+    },
+    {
+        "id": "minghun-2023",
+        "title": "Minghun",
+        "originalTitle": "Minghun",
+        "poster": "images/minghun-2023.jpg",
+        "director": "Jan P. Matuszyński",
+        "cast": [
+            "Marcin Dorociński",
+            "Daxing Zhang",
+            "Natalia Bui",
+            "Ewelina Starejki",
+            "Wiktoria Gorodecka",
+            "Grażyna Sobocińska"
+        ],
+        "year": 2023,
+        "duration": 91,
+        "country": "Polonia",
+        "genres": [
+            "Drama"
+        ],
+        "synopsis": "Partiendo del antiguo ritual chino del matrimonio póstumo, la narración construye una historia de resonancia universal sobre el duelo, la memoria y los lazos que perduran más allá de la muerte. Sin recurrir al sentimentalismo, aborda el dolor de unos padres que han perdido a sus hijos desde la contención y la delicadeza, encontrando en la fricción entre culturas un espacio de diálogo y comprensión. Su sobria puesta en escena y la profundidad emocional de los personajes convierten esta propuesta en una reflexión serena sobre la despedida, el amor y la necesidad de hallar sentido incluso en la ausencia, recordando que las emociones esenciales trascienden cualquier frontera. A pesar de abordar un tema difícil, la película tiene muchos momentos de humor y se caracteriza por la ligereza y sutileza de su narración.",
+        "screenings": [
+            {
+                "cinema": "Cineteca Madrid",
+                "date": "2026-12-03",
+                "time": "19:30",
+                "version": "Incluye cortometraje 'Posdata. Reflexiones sobre mi oficio' (Hermanos Quay, Polonia, 2026, 14')"
+            }
+        ]
+    },
+    {
+        "id": "simona-kossak-2024",
+        "title": "Simona Kossak",
+        "originalTitle": "Simona Kossak",
+        "poster": "images/simona-kossak-2024.jpg",
+        "director": "Adrian Panek",
+        "cast": [
+            "Sandra Drzymalska",
+            "Jakub Gierszal",
+            "Agata Kulesza",
+            "Borys Szyc",
+            "Nika Wichlacz",
+            "Marianna Zydek",
+            "Marta Stalmierska",
+            "Olga Boladz",
+            "Dariusz Chojnacki",
+            "Robert Gonera",
+            "Tomasz Sapryk",
+            "Kacper Kuszewski",
+            "Paulina Zwierz",
+            "Orina Krajewska",
+            "Krystian Pesta",
+            "Arkadiusz Cyran"
+        ],
+        "year": 2024,
+        "duration": 100,
+        "country": "Polonia",
+        "genres": [
+            "Drama",
+            "Biográfico",
+            "Histórico",
+            "Naturaleza"
+        ],
+        "synopsis": "Inspirada en la extraordinaria vida de la célebre científica y ecologista polaca, esta obra propone mucho más que un retrato biográfico. Es la historia de una mujer que desafía las expectativas sociales para vivir de acuerdo con sus propias convicciones, estableciendo un vínculo excepcional con la naturaleza. Entre el drama personal y el amor al mundo salvaje, la película reflexiona sobre la libertad, la independencia y el compromiso con el medioambiente. Con una puesta en escena de gran fuerza visual, reivindica el valor de quienes se atreven a seguir un camino propio frente a la incomprensión de su entorno.",
+        "screenings": [
+            {
+                "cinema": "Cineteca Madrid",
+                "date": "2026-12-04",
+                "time": "17:30"
+            }
+        ]
+    },
+    {
+        "id": "mucha-mierda-2025",
+        "title": "Mucha mierda",
+        "originalTitle": "Mucha mierda",
+        "poster": "images/mucha-mierda-2025.jpg",
+        "director": "Alba Sotorra",
+        "cast": [
+            "José Carlos Plaza",
+            "Tina Sáinz",
+            "Alberto Alonso",
+            "Petra Martínez",
+            "Enriqueta Carballeira",
+            "Ana Belén",
+            "Rosa León",
+            "Marisa Paredes",
+            "Gloria Berrocal",
+            "José Sacristán",
+            "Juan Margallo",
+            "Vicente Cuesta",
+            "Alicia Sánchez",
+            "Joaquín Estefanía",
+            "Lola Blasco",
+            "Manuela Velasco",
+            "Carmen Morales",
+            "Carolina Yuste",
+            "Concha Velasco",
+            "Juan Diego",
+            "Rocío Durcal",
+            "Lola Flores"
+        ],
+        "year": 2025,
+        "duration": 84,
+        "country": "España",
+        "genres": [
+            "Documental",
+            "Años 70",
+            "Documental sobre cine",
+            "Trabajo/empleo",
+            "Teatro"
+        ],
+        "synopsis": "Ningún teatro de Madrid sube el telón el 4 de febrero de 1975. \"Por incomparecencia de los actores se suspende la función\", rezaban los carteles que colgaban de sus puertas. Es el primer día de una huelga histórica de actrices y actores que paralizará toda la actividad del país durante nueve días. Exigen lo que marca la ley: librar un día a la semana. Lo que comienza siendo una reivindicación laboral se convierte en un desafío político cuando figuras como Sara Montiel o Lola Flores apoyan el paro. Pese al intento de amordazar a la prensa, la noticia recorre el mundo. Los artistas reciben telegramas de apoyo de más de 80 países, incluidos nombres como Bernardo Bertolucci. La brigada político social se infiltra entre los huelguistas para controlar a los cabecillas y dinamitar la insólita unión de toda una profesión. El 8 de febrero la policía detiene a ocho huelguistas. Cuatro son encarcelados. Se les acusa de pertenecer a grupos terroristas. Ana Belén, Tina Sainz, Juan Diego, José Sacristán, Concha Velasco, Rocío Dúrcal, Marisa Paredes, Juan Margallo o Petra Martínez son solo algunos de los artistas que estuvieron en primera línea arriesgando su carrera e incluso su libertad. Esta es la historia, narrada por sus protagonistas, como nunca antes se ha contado. Sin censura.",
+        "screenings": [
+            {
+                "cinema": "Cineteca Madrid",
+                "date": "2026-12-04",
+                "time": "19:00",
+                "version": "Mesa redonda: La huelga de actores de 1975 (con David Lara, José Carlos Plaza, Amparo Climent, Almudena Cruz Yábar y Carlos Olalla)"
+            }
+        ]
+    },
+    {
+        "id": "pasos-perdidos-2015",
+        "title": "Pasos perdidos",
+        "originalTitle": "Pasos perdidos",
+        "poster": "images/pasos-perdidos-2015.jpg",
+        "director": "José Antonio Torres",
+        "cast": [],
+        "year": 2015,
+        "duration": 60,
+        "country": "España",
+        "genres": [
+            "Documental",
+            "Animación"
+        ],
+        "synopsis": "Pasos perdidos profundiza en la evolución del pensamiento democrático y la defensa de los derechos civiles en el seno del ejército español durante los siglos XIX y XX. El documental recorre procesos históricos fundamentales como las Cortes de Cádiz, el Sexenio Democrático y la Transición, poniendo especial foco en la Unión Militar Democrática (UMD). Esta organización clandestina desempeñó un papel estratégico crucial al desarticular movimientos golpistas que ponían en riesgo la estabilidad del país. Con el testimonio de prestigiosos especialistas y una propuesta visual que combina recreaciones animadas con material histórico real, la obra rinde homenaje a los militares que apostaron por la modernidad y la democracia.",
+        "screenings": [
+            {
+                "cinema": "Cineteca Madrid",
+                "date": "2026-12-05",
+                "time": "19:00",
+                "version": "Mesa redonda: Militares por la democracia (con José Antonio Torres, José Ignacio Domínguez, Teresa Franco Martínez, Almudena Cruz Yábar y Jaime Ruiz Reig)"
+            }
+        ]
+    },
+    {
+        "id": "sonata-2021",
+        "title": "Sonata",
+        "originalTitle": "Sonata",
+        "poster": "images/sonata-2021.jpg",
+        "director": "Bartosz Blaschke",
+        "cast": [
+            "Michal Sikorski",
+            "Malgorzata Foremniak",
+            "Lukasz Simlat",
+            "Konrad Kakol",
+            "Irena Melcer",
+            "Lech Dyblik",
+            "Jerzy Stuhr",
+            "Grazyna Sobocinska",
+            "Barbara Wypych",
+            "Roman Gancarczyk",
+            "Weronika Humaj",
+            "Cezary Lukaszewicz",
+            "Beata Schimscheiner",
+            "Anna Krotoska"
+        ],
+        "year": 2021,
+        "duration": 118,
+        "country": "Polonia",
+        "genres": [
+            "Drama"
+        ],
+        "synopsis": "La película cuenta la historia real de Grzegorz Płonka, un músico talentoso que durante años vivió en silencio tras ser diagnosticado erróneamente con autismo, cuando en realidad sufría una profunda pérdida auditiva. Esta emocionante historia acompaña el proceso de descubrimiento de un joven cuya vida cambia al encontrar una nueva forma de relacionarse con el mundo. La música se convierte en una herramienta de comunicación, crecimiento y afirmación personal, mientras la película explora temas como la inclusión, la empatía y la confianza en las propias capacidades. Con un tono cercano y profundamente humano, ofrece un relato esperanzador sobre el poder transformador de las oportunidades y la importancia de reconocer el talento allí donde otros solo perciben limitaciones. Una obra inspiradora que reivindica la perseverancia, el derecho a ser escuchado y la capacidad del arte para cambiar una vida. A lo largo de toda esta hermosa historia, el espectador está acompañado por los pintorescos paisajes de las montañas del sur de Polonia.",
+        "screenings": [
+            {
+                "cinema": "Cineteca Madrid",
+                "date": "2026-12-05",
+                "time": "19:30"
+            }
+        ]
+    },
+    {
+        "id": "perdida-de-equilibrio-2024",
+        "title": "Pérdida de equilibrio",
+        "originalTitle": "Utrata równowagi",
+        "poster": "images/perdida-de-equilibrio-2024.jpg",
+        "director": "Korek Bojanowski",
+        "cast": [
+            "Nel Kaczmarek",
+            "Tomasz Schuchardt",
+            "Angelika Smyrgala",
+            "Oskar Rybaczek",
+            "Mikolaj Matczak",
+            "Maria Wróbel",
+            "Maksymilian Piotrowski",
+            "Pola Jodlowiec",
+            "Kamila Janik",
+            "Tamara Arciuch",
+            "Andrzej Klak"
+        ],
+        "year": 2024,
+        "duration": 94,
+        "country": "Polonia",
+        "genres": [
+            "Drama",
+            "Cine dentro del cine"
+        ],
+        "synopsis": "Ambientada en una prestigiosa escuela de interpretación, la película examina las tensiones entre vocación, ambición y poder. A medida que sus protagonistas se enfrentan a los límites de la creación artística, plantea preguntas sobre la ética, la autoridad y el coste emocional de la búsqueda de la excelencia. Con un pulso narrativo intenso y un notable trabajo interpretativo, construye un retrato incisivo de las dinámicas que pueden surgir en los procesos de formación artística e invita a reflexionar sobre la delgada línea que separa la exigencia del abuso y el precio de perseguir el reconocimiento. La historia aborda el tema universal del acoso laboral de una manera ambigua e intrigante, creando una fuerte tensión.",
+        "screenings": [
+            {
+                "cinema": "Cineteca Madrid",
+                "date": "2026-12-06",
+                "time": "19:30"
+            }
+        ]
+    },
+    {
+        "id": "clausura-blaise-cuatro-perros-2026",
+        "title": "Clausura: Blaise + Cuatro perros",
+        "originalTitle": "Blaise + Cuatro perros",
+        "poster": "images/clausura-blaise-cuatro-perros-2026.jpg",
+        "director": "Varios autores (Néstor Fernández; Jean-Paul Guigue, Dimitri Planchon)",
+        "cast": [],
+        "year": 2026,
+        "duration": 120,
+        "country": "España, Francia",
+        "genres": [
+            "Animación",
+            "Comedia"
+        ],
+        "synopsis": "Sesión de clausura y entrega de premios que incluye las proyecciones de 'Cuatro perros' (Néstor Fernández | España, 2026, 9'), donde cuatro perros esperan a la salida de un supermercado y, hartos de quedarse fuera, deciden hacerse pasar por humanos disfrazándose con una gabardina, un sombrero y unas gafas de broma; y 'Blaise' (Jean-Paul Guigue, Dimitri Planchon | Francia, 2026, 81'), una sátira de clase y familia en animación cut-out sobre los miembros de la familia Savage y su hijo Blaise, de 16 años, quien se deja arrastrar por Joséphine a una revuelta tan violenta como absurda.",
+        "screenings": [
+            {
+                "cinema": "Cineteca Madrid",
+                "date": "2026-12-13",
+                "time": "20:00",
+                "version": "Sesión de clausura y entrega de premios. Con la presencia de Néstor Fernández"
+            }
+        ]
+    },
+    {
+        "id": "big-shark-2023",
+        "title": "Big Shark",
+        "originalTitle": "Big Shark",
+        "poster": "images/big-shark-2023.jpg",
+        "director": "Tommy Wiseau",
+        "cast": [
+            "Tommy Wiseau",
+            "Greg Sestero",
+            "Isaiah LaBorde",
+            "Erica Mary Gillheeney",
+            "Ashton Leigh",
+            "Mark Valeriano",
+            "Wayne Douglas Morgan",
+            "Thomas Johnston",
+            "Kaleb Naquin",
+            "Raul Phoenix",
+            "Jeff Pearson",
+            "Joseph Poliquin"
+        ],
+        "year": 2023,
+        "duration": 99,
+        "country": "Estados Unidos",
+        "genres": [
+            "Terror",
+            "Tiburones",
+            "Bomberos",
+            "Serie B"
+        ],
+        "synopsis": "Tres bomberos deberán salvar Nueva Orleans del ataque de un tiburón.",
+        "screenings": [
+            {
+                "cinema": "mk2 Cine Paz",
+                "date": "2027-02-03",
+                "time": "21:30"
+            }
+        ]
+    },
+    {
+        "id": "cortos-en-cine-el-dia-mas-corto-2025",
+        "title": "Cortos en cine: El día más corto",
+        "originalTitle": "Cortos en cine: El día más corto",
+        "poster": "images/cortos-en-cine-el-dia-mas-corto-2025.jpg",
+        "director": "Varios autores (Joel Cánovas, Guillermo Polo, Rubén Guindo, Polo Menárguez, Teresa Bellón, César F. Calvillo)",
+        "cast": [],
+        "year": 2025,
+        "duration": 90,
+        "country": "España",
+        "genres": [
+            "Cortometraje"
+        ],
+        "synopsis": "Sesión especial dentro de la iniciativa El día más corto [ED+C] para celebrar el solsticio de invierno, comisariada por José Luis Palacios y Beatriz Martínez (Coordinadora del Cortometraje Español), seguida de un coloquio con el público y los directores/equipos. Incluye:\n\n1. 21 de octubre (Joel Cánovas, 19'): el líder de un equipo policial de fuerzas especiales acude a un teatro tras un tiroteo masivo temiendo que su hijo esté dentro.\n\n2. Videoclub 2001 (Guillermo Polo, 16'): en el otoño de 2005, una joven rebelde hereda el videoclub de su padre y lucha por salvarlo para su familia y su barrio.\n\n3. Montecarlo 67 (Rubén Guindo, 20'): en el festival de televisión de 1967, Chicho Ibáñez Serrador y Pilar Miró animan a un joven Steven Spielberg tras no ganar un premio.\n\n4. Una vocal (Polo Menárguez, 14'): madre e hija afrontan recuerdos y tensiones en la sala de espera de un anatómico forense antes de reconocer al hombre que les destrozó la vida.\n\n5. In memoriam (Teresa Bellón, César F. Calvillo, 17'): una actriz de 40 años en plena crisis acude a la Academia de Cine para saber si saldría en el In Memoriam de los Goya si muriera.",
+        "screenings": [
+            {
+                "cinema": "mk2 Palacio de Hielo",
+                "date": "2026-12-14",
+                "time": "20:00",
+                "version": "Coloquio y análisis con el público y los directores/equipos"
+            }
+        ]
+    },
+    {
+        "id": "sesion-bugsploitation-the-bees-creepies-1978-2004",
+        "title": "Sesión BUGSPLOITATION (\"The Bees\" + \"Creepies\")",
+        "originalTitle": "The Bees + Creepies",
+        "poster": "images/sesion-bugsploitation-the-bees-creepies-1978-2004.jpg",
+        "director": "Varios autores (Alfredo Zacarías, Jeff Leroy)",
+        "cast": [
+            "John Saxon",
+            "John Carradine",
+            "Angel Tompkins",
+            "Claudio Brook",
+            "Alicia Encinas",
+            "Lisa Jay",
+            "Jeff Ryan",
+            "Phoebe Dollar",
+            "Calley Edmunds",
+            "Ron Jeremy",
+            "Garrett Clancy",
+            "Eric Flenner",
+            "Joe De Angelis",
+            "Corbin Timbrook"
+        ],
+        "year": "1978-2004",
+        "duration": 200,
+        "country": "México, Estados Unidos",
+        "genres": [
+            "Terror",
+            "Ciencia ficción",
+            "Thriller",
+            "Serie B",
+            "Insectos",
+            "Arañas"
+        ],
+        "synopsis": "Sesión doble de terror entomológico que arranca con THE BEES (1978), la respuesta mexicana a El Enjambre con John Carradine y abejas que derriban aviones de archivo. La invasión continúa con CREEPIES (2004), una delirante película de arañas gigantes rodada en vídeo con marionetas, efectos digitales antediluvianos y maquetas pirotécnica.",
+        "screenings": [
+            {
+                "cinema": "mk2 Palacio de Hielo",
+                "date": "2027-02-06",
+                "time": "11:30"
+            }
+        ]
+    },
+    {
+        "id": "cortometrajes-disonancia-espejismos-cine-y-derechos-humanos-2026-2022-2025",
+        "title": "Cortometrajes: Disonancia + Espejismos + Coloquio – Cine y Derechos Humanos 2026",
+        "originalTitle": "Disonancia + Espejismos",
+        "poster": "images/cortometrajes-disonancia-espejismos-cine-y-derechos-humanos-2026-2022-2025.jpg",
+        "director": "Varios autores (Raquel Larrosa, Alfonso Palazón)",
+        "cast": [],
+        "year": "2022-2025",
+        "duration": 59,
+        "country": "España",
+        "genres": [
+            "Drama",
+            "Documental",
+            "Cortometraje"
+        ],
+        "synopsis": "Sesión del ciclo Cine y Derechos Humanos 2026 compuesta por dos cortometrajes y coloquio con el productor Rafa Linares y el director Alfonso Palazón. Incluye:\n\n1. Disonancia (Raquel Larrosa, 2025, 25'): documental sobre Fatimetu Bucharaya, mujer saharaui que en 2019 fundó SMAWT, una asociación de mujeres voluntarias dedicadas a detectar minas antipersonas en los campamentos de refugiados saharauis de Tinduf, Argelia.\n\n2. Espejismos (Alfonso Palazón, 2022): desde los alrededores de un lugar desconocido, varios refugiados especialmente vulnerables comparten sus vivencias, sus antiguos hogares, sus sueños y sus proyectos incumplidos.",
+        "screenings": [
+            {
+                "cinema": "Sala Berlanga",
+                "date": "2026-12-15",
+                "time": "19:30",
+                "version": "Coloquio con Rafa Linares (productor) y Alfonso Palazón (director)"
+            }
+        ]
+    },
+    {
+        "id": "positivo-25-2026",
+        "title": "Positivo +25 con Coloquio – Cine y Derechos Humanos 2026",
+        "originalTitle": "Positivo +25",
+        "poster": "images/positivo-25-2026.jpg",
+        "director": "Pilar García Elegido",
+        "cast": [
+            "Josep Maria Tomàs"
+        ],
+        "year": 2026,
+        "duration": 92,
+        "country": "España",
+        "genres": [
+            "Documental"
+        ],
+        "synopsis": "Documental sobre la memoria del VIH y el derecho a la salud.",
+        "screenings": [
+            {
+                "cinema": "Sala Berlanga",
+                "date": "2026-12-16",
+                "time": "19:00",
+                "version": "Coloquio con Pilar García Elegido (directora) y Josep Maria Tomàs (protagonista)"
+            }
+        ]
+    },
+    {
+        "id": "leviticus-2026",
+        "title": "Leviticus",
+        "originalTitle": "Leviticus",
+        "poster": "images/leviticus-2026.jpg",
+        "director": "Adrian Chiarella",
+        "cast": [
+            "Joe Bird",
+            "Stacy Clausen",
+            "Mia Wasikowska",
+            "Jeremy Blewitt",
+            "Ewen Leslie",
+            "Davida McKenzie",
+            "Rose Flanagan",
+            "Julia Grace",
+            "Edwina Wren",
+            "Nicholas Hope",
+            "Tyallah Bullock"
+        ],
+        "year": 2026,
+        "duration": 86,
+        "country": "Australia",
+        "genres": [
+            "Terror",
+            "Fantástico",
+            "Thriller",
+            "Romance",
+            "Sobrenatural",
+            "Adolescencia",
+            "Homosexualidad",
+            "Thriller psicológico"
+        ],
+        "synopsis": "Dos adolescentes deben escapar de un ente violento que adopta la forma de la persona que más desean: el uno al otro.",
+        "screenings": []
+    },
+    {
+        "id": "bad-apples-2025",
+        "title": "Bad Apples",
+        "originalTitle": "Bad Apples",
+        "poster": "images/bad-apples-2025.jpg",
+        "director": "Jonatan Etzler",
+        "cast": [
+            "Saoirse Ronan",
+            "Eddie Waller",
+            "Nia Brown",
+            "Jacob Anderson",
+            "Rakie Ayola",
+            "Robert Emms",
+            "Sean Gilder",
+            "Jack Ashton",
+            "Kerry Howard",
+            "Jaye Jacobs",
+            "Kirris Riviere",
+            "Reena Dusila",
+            "Joanna van Kampen",
+            "Dorian Simpson",
+            "Martin Carroll"
+        ],
+        "year": 2025,
+        "duration": 99,
+        "country": "Reino Unido",
+        "genres": [
+            "Thriller",
+            "Comedia",
+            "Drama",
+            "Comedia negra",
+            "Enseñanza",
+            "Colegios & Universidad"
+        ],
+        "synopsis": "Maria, una maestra de primaria que se esfuerza por motivar a los niños de su clase, se ve obstaculizada por un alumno rebelde y caótico. Con su carrera en juego y el comportamiento del niño volviéndose incontrolable, toma una serie de malas decisiones que la llevan a llevarse accidentalmente a esta 'manzana podrida' a su casa y encerrarlo allí. Maria intenta desesperadamente rectificar, pero cuando la clase empieza a prosperar y tanto el personal docente como los padres se muestran encantados con la mejoría, se encuentra en una situación sumamente complicada.",
+        "screenings": [
+            {
+                "cinema": "Sala Equis",
+                "date": "2026-12-08",
+                "time": "21:30"
+            },
+            {
+                "cinema": "Sala Equis",
+                "date": "2026-12-16",
+                "time": "19:30"
+            }
+        ]
+    },
+    {
+        "id": "el-activista-2025",
+        "title": "El activista",
+        "originalTitle": "Aktyvistas",
+        "poster": "images/el-activista-2025.jpg",
+        "director": "Romas Zabarauskas",
+        "cast": [
+            "Robertas Petraitis",
+            "Gumuliauskas Vaclovas",
+            "Simas Kuliesius",
+            "Tekle Baroti",
+            "Elvinas Juodkazis",
+            "Redita Dominaityte",
+            "Lukas Malinauskas",
+            "Karolis Kasperavicius",
+            "Elzbieta Latenaite",
+            "Gintautas Bejeris",
+            "Denisas Kolomyckis",
+            "Vidmantas Fijalkauskas",
+            "Ausra Stukyte",
+            "Tauras Cizas"
+        ],
+        "year": 2025,
+        "duration": 94,
+        "country": "Lituania",
+        "genres": [
+            "Thriller",
+            "Nazismo",
+            "Homosexualidad",
+            "Infiltrados"
+        ],
+        "synopsis": "Cuando Deividas, un activista LGBTQ+ que organiza el primer Pride de Kaunas, es brutalmente asesinado, su novio Andrius decide investigar por su cuenta ante la indiferencia de la policía y de la sociedad. Para descubrir al culpable, se infiltra en un grupo neonazi radical y se adentra en un entorno marcado por el odio, la violencia y la homofobia. A medida que se acerca a la verdad, la línea entre la búsqueda de justicia y el deseo de venganza comienza a desdibujarse.",
+        "screenings": [
+            {
+                "cinema": "Sala Equis",
+                "date": "2026-12-09",
+                "time": "19:30",
+                "version": "Presentación y coloquio posterior con su director y coguionista, Romas Zabarauskas"
+            }
+        ]
+    },
+    {
+        "id": "2046-2004",
+        "title": "2046",
+        "originalTitle": "2046",
+        "poster": "images/2046-2004.jpg",
+        "director": "Wong Kar-Wai",
+        "cast": [
+            "Faye Wong",
+            "Gong Li",
+            "Takuya Kimura",
+            "Tony Leung Chiu-Wai",
+            "Zhang Ziyi"
+        ],
+        "year": 2004,
+        "duration": 128,
+        "country": "Hong Kong",
+        "genres": [
+            "Drama",
+            "Romance"
+        ],
+        "synopsis": "Un escritor que creía escribir sobre el futuro, en realidad estaba escribiendo sobre el pasado. En su novela, un misterioso tren salía de cuando en cuando con dirección al año 2046. Todos los que subían a él lo hacían con el mismo propósito: recobrar los recuerdos perdidos. Se decía que en 2046 nada cambiaba. Nadie sabía a ciencia cierta si eso era verdad, porque ninguno de los que viajaron regresó jamás. Con una excepción. Él estuvo allí. Se marchó voluntariamente. Quería cambiar.",
+        "screenings": [
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-10",
+                "time": "22:35",
+                "version": "Embajadores Río"
+            }
+        ]
+    },
+    {
+        "id": "la-tumba-de-las-luciernagas-1988",
+        "title": "La tumba de las luciérnagas",
+        "originalTitle": "Hotaru no Haka",
+        "poster": "images/la-tumba-de-las-luciernagas-1988.jpg",
+        "director": "Isao Takahata",
+        "cast": [],
+        "year": 1988,
+        "duration": 93,
+        "country": "Japón",
+        "genres": [
+            "Animación",
+            "Drama",
+            "Bélico",
+            "II Guerra Mundial",
+            "Infancia",
+            "Familia",
+            "Animación para adultos",
+            "Película de culto"
+        ],
+        "synopsis": "Segunda Guerra Mundial (1939-1945). Seita y Setsuko son hijos de un oficial de la marina japonesa que viven en Kobe. Un día, durante un bombardeo, no consiguen llegar a tiempo al búnker donde su madre los espera. Cuando después buscan a su madre, la encuentran malherida en la escuela, que ha sido convertida en un hospital de urgencia.",
+        "screenings": [
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-10",
+                "time": "22:30",
+                "version": "Embajadores Río"
+            }
+        ]
+    },
+    {
+        "id": "the-holiday-vacaciones-2006",
+        "title": "The Holiday (Vacaciones)",
+        "originalTitle": "The Holiday",
+        "poster": "images/the-holiday-vacaciones-2006.jpg",
+        "director": "Nancy Meyers",
+        "cast": [
+            "Cameron Diaz",
+            "Kate Winslet",
+            "Jude Law",
+            "Jack Black",
+            "Eli Wallach",
+            "Edward Burns",
+            "Rufus Sewell",
+            "Miffy Englefield",
+            "Emma Pritchard",
+            "Sarah Parish",
+            "Shannyn Sossamon",
+            "Bill Macy",
+            "Shelley Berman",
+            "Kathryn Hahn",
+            "John Krasinski"
+        ],
+        "year": 2006,
+        "duration": 138,
+        "country": "Estados Unidos",
+        "genres": [
+            "Romance",
+            "Comedia",
+            "Comedia romántica",
+            "Navidad"
+        ],
+        "synopsis": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+        "screenings": [
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-11",
+                "time": "19:30",
+                "version": "Presentación con Sara Ruizo - Embajadores Río"
+            }
+        ]
+    },
+    {
+        "id": "excalibur-1981",
+        "title": "Excalibur",
+        "originalTitle": "Excalibur",
+        "poster": "images/excalibur-1981.jpg",
+        "director": "John Boorman",
+        "cast": [
+            "Nicol Williamson",
+            "Nigel Terry",
+            "Cherie Lunghi",
+            "Nicholas Clay",
+            "Helen Mirren",
+            "Paul Geoffrey",
+            "Gabriel Byrne",
+            "Robert Addie",
+            "Liam Neeson",
+            "Patrick Stewart",
+            "Clive Swift",
+            "Niall O'Brien",
+            "Corin Redgrave",
+            "Keith Buckley",
+            "Charley Boorman",
+            "Ciarán Hinds"
+        ],
+        "year": 1981,
+        "duration": 140,
+        "country": "Reino Unido",
+        "genres": [
+            "Aventuras",
+            "Fantástico",
+            "Drama",
+            "Fantasía medieval",
+            "Espada y brujería"
+        ],
+        "synopsis": "Tras una larga y cruenta guerra, Uther Pendragon le ruega al mago Merlín que le ayude a seducir a la esposa de su nuevo aliado, el Duque de Cornwall. Merlín accede, pero a condición de que el fruto de esa unión le sea entregado. Esa misma noche, es concebido Arturo. Dieciocho años después, los nobles de un reino cuyo trono está vacante intentan apoderarse de Excalibur, la espada mágica que está incrustada en una piedra desde la muerte de Uther.",
+        "screenings": [
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-13",
+                "time": "11:45",
+                "version": "Presentación + proyección + coloquio - Embajadores Río"
+            }
+        ]
+    },
+    {
+        "id": "los-que-se-quedan-2023",
+        "title": "Los que se quedan",
+        "originalTitle": "The Holdovers",
+        "poster": "images/los-que-se-quedan-2023.jpg",
+        "director": "Alexander Payne",
+        "cast": [
+            "Paul Giamatti",
+            "Dominic Sessa",
+            "Da'Vine Joy Randolph",
+            "Carrie Preston",
+            "Gillian Vigman",
+            "Tate Donovan",
+            "Michael Malvesti",
+            "Pamela Jayne Morgan",
+            "Greg Chopoorian",
+            "Dustin Tucker",
+            "Ian Lyons",
+            "Bill Mootos",
+            "Howard Breslau",
+            "Osmani Rodriguez",
+            "Jon DiVito"
+        ],
+        "year": 2023,
+        "duration": 130,
+        "country": "Estados Unidos",
+        "genres": [
+            "Comedia",
+            "Drama",
+            "Comedia dramática",
+            "Años 70",
+            "Navidad",
+            "Colegios & Universidad",
+            "Enseñanza",
+            "Amistad"
+        ],
+        "synopsis": "Paul Hunham, un profesor cascarrabias de un prestigioso colegio americano, se ve obligado a permanecer en el campus durante las vacaciones de Navidad para velar por un puñado de estudiantes que no tienen a dónde ir. Contra todo pronóstico, la convivencia le llevará a forjar un insólito vínculo con uno de ellos, un inteligente y problemático muchacho con sus propios traumas, y con la jefa de cocina de la escuela, que acaba de perder un hijo en Vietnam.",
+        "screenings": [
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-21",
+                "time": "20:00",
+                "version": "Presentación con Albanta San Román - Embajadores Río"
+            }
+        ]
+    },
+    {
+        "id": "la-gran-familia-1962",
+        "title": "La gran familia",
+        "originalTitle": "La gran familia",
+        "poster": "images/la-gran-familia-1962.jpg",
+        "director": "Fernando Palacios",
+        "cast": [
+            "Alberto Closas",
+            "Amparo Soler Leal",
+            "José Isbert",
+            "José Luis López Vázquez",
+            "Paula Martel",
+            "María José Alfonso",
+            "Jaime Blanch",
+            "Pedro Mari Sánchez",
+            "Carlos Piñar",
+            "Chonette Laurent",
+            "Mircha Carven",
+            "Francisco Martínez Ligero",
+            "Manuel Martínez Ligero",
+            "Conchita Rodríguez del Valle",
+            "Oscar Lowy"
+        ],
+        "year": 1962,
+        "duration": 104,
+        "country": "España",
+        "genres": [
+            "Comedia",
+            "Drama",
+            "Familia",
+            "Navidad",
+            "Cine familiar"
+        ],
+        "synopsis": "Carlos (Alberto Closas) y Mercedes (Amparo Soler Leal) son padres de quince hijos de diferentes edades. Todos ellos viven junto con el abuelo (José Isbert) y dependen del trabajo de Carlos -aparejador pluriempleado- como único sustento de la familia, lo que los sitúa en constantes apuros económicos. A menudo también cuentan con la ayuda del padrino (José Luis López Vázquez), pastelero de profesión. A través de distintos episodios, se nos narra la vida cotidiana de esta gran familia numerosa: una jornada habitual y completa del clan; la primera comunión de dos de los hijos; los exámenes finales y las notas; las vacaciones en la Costa Dorada, época propicia para los romances veraniegos, y la llegada de la Navidad y sus días de celebraciones en familia.",
+        "screenings": [
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-22",
+                "time": "18:00",
+                "version": "Embajadores Río"
+            }
+        ]
+    },
+    {
+        "id": "carol-2015",
+        "title": "Carol",
+        "originalTitle": "Carol",
+        "poster": "images/carol-2015.jpg",
+        "director": "Todd Haynes",
+        "cast": [
+            "Cate Blanchett",
+            "Rooney Mara",
+            "Sarah Paulson",
+            "Kyle Chandler",
+            "Jake Lacy",
+            "Cory Michael Smith",
+            "Carrie Brownstein",
+            "John Magaro",
+            "Kevin Crowley",
+            "Ryan Wesley Gilreath",
+            "Trent Rowland",
+            "Jim Dougherty",
+            "Douglas Scott Sorenson",
+            "Nik Pajic"
+        ],
+        "year": 2015,
+        "duration": 118,
+        "country": "Reino Unido",
+        "genres": [
+            "Romance",
+            "Drama",
+            "Años 50",
+            "Homosexualidad",
+            "Drama romántico",
+            "Melodrama",
+            "Nochevieja / Año nuevo"
+        ],
+        "synopsis": "Nueva York, años 50. Therese Belivet (Rooney Mara), una joven dependienta de una tienda de Manhattan que sueña con una vida mejor, conoce un día a Carol Aird (Cate Blanchett), una mujer elegante y sofisticada que se encuentra atrapada en un matrimonio infeliz. Entre ellas surge una atracción inmediata, cada vez más intensa y profunda, que cambiará sus vidas para siempre.",
+        "screenings": [
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-28",
+                "time": "20:00",
+                "version": "Embajadores Río"
+            }
+        ]
+    },
+    {
+        "id": "los-de-la-mesa-10-1960",
+        "title": "Los de la mesa 10",
+        "originalTitle": "Los de la mesa 10",
+        "poster": "images/los-de-la-mesa-10-1960.jpg",
+        "director": "Simón Feldman",
+        "cast": [
+            "Emilio Alfaro",
+            "María Aurelia Bisutti",
+            "Luis Medina Castro",
+            "Menchu Quesada",
+            "Fernando Iglesias"
+        ],
+        "year": 1960,
+        "duration": 83,
+        "country": "Argentina",
+        "genres": [
+            "Drama",
+            "Romance"
+        ],
+        "synopsis": "El romance entre un joven mecánico de origen obrero, José, y una estudiante universitaria perteneciente a una familia acomodada, María, quienes deben enfrentarse con los conflictos que surgen de sus distintos mundos sociales.\n\nSesión acompañada de los cortometrajes:\n\n1. Aleph (Narcisa Hirsch, 2005, Argentina, 1'): collage de imágenes filmadas en distintos momentos de la vida de la artista que evocan la simultaneidad de pasado, presente y futuro, acompañado por su propia voz enumerando fragmentos de lo visto y vivido a modo de traducción visual del Aleph de Borges.\n\n2. Marabunta (Narcisa Hirsch, 1967, Argentina, 8'): registro del happening realizado junto a Marie Louise Alemann y Walter Mejía en octubre de 1967 a la salida del estreno de 'Blow-Up' en Buenos Aires, consistente en un esqueleto gigante femenino cubierto de comida y relleno de palomas vivas pintadas en colores fluorescentes con sonido de sirenas y música de Edgard Varèse.\n\nDuración total de la sesión: 92'",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-02",
+                "time": "17:30"
+            }
+        ]
+    },
+    {
+        "id": "marichi-tukulpan-2024",
+        "title": "Marichi Tukulpan",
+        "originalTitle": "Marichi Tukulpan",
+        "poster": "images/marichi-tukulpan-2024.jpg",
+        "director": "Paula Rodríguez Sickert",
+        "cast": [
+            "Margarita Canío Llanquinao"
+        ],
+        "year": 2024,
+        "duration": 93,
+        "country": "Chile, Argentina",
+        "genres": [
+            "Documental",
+            "Historia"
+        ],
+        "synopsis": "Margarita Canío Llanquinao, una joven académica mapuche, descubre en un archivo en Berlín los testimonios de prisioneros mapuche expulsados de sus territorios durante las invasiones militares que fundaron Argentina y Chile. Conmovida por el descubrimiento, emprende un viaje para seguir las rutas de deportación de sus antepasados.\n\nSesión acompañada de los cortometrajes:\n\n1. Culpa (Seba Calfuqueo, 2023, Chile, 9'): la obra trata las relaciones en torno a la colonización del Ngulumapu, territorio mapuche anexado a lo que hoy es Chile, y su impacto en el deterioro de la naturaleza. A través del cuerpo de la artista, acompañado de un relato escrito, pone de manifiesto la historia de usurpación que ha sufrido el pueblo mapuche a manos del Estado chileno, con especial atención al proceso de ocupación militar entre 1851 y 1883, conocido históricamente por el eufemismo “Pacificación de la Araucanía”.\n\n2. Cautín, primer paso (Rubén Ubeira, 1971, Chile, 12'): retrata la realidad de la comunidad de Cautín, mayoritariamente de origen mapuche, que vive en condiciones de pobreza y marginación económica como consecuencia de la usurpación de tierras producida durante el último siglo. A través del proceso de reforma agraria llevado a cabo por el gobierno de la Unidad Popular se busca revertir esta realidad y reconocer el valor histórico de este pueblo originario.\n\n3. Fernando y su gato (Ange Cayuman, 2024, Chile, 7'): Fernando Huaiquil era un niño que vivía en un asentamiento de Galvarino, en la provincia de Cautín, durante el golpe de Estado en Chile. En la película, evoca vívidamente la imagen de sí mismo cargando a su gato mientras formaba parte de una caravana de personas y animales que abandonaban sus hogares tras ser desalojados por los militares y obligados a trasladarse a casa de sus abuelos. Un viaje al territorio histórico a través de la memoria y el relato emocional.\n\nDuración total de la sesión: 135'",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-02",
+                "time": "19:00",
+                "version": "Sesión precedida de presentación a cargo de Ange Cayuman"
+            }
+        ]
+    },
+    {
+        "id": "el-seductor-1971",
+        "title": "El seductor",
+        "originalTitle": "The Beguiled",
+        "poster": "images/el-seductor-1971.jpg",
+        "director": "Don Siegel",
+        "cast": [
+            "Clint Eastwood",
+            "Geraldine Page",
+            "Jo Ann Harris",
+            "Elizabeth Hartman",
+            "Mae Mercer",
+            "Pamelyn Ferdin",
+            "Melody Thomas Scott",
+            "Peggy Drier",
+            "Pattye Mattick"
+        ],
+        "year": 1971,
+        "duration": 109,
+        "country": "Estados Unidos",
+        "genres": [
+            "Drama",
+            "Thriller",
+            "Intriga",
+            "Guerra de Secesión",
+            "Thriller psicológico"
+        ],
+        "synopsis": "Durante la Guerra de Secesión, un soldado de la Unión, John McBurney, es rescatado por una joven, Amy, que vive en un internado sureño de señoritas ubicado en el campo. La directora de la residencia, Martha, decidirá no denunciarlo porque está gravemente herido y necesita cuidados. Las mujeres se sentirán atraídos por el recién llegado, que a la vez que va recuperándose irá seduciendo a sus salvadoras con engaños y promesas.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-02",
+                "time": "20:30"
+            },
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-26",
+                "time": "20:30"
+            }
+        ]
+    },
+    {
+        "id": "tierra-y-libertad-1995",
+        "title": "Tierra y libertad",
+        "originalTitle": "Land and Freedom",
+        "poster": "images/tierra-y-libertad-1995.jpg",
+        "director": "Ken Loach",
+        "cast": [
+            "Ian Hart",
+            "Icíar Bollaín",
+            "Rosana Pastor",
+            "Tom Gilroy",
+            "Marc Martínez",
+            "Frédéric Pierrot",
+            "Sergi Calleja",
+            "Raffaele Cantatore",
+            "Pascal Demolon",
+            "Paul Laverty",
+            "Josep Magen",
+            "Jürgen Müller"
+        ],
+        "year": 1995,
+        "duration": 110,
+        "country": "Reino Unido",
+        "genres": [
+            "Bélico",
+            "Drama",
+            "Guerra Civil Española",
+            "Histórico"
+        ],
+        "synopsis": "Un obrero comunista de Liverpool viaja a España para combatir junto a la República durante la Guerra Civil y acaba enfrentándose no solo al fascismo, sino también a las fracturas internas del propio bando antifranquista.\n\nSesión acompañada del cortometraje:\n\nAguiluchos de la FAI por tierras de Aragón. Estampas de la revolución antifascista (1936, España, 19'): documental sobre la actividad de la columna Durruti en el Frente de Aragón durante los meses de julio y agosto de 1936.\n\nSesión precedida de la presentación del cómic: “España partida en dos” (Crítica), de Julián Casanova, Carlos Esquembre y Miguel Casanova.\n\nDuración total de la sesión: 140'",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-03",
+                "time": "17:30",
+                "version": "Presentación del cómic 'España partida en dos' a cargo de Julián Casanova, Carlos Esquembre y Miguel Casanova"
+            }
+        ]
+    },
+    {
+        "id": "aurora-de-esperanza-1937",
+        "title": "Aurora de esperanza",
+        "originalTitle": "Aurora de esperanza",
+        "poster": "images/aurora-de-esperanza-1937.jpg",
+        "director": "Antonio Sau",
+        "cast": [
+            "Félix de Pomés",
+            "Enriqueta Soler",
+            "Ana María Campoy",
+            "Román González “Chispita”",
+            "Pilar Torres",
+            "Modesto Cid",
+            "Juana Mansó",
+            "Gabriel Arbonies",
+            "Charlie Rivel"
+        ],
+        "year": 1937,
+        "duration": 60,
+        "country": "España",
+        "genres": [
+            "Drama",
+            "Bélico",
+            "Drama social"
+        ],
+        "synopsis": "Juan, obrero barcelonés, vuelve de vacaciones con su familia y descubre que ha perdido el trabajo. Agobiado por la miseria, envía a su mujer y sus hijos al pueblo y encabeza una marcha del hambre de parados. En pleno camino estalla la sublevación de julio de 1936 y los manifestantes se suman a la defensa de la República.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-03",
+                "time": "19:00"
+            },
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-18",
+                "time": "19:00"
+            }
+        ]
+    },
+    {
+        "id": "por-un-punado-de-dolares-1964",
+        "title": "Por un puñado de dólares",
+        "originalTitle": "Per un pugno di dollari",
+        "poster": "images/por-un-punado-de-dolares-1964.jpg",
+        "director": "Sergio Leone",
+        "cast": [
+            "Clint Eastwood",
+            "Gian Maria Volontè",
+            "Marianne Koch",
+            "Wolfgang Lukschy",
+            "Sieghardt Rupp",
+            "Joseph Egger",
+            "Antonio Prieto",
+            "José Calvo",
+            "Margarita Lozano",
+            "Daniel Martín",
+            "Benito Stefanelli",
+            "Mario Brega",
+            "Bruno Carotenuto",
+            "Aldo Sambrell",
+            "Raf Baldassarre",
+            "Luis Barboo"
+        ],
+        "year": 1964,
+        "duration": 95,
+        "country": "Italia, España, Alemania",
+        "genres": [
+            "Western",
+            "Spaghetti Western",
+            "Remake"
+        ],
+        "synopsis": "Un forastero sin nombre llega al polvoriento y fronterizo pueblo de San Miguel. Ahí descubre una fuerte rivalidad entre el clan de los Rojos y el de los Baxter. El recién llegado se pondrá de parte de los Rojos, pero secretamente ayudará también a los Baxter, en una estrategia para limpiar el lugar de indeseables y salir personalmente beneficiado con un puñado de dólares.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-03",
+                "time": "20:30"
+            },
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-09",
+                "time": "20:30"
+            }
+        ]
+    },
+    {
+        "id": "las-bicicletas-son-para-el-verano-1984",
+        "title": "Las bicicletas son para el verano",
+        "originalTitle": "Las bicicletas son para el verano",
+        "poster": "images/las-bicicletas-son-para-el-verano-1984.jpg",
+        "director": "Jaime Chávarri",
+        "cast": [
+            "Amparo Soler Leal",
+            "Agustín González",
+            "Victoria Abril",
+            "Alicia Hermida",
+            "Gabino Diego",
+            "Marisa Paredes",
+            "Patricia Adriani",
+            "Aurora Redondo",
+            "Laura del Sol",
+            "Emilio Gutiérrez Caba",
+            "Carlos Tristancho",
+            "Guillermo Marín",
+            "Miguel Rellán",
+            "Jorge de Juan"
+        ],
+        "year": 1984,
+        "duration": 100,
+        "country": "España",
+        "genres": [
+            "Drama",
+            "Guerra Civil Española",
+            "Años 30"
+        ],
+        "synopsis": "En vísperas de la guerra civil española en Madrid, Luisito, el hijo adolescente de Luis y Dolores, le pide a su padre que le compre una bicicleta para disfrutar y ligar con ella en verano, pero el padre decide aplazarlo, pues a Luisito le ha quedado la física. Por otra parte, la hermana mayor, Manolita, quiere ser actriz de teatro... Tras el alzamiento de los militares, Madrid queda en la zona republicana.\n\nSesión acompañada del cortometraje:\n\n18 de julio nº2 (Arturo Ruiz Castillo, 1936, 15'): documental sobre la vida en Madrid en los primeros meses de la guerra. La película habla de una ciudad que sigue su ritmo y apoya con entusiasmo el esfuerzo de guerra.\n\nDuración total de la sesión: 115'",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-04",
+                "time": "17:30"
+            },
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-17",
+                "time": "17:30"
+            }
+        ]
+    },
+    {
+        "id": "la-muerte-tenia-un-precio-1965",
+        "title": "La muerte tenía un precio",
+        "originalTitle": "Per qualche dollaro in più",
+        "poster": "images/la-muerte-tenia-un-precio-1965.jpg",
+        "director": "Sergio Leone",
+        "cast": [
+            "Clint Eastwood",
+            "Lee Van Cleef",
+            "Gian Maria Volontè",
+            "Mara Krupp",
+            "Luigi Pistilli",
+            "Klaus Kinski",
+            "Joseph Egger",
+            "Panos Papadopulos",
+            "Benito Stefanelli",
+            "Roberto Camardiel",
+            "Aldo Sambrell",
+            "Luis Rodríguez",
+            "Tomás Blanco",
+            "Lorenzo Robledo",
+            "Dante Maggio",
+            "Sergio Mendizábal"
+        ],
+        "year": 1965,
+        "duration": 130,
+        "country": "Italia, España, Alemania",
+        "genres": [
+            "Western",
+            "Spaghetti Western",
+            "Venganza",
+            "Película de culto"
+        ],
+        "synopsis": "Dos cazarrecompensas, conocidos como Manco y el Coronel Douglas Mortimer, aúnan sus fuerzas para capturar a Indio, un despiadado criminal que ha huido de prisión y que junto a su banda de sanguinarios esbirros se propone atracar el banco de El Paso para hacerse con un botín de casi un millón de dólares.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-04",
+                "time": "20:30"
+            },
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-10",
+                "time": "20:30"
+            }
+        ]
+    },
+    {
+        "id": "le-pere-noel-est-une-ordure-1982",
+        "title": "Le Père Noël est une ordure",
+        "originalTitle": "Le Père Noël est une ordure",
+        "poster": "images/le-pere-noel-est-une-ordure-1982.jpg",
+        "director": "Jean-Marie Poiré",
+        "cast": [
+            "Thierry Lhermitte",
+            "Anémone",
+            "Marie-Anne Chazel",
+            "Gérard Jugnot",
+            "Christian Clavier",
+            "Josiane Balasko",
+            "Bruno Moynot"
+        ],
+        "year": 1982,
+        "duration": 88,
+        "country": "Francia",
+        "genres": [
+            "Comedia",
+            "Navidad"
+        ],
+        "synopsis": "Nochebuena en París. Pierre y Thérèse, voluntarios de un teléfono de ayuda a personas en apuros, ven cómo su guardia se llena de visitantes indeseados: una embarazada desvalida, su novio violento disfrazado de Papá Noel y un travesti deprimido. La noche degenera en un caos que acaba con un cadáver del que hay que deshacerse.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-05",
+                "time": "17:30"
+            }
+        ]
+    },
+    {
+        "id": "la-hora-de-los-valientes-1998",
+        "title": "La hora de los valientes",
+        "originalTitle": "La hora de los valientes",
+        "poster": "images/la-hora-de-los-valientes-1998.jpg",
+        "director": "Antonio Mercero",
+        "cast": [
+            "Gabino Diego",
+            "Leonor Watling",
+            "Adriana Ozores",
+            "Luis Cuenca",
+            "Héctor Colomé",
+            "Javier Bódalo",
+            "Ramón Langa",
+            "Ramón Agirre",
+            "Aten Soria",
+            "Juan José Otegui",
+            "Josep Maria Pou",
+            "Carlos Kaniowsky",
+            "Marisol Ayuso",
+            "Txema Blasco",
+            "Mariano Venancio"
+        ],
+        "year": 1998,
+        "duration": 113,
+        "country": "España",
+        "genres": [
+            "Drama",
+            "Guerra Civil Española",
+            "Pintura"
+        ],
+        "synopsis": "Al inicio de la Guerra Civil Española los cuadros del Museo del Prado son enviados a Valencia. Sin embargo, Manuel, un celador de la pinacoteca, encontrará un retrato de Goya extraviado y se lo llevará a su casa para conservarlo de la barbarie, una custodia en la que se jugará la vida, al tiempo que dará cobijo también a una joven desesperada, Carmen, cuya familia ha muerto en los bombardeos.\n\nSesión acompañada de los cortometrajes:\n\n1. Defensa de Madrid 1 (Ángel Villatoro, 1936, 12'): la actriz Montserrat Blanch, vestida de \"maja\", recita una arenga patriótica invitando a los madrileños a emular los gloriosos hechos del 2 de mayo de 1808.\n\n2. Defensa de Madrid 2 (Ángel Villatoro, 1937, 10'): tras unas imágenes aéreas de Madrid, parcialmente rodadas sobre una maqueta, la locución presenta una asamblea de vecinos, en un pueblo de los alrededores de Madrid, en la que los agitadores plantean la necesidad de abandonar la zona ante el avance de las fuerzas nacionalistas.\n\nDuración total de la sesión: 135'",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-05",
+                "time": "19:00"
+            },
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-22",
+                "time": "20:30"
+            }
+        ]
+    },
+    {
+        "id": "el-bueno-el-feo-y-el-malo-1966",
+        "title": "El bueno, el feo y el malo",
+        "originalTitle": "Il buono, il brutto, il cattivo",
+        "poster": "images/el-bueno-el-feo-y-el-malo-1966.jpg",
+        "director": "Sergio Leone",
+        "cast": [
+            "Clint Eastwood",
+            "Lee Van Cleef",
+            "Eli Wallach",
+            "Aldo Giuffrè",
+            "Rada Rassimov",
+            "Mario Brega",
+            "Luigi Pistilli",
+            "Aldo Sambrell",
+            "Enzo Petito",
+            "Claudio Scarchilli",
+            "Al Mulock",
+            "John Bartha",
+            "Livio Lorenzon",
+            "Antonio Molino Rojo",
+            "Sandro Scarchilli",
+            "Chelo Alonso",
+            "Elsa Zabala"
+        ],
+        "year": 1966,
+        "duration": 162,
+        "country": "Italia, España, Alemania",
+        "genres": [
+            "Western",
+            "Spaghetti Western",
+            "Guerra de Secesión",
+            "Película de culto"
+        ],
+        "synopsis": "En tiempos de la Guerra de Secesión. tres cazadores de recompensan acaban uniéndose, por necesidad y en una alianza inestable, con el fin de encontrar un formidable botín de oro enterrado en un cementerio desconocido.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-05",
+                "time": "20:00"
+            },
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-17",
+                "time": "20:00"
+            }
+        ]
+    },
+    {
+        "id": "el-hombre-robado-2007",
+        "title": "El hombre robado",
+        "originalTitle": "El hombre robado",
+        "poster": "images/el-hombre-robado-2007.jpg",
+        "director": "Matías Piñeiro",
+        "cast": [
+            "María Villar",
+            "Romina Paula",
+            "Ana Cambre",
+            "Francisco García Faure",
+            "Daniel Gilman Calderón",
+            "Sabrina Korn",
+            "Nicolas Malusardi",
+            "Julia Martínez Rubio",
+            "Alejandro Sirkin"
+        ],
+        "year": 2007,
+        "duration": 91,
+        "country": "Argentina",
+        "genres": [
+            "Drama"
+        ],
+        "synopsis": "El libro Campaña en el Ejército Grande de Domingo Faustino Sarmiento es la armadura de clave para esta fantasía sentimental que se organiza alrededor de Mercedes Montt, una joven argentina que trabaja de guía en el Museo de Arte Español Enrique Larreta, pero que ocupa sus ratos libres en la lectura apasionada de este texto sarmientino que aplica desprejuiciadamente a la vida sentimental y laboral de aquellos que la rodean: su pareja, Leandro López Jordán; su amiga, Leticia Lamadrid; el novio de su amiga, Andrés Rademil y la sospechada amiga del novio de la amiga, Clara Virasoro. De esta manera, los complots son posibles; los sistemas casi perfectos y los enredos, entonces, probables.\n\nSesión acompañada del cortometraje:\n\nJ'ai oublié (Eduardo Williams, Nahuel Pérez Biscayart, 2014, Vietnam, Francia, 28'): trépense ahí, saltemos, los campos son verdes y las casas grises. Somos muy chiquitos y siento que los poros de mi piel se están agrandando.\n\nDuración total de la sesión: 119'",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-09",
+                "time": "17:30"
+            }
+        ]
+    },
+    {
+        "id": "el-amor-solfeando-1930",
+        "title": "El amor solfeando",
+        "originalTitle": "El amor solfeando",
+        "poster": "images/el-amor-solfeando-1930.jpg",
+        "director": "Robert Florey",
+        "cast": [
+            "Imperio Argentina",
+            "Valentín Parera",
+            "Alady",
+            "Florelle",
+            "Julia Lajos",
+            "José Ortiz de Zárate",
+            "Carlos San Martín",
+            "Luis Torrecilla",
+            "Lolo Trillo"
+        ],
+        "year": 1930,
+        "duration": 67,
+        "country": "España, Francia, Alemania",
+        "genres": [
+            "Comedia"
+        ],
+        "synopsis": "Sara es una mujer coqueta, casada, que mantiene una aventura con Fernando. En sus ausencias, le dice a su marido que va a ver al profesor de canto Ribera, que vive en el edificio. Y poco a poco ese “affaire” se entremezclará con varios líos amorosos y equívocos con otros vecinos implicados, como el portero de la finca, la vedette Lulú o diferentes estudiantes de canto.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-09",
+                "time": "19:00",
+                "version": "35MM (copia incompleta conservada pero el argumento del film puede seguirse sin problema)"
+            }
+        ]
+    },
+    {
+        "id": "la-lengua-de-las-mariposas-1999",
+        "title": "La lengua de las mariposas",
+        "originalTitle": "La lengua de las mariposas",
+        "poster": "images/la-lengua-de-las-mariposas-1999.jpg",
+        "director": "José Luis Cuerda",
+        "cast": [
+            "Fernando Fernán Gómez",
+            "Manuel Lozano",
+            "Uxía Blanco",
+            "Gonzalo Uriarte",
+            "Jesús Castejón",
+            "Guillermo Toledo",
+            "Celso Bugallo",
+            "Tamar Novas",
+            "Elena Fernández",
+            "Alexis de los Santos",
+            "Tatán",
+            "Roberto Vidal Bolaño",
+            "Celso Parada",
+            "Antonio Lagares",
+            "Milagros Jiménez"
+        ],
+        "year": 1999,
+        "duration": 97,
+        "country": "España",
+        "genres": [
+            "Drama",
+            "Años 30",
+            "Infancia",
+            "Enseñanza",
+            "Colegios & Universidad"
+        ],
+        "synopsis": "España, 1936. Moncho es un niño dulce y bueno, de sonrisa tímida, que se encuentra marginado en la escuela. Encontrará, sin embargo, la tutela del sabio Don Gregorio, su profesor, que le abrirá los ojos a la belleza y le enseñará a disfrutar de los misterios de la naturaleza y la complejidad de la vida.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-10",
+                "time": "17:30",
+                "version": "Presentación del libro 'Rafael Azcona. Lo que no pudo ser' a cargo de Santiago Aguilar y Bernardo Sánchez"
+            },
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-16",
+                "time": "19:00",
+                "version": "Sesión acompañada del cortometraje: La república protege a sus niños (1938, España, DCP, B/N, 11'). El Ministerio de Instrucción Pública y Sanidad del gobierno republicano realiza este documental sobre el cuidado a los hijos de los caídos en combate. Detalles sobre su estancia en la residencia infantil 'Santiago Rusiñol'. Duración total de la sesión: 108'"
+            }
+        ]
+    },
+    {
+        "id": "mala-junta-2016",
+        "title": "Mala junta",
+        "originalTitle": "Mala junta",
+        "poster": "images/mala-junta-2016.jpg",
+        "director": "Claudia Huaiquimilla",
+        "cast": [
+            "Francisco Pérez-Bannen",
+            "Francisca Gavilán",
+            "Ariel Mateluna",
+            "Sebastián Ayala",
+            "Rosa Ramírez",
+            "Andrew Bargsted"
+        ],
+        "year": 2016,
+        "duration": 89,
+        "country": "Chile",
+        "genres": [
+            "Drama",
+            "Adolescencia"
+        ],
+        "synopsis": "Cuando Tano reincide en un delito es enviado a vivir con su padre al campo, donde se hace amigo de un tímido joven mapuche llamado Cheo. Un conflicto político y las turbulentas relaciones con sus padres los desafían a enfrentarse a los prejuicios con los que cargan en su complicada adolescencia.\n\nSesión acompañada de los cortometrajes:\n\n1. Mapu Kufüll (Seba Calfuqueo, 2020, Chile, 5'): Mapu Kufüll (mariscos terrestres) es la forma de designar a los hongos en mapudungun. Este “cuento” animado reflexiona sobre la perspectiva cosmológica del pueblo mapuche en relación con la recolección de hongos y cómo estos han sido un símbolo de resistencia para esta comunidad.\n\n2. Trankal kura / Piedra trueno (Francisco Huichaqueo, 2022, Chile, 9'): filmada en la localidad de Chamichaco, en Ercilla (Chile), la película recoge los bailes del choike purün y del kollón purün. Estas danzas tuvieron lugar en un territorio familiar que hoy está ocupado por una empresa forestal.\n\nDuración total de la sesión: 100'",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-10",
+                "time": "19:00"
+            }
+        ]
+    },
+    {
+        "id": "angelina-o-el-honor-de-un-brigadier-1935",
+        "title": "Angelina o el honor de un brigadier",
+        "originalTitle": "Angelina o el honor de un brigadier",
+        "poster": "images/angelina-o-el-honor-de-un-brigadier-1935.jpg",
+        "director": "Louis King, Miguel de Zárraga",
+        "cast": [
+            "Rosita Díaz Gimeno",
+            "José Crespo",
+            "Enrique de Rosas",
+            "Julio Peña",
+            "Rina De Liguoro",
+            "Juan Torena",
+            "Andrés de Segurola",
+            "Romualdo Tirado",
+            "Ligia de Golconda",
+            "Francisco Moreno",
+            "José Peña"
+        ],
+        "year": 1935,
+        "duration": 79,
+        "country": "Estados Unidos",
+        "genres": [
+            "Comedia"
+        ],
+        "synopsis": "Madrid, 1880. La joven Angelina, prometida del formal Germán, se deja seducir por el apuesto Rodolfo y huye con él, arrojando sobre su familia una mancha imperdonable. El brigadier, guardián inflexible del honor familiar, sale con Germán en persecución de los amantes.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-11",
+                "time": "19:00"
+            }
+        ]
+    },
+    {
+        "id": "occidente-y-sabotaje-1962",
+        "title": "Occidente y sabotaje",
+        "originalTitle": "Occidente y sabotaje",
+        "poster": "images/occidente-y-sabotaje-1962.jpg",
+        "director": "Ana Mariscal",
+        "cast": [
+            "Tomás Blanco",
+            "Fernando Cebrián",
+            "Ana Mariscal",
+            "George Rigaud",
+            "Ángel del Pozo",
+            "Manuel Zarzo",
+            "Adriano Domínguez",
+            "Venancio Muro"
+        ],
+        "year": 1962,
+        "duration": 110,
+        "country": "España",
+        "genres": [
+            "Drama"
+        ],
+        "synopsis": "Años 60. Ramón y Enrique son dos terroristas con un pasado republicano y afiliación en las Brigadas Internacionales. Llegarán a Madrid para llevar a cabo un atraco al Banco España e implicarse en actividades subversivas con la idea de desestabilizar el país. A medida que avanzan en sus planes se irán enfrentado a las fuerzas de seguridad.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-11",
+                "time": "20:30",
+                "version": "Copia restaurada por Filmoteca Española - Sesión precedida de presentación"
+            },
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-29",
+                "time": "20:30",
+                "version": "Copia restaurada por Filmoteca Española - Sesión precedida de presentación"
+            }
+        ]
+    },
+    {
+        "id": "pelisky-1999",
+        "title": "Pelíšky",
+        "originalTitle": "Pelíšky",
+        "poster": "images/pelisky-1999.jpg",
+        "director": "Jan Hřebejk",
+        "cast": [
+            "Michael Beran",
+            "Miroslav Donutil",
+            "Simona Stašová",
+            "Jiří Kodet",
+            "Emília Vášáryová",
+            "Bolek Polívka",
+            "Jaroslav Dušek",
+            "Eva Holubová",
+            "Kristýna Nováková"
+        ],
+        "year": 1999,
+        "duration": 115,
+        "country": "República Checa",
+        "genres": [
+            "Comedia",
+            "Drama",
+            "Comedia dramática"
+        ],
+        "synopsis": "La historia de dos familias vecinas de una casa en la Praga de la década de los 60. Las ideologías que defienden son contrarias, procomunistas o anticomunistas, y eso les mantiene en permanente conflicto. Además, los padres y los hijos están separados por un abismo emocional y social. Para unos los hijos son unos rebeldes y para otros los padres son simplemente idiotas.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-12",
+                "time": "17:30"
+            }
+        ]
+    },
+    {
+        "id": "romancero-marroqui-1939",
+        "title": "Romancero marroquí",
+        "originalTitle": "Romancero marroquí",
+        "poster": "images/romancero-marroqui-1939.jpg",
+        "director": "Carlos Velo, Enrique Domínguez Rodiño",
+        "cast": [
+            "Documental"
+        ],
+        "year": 1939,
+        "duration": 102,
+        "country": "España",
+        "genres": [
+            "Documental",
+            "Guerra Civil Española"
+        ],
+        "synopsis": "Documental que recoge el espíritu y el trabajo cotidiano de la familia del campesino Aalami. El recorrido de éste por la zona en busca de trabajo, su contacto con la ciudad, los zocos, las fiestas, los pueblos nómadas, su aislamiento en el ejército, y su intervención en la Guerra Civil Española. Tiene la intención de rendir homenaje a la participación del pueblo marroquí al lado de las tropas franquistas durante la contienda española.\n\nSesión acompañada del cortometraje:\n\n¡En pie la juventud! (por la independencia de España) (1937, España, 17'): documental producido durante la Guerra Civil Española por el bando republicano, con el fin de animar a la movilización a los jóvenes españoles para luchar frente al avance de las tropas nacionales.\n\nDuración total de la sesión: 119'",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-12",
+                "time": "19:00"
+            },
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-",
+                "time": "19:00"
+            }
+        ]
+    },
+    {
+        "id": "gipsy-queen-2019",
+        "title": "Gipsy Queen",
+        "originalTitle": "Gipsy Queen",
+        "poster": "images/gipsy-queen-2019.jpg",
+        "director": "Hüseyin Tabak",
+        "cast": [
+            "Alina Serban",
+            "Tobias Moretti",
+            "Irina Kurbanova",
+            "Catrin Striebeck",
+            "Sarah Carcamo Vallejos",
+            "Aslan Yilmaz Tabak",
+            "Aleksandar Jovanovic",
+            "Sergiu Costache",
+            "Sorin Mihai",
+            "Jürgen Blin"
+        ],
+        "year": 2019,
+        "duration": 113,
+        "country": "Alemania, Austria",
+        "genres": [
+            "Drama",
+            "Boxeo"
+        ],
+        "synopsis": "Alina, madre soltera romaní repudiada por su familia, vive en Hamburgo, en donde trata de sacar adelante a sus dos hijos. Descubrirá un ring en un sótano y conocerá a un antiguo boxeador, que le dejará entrenar para luchar y poder sacar adelante a su familia.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-12",
+                "time": "20:30",
+                "version": "Presentación a cargo de Ismael Cortés y coloquio moderado por María García Mayo"
+            }
+        ]
+    },
+    {
+        "id": "naquerar-2026",
+        "title": "Naquerar",
+        "originalTitle": "Naquerar",
+        "poster": "images/naquerar-2026.jpg",
+        "director": "José Romero, Patricio Hidalgo",
+        "cast": [
+            "Documental"
+        ],
+        "year": 2026,
+        "duration": 78,
+        "country": "España",
+        "genres": [
+            "Documental",
+            "Baile"
+        ],
+        "synopsis": "Documental dirigido por José Romero y Patricio Hidalgo que recupera la historia de Camelamos naquerar (“queremos hablar”, en lenguaje caló) a través de imágenes de archivo, testimonios y nuevas interpretaciones. Creada en 1976 por el poeta José Heredia Maya y el bailaor y coreógrafo Mario Maya, esta obra unió poesía, danza y música para denunciar la discriminación sufrida por el colectivo gitano y reclamar el reconocimiento de su identidad cultural.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-13",
+                "time": "17:30",
+                "version": "Sesión precedida de presentación a cargo de Ismael Cortés y de coloquio moderado por María García Mayo, con presencia del director José Romero"
+            }
+        ]
+    },
+    {
+        "id": "mientras-dure-la-guerra-2019",
+        "title": "Mientras dure la guerra",
+        "originalTitle": "Mientras dure la guerra",
+        "poster": "images/mientras-dure-la-guerra-2019.jpg",
+        "director": "Alejandro Amenábar",
+        "cast": [
+            "Karra Elejalde",
+            "Eduard Fernández",
+            "Santi Prego",
+            "Patricia López Arnaiz",
+            "Inma Cuevas",
+            "Nathalie Poza",
+            "Luis Bermejo",
+            "Mireia Rey",
+            "Tito Valverde",
+            "Luis Callejo",
+            "Luis Zahera",
+            "Carlos Serrano-Clark",
+            "Ainhoa Santamaría",
+            "Itziar Aizpuru",
+            "Pep Tosar"
+        ],
+        "year": 2019,
+        "duration": 107,
+        "country": "España, Argentina",
+        "genres": [
+            "Drama",
+            "Años 30",
+            "Guerra Civil Española",
+            "Franquismo"
+        ],
+        "synopsis": "Salamanca, verano de 1936. Miguel de Unamuno, rector de la universidad, apoya públicamente la sublevación militar con la esperanza de que ponga orden en el país, y el gobierno republicano lo destituye. La detención y el fusilamiento de amigos y colegas le harán replantearse su postura.\n\nSesión acompañada del cortometraje:\n\nFranco en Salamanca I y II (1937, 11'): materiales producidos para su oferta a noticiarios extranjeros. La banda sonora consta nada más de sonido ambiente y diálogos, lo que indica que en la mezcla final se pondría la locución en el idioma concreto del país al que fueran finalmente destinadas las imágenes.\n\nExisten dos versiones muy similares de esta obra:\n\nLa versión I \"A los niños alemanes\" recoge la recepción al embajador alemán en Salamanca, Franco trabajando en su despacho habla a la cámara, y termina con un pequeño discurso de la niña Carmen Franco Polo \"Carmencita\", que acaba con la frase \"un beso a todos los niños del mundo\".\n\nLa versión II \"A los niños españoles\" incluye los planos de Franco trabajando en su despacho y su discurso hablando a cámara. Además, la niña \"Carmencita\" da un pequeño discurso, que termina, a diferencia de la versión I, con la frase: \"¡Viva España!\".",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-13",
+                "time": "20:30"
+            }
+        ]
+    },
+    {
+        "id": "el-perro-que-no-calla-2021",
+        "title": "El perro que no calla",
+        "originalTitle": "El perro que no calla",
+        "poster": "images/el-perro-que-no-calla-2021.jpg",
+        "director": "Ana Katz",
+        "cast": [
+            "Daniel Katz",
+            "Valeria Lois",
+            "Julieta Zylberberg",
+            "Carlos Portaluppi",
+            "Raquel Bank",
+            "Facundo Gambandé",
+            "Mirella Pascual"
+        ],
+        "year": 2021,
+        "duration": 73,
+        "country": "Argentina",
+        "genres": [
+            "Drama"
+        ],
+        "synopsis": "Sebastián es un diseñador gráfico de treinta y pico que vive en Buenos Aires junto a su perra Rita. Cuando la deja sola, Rita llora sin parar, provocando constantes quejas de los vecinos. Ante la imposibilidad de resolver el problema, Sebastián la lleva a la oficina, pero su jefa le plantea un ultimátum: el trabajo o la mascota. Sin dudarlo, elige a Rita y renuncia. Este gesto marca el inicio de un recorrido impredecible que lo llevará a reinventarse en diversos trabajos y lugares.\n\nSesión acompañada del cortometraje:\n\nFragmentos desde el exilio (Pablo Martín Weber, 2018, Argentina, 24'): una dictadura intergaláctica envía a un Agente a La Tierra para estudiar a los humanos. Éste se radica en Córdoba, durante las elecciones del 2015. Juntando información descubre un misterioso secreto sobre los orígenes del Universo. El Agente se contacta con sus compañeros a espaldas de su gobierno poniendo en peligro su vida.\n\nDuración total de la sesión: 97'",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-15",
+                "time": "19:00"
+            }
+        ]
+    },
+    {
+        "id": "la-libertad-2001",
+        "title": "La libertad",
+        "originalTitle": "La libertad",
+        "poster": "images/la-libertad-2001.jpg",
+        "director": "Lisandro Alonso",
+        "cast": [
+            "Misael Saavedra",
+            "Humberto Estrada",
+            "Rafael Estrada",
+            "Omar Didino",
+            "Javier Didino"
+        ],
+        "year": 2001,
+        "duration": 73,
+        "country": "Argentina",
+        "genres": [
+            "Drama"
+        ],
+        "synopsis": "Misael es un hachero que vive en soledad en el monte pampeano. Su existencia transcurre con lo mínimo indispensable: tala árboles, prepara los troncos, los transporta para venderlos y vuelve a su campamento. Su rutina diaria incluye cazar para alimentarse, cocinar sobre el fuego y escuchar la radio, su único vínculo con el mundo exterior. Sin contacto con otras personas, su vida se desarrolla en un ciclo que se repite día tras día, en comunión silenciosa con la naturaleza que lo rodea.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-16",
+                "time": "17:30",
+                "version": "Sesión precedida de presentación a cargo de Cecilia Barrionuevo"
+            }
+        ]
+    },
+    {
+        "id": "memorias-del-subdesarrollo-1968",
+        "title": "Memorias del subdesarrollo",
+        "originalTitle": "Memorias del subdesarrollo",
+        "poster": "images/memorias-del-subdesarrollo-1968.jpg",
+        "director": "Tomás Gutiérrez Alea",
+        "cast": [
+            "Sergio Corrieri",
+            "Daisy Granados",
+            "Eslinda Núñez",
+            "Omar Valdés",
+            "René de la Cruz",
+            "Beatriz Ponchova",
+            "Gilda Hernández",
+            "Yolanda Farr",
+            "Ofelia González"
+        ],
+        "year": 1968,
+        "duration": 97,
+        "country": "Cuba",
+        "genres": [
+            "Drama",
+            "Revolución Cubana",
+            "Drama psicológico"
+        ],
+        "synopsis": "Cuba, 1962. Sergio, un burgués intelectual, decide quedarse en Cuba cuando su familia se marcha al exilio en los Estados Unidos. Su inconsistencia ideológica lo mantiene como simple espectador de una sociedad convulsa. Se queda para observar, al margen de cualquier participación, los acontecimientos de la nueva realidad con una actitud irónica y crítica frente a estos. Perdido su antiguo mundo y ajeno a los grandes cambios de su entorno, atrapado, Sergio se siente bloqueado entre un pasado al que se niega y las transformaciones que no puede seguir.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-16",
+                "time": "20:30",
+                "version": "Sesión precedida de la presentación a cargo de Edmundo Desnoes, autor del libro 'Memorias del subdesarrollo' (1965). Sesión en colaboración con la Fondazione Cineteca di Bologna"
+            },
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-26",
+                "time": "19:00",
+                "version": "Sesión precedida de la presentación a cargo de Edmundo Desnoes, autor del libro 'Memorias del subdesarrollo' (1965). Sesión en colaboración con la Fondazione Cineteca di Bologna"
+            }
+        ]
+    },
+    {
+        "id": "bajo-sospecha-zokunentu-2022",
+        "title": "Bajo sospecha: Zokunentu",
+        "originalTitle": "Bajo sospecha: Zokunentu",
+        "poster": "images/bajo-sospecha-zokunentu-2022.jpg",
+        "director": "Daniel Díaz Oyarzún",
+        "cast": [
+            "Documental"
+        ],
+        "year": 2022,
+        "duration": 68,
+        "country": "Chile",
+        "genres": [
+            "Documental"
+        ],
+        "synopsis": "La figura de la “detención por sospecha” —una práctica que permitía a la policía detener a personas por su apariencia o comportamiento— llevó al artista Bernardo Oyarzún a autorretratarse como “delincuente”, reivindicando su apariencia indígena frente al racismo de la sociedad chilena. Su sobrino Daniel Díaz, aprendiz y heredero, nos guía a través de una reflexión íntima por la carrera de su tío, narrando en mapudungún el reencuentro con sus antepasados.\n\nSesión acompañada de los cortometrajes:\n\n1. Regreso a la tierra (José Ancán, 1994, Chile, 25'): documental que aborda la construcción de la identidad de jóvenes mapuche nacidos en Santiago de Chile, cuyos padres les han ocultado su herencia indígena. La cinta trata el descubrimiento de la identidad mapuche y el conflicto de pertenecer a dos tradiciones culturales.\n\n2. Wüfko (Neyen Pailamilla, 2019, Chile, 3' 45''): en la deriva por el bosque nativo encontramos al wüfko, un pozo natural de agua cristalina, lugar de abundante humedad y verdor. En su orilla se enraíza un antiguo y grueso triwe (laurel). Aquí tiene origen el sueño de Gabriela, que nos da a conocer su profunda conexión con el territorio.\n\n3. Las quilas (Seba Calfuqueo, 2021, Chile, 2' 30''): la obra propone una relación del cuerpo humano con la quila, planta endógena del Wallmapu, hermafrodita y bisexual. Su florecimiento es sincrónico a otras quilas e indica el fin de su ciclo de vida. Las quilas fueron el muro que la naturaleza impuso para evitar la colonización del bosque nativo. Esta videoperformance desarticula las lógicas binarias que se han construido sobre la naturaleza y los cuerpos, viendo en la quila una potencia no binaria.\n\nDuración total de la sesión: 102'",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-17",
+                "time": "19:00"
+            }
+        ]
+    },
+    {
+        "id": "un-botin-de-500000-dolares-1974",
+        "title": "Un botín de 500.000 dólares",
+        "originalTitle": "Thunderbolt and Lightfoot",
+        "poster": "images/un-botin-de-500000-dolares-1974.jpg",
+        "director": "Michael Cimino",
+        "cast": [
+            "Clint Eastwood",
+            "Jeff Bridges",
+            "George Kennedy",
+            "Geoffrey Lewis",
+            "Gary Busey",
+            "Catherine Bach",
+            "Jack Dodson",
+            "Dub Taylor",
+            "Vic Tayback",
+            "Roy Jenson"
+        ],
+        "year": 1974,
+        "duration": 115,
+        "country": "Estados Unidos",
+        "genres": [
+            "Acción",
+            "Comedia",
+            "Aventuras",
+            "Crimen",
+            "Road Movie",
+            "Amistad",
+            "Buddy Film",
+            "Robos & Atracos"
+        ],
+        "synopsis": "John Doherty, denominado Thunderbolt, es un atracador retirado cuyos nervios de acero le convirtieron en un maestro de su oficio. Volverá a la acción asociándose con Lightfoot, un jovenzuelo guasón y vividor, con el que hace buenas migas. Se propondrán atracar el Banco de Montana y para eso formarán grupo con dos antiguos colegas de Thunderbolt, Red y Eddie.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-18",
+                "time": "17:30"
+            },
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-27",
+                "time": "20:30"
+            }
+        ]
+    },
+    {
+        "id": "que-es-el-cine-2026",
+        "title": "¿Qué es el cine? (3 capítulos)",
+        "originalTitle": "¿Qué es el cine?",
+        "poster": "images/que-es-el-cine-2026.jpg",
+        "director": "Alejandro G. Calvo, Verónica Melguizo",
+        "cast": [
+            "Alejandro G. Calvo"
+        ],
+        "year": 2026,
+        "duration": 92,
+        "country": "España",
+        "genres": [
+            "Documental",
+            "Cine dentro del cine"
+        ],
+        "synopsis": "Una serie de videoensayos donde el crítico Alejandro G. Calvo indaga en las preguntas fundamentales del lenguaje cinematográfico para tratar de encontrar el valor de la imagen en el presente. Renunciando a la ortodoxia y al didactismo académico, la serie busca entender la importancia del cine a través de películas y directores clave. La serie se aleja de la crítica convencional para proponer una reflexión abierta y en construcción sobre la naturaleza de la emoción en el arte cinematográfico.\n\n“Es una forma de buscar, como si fuera un explorador, en la historia del cine, a través de la teoría crítica, a través del ensayo. Se trata de ir cosiendo películas y directores –que quizá no deberían estar juntos– formando lo que yo llamo cosmogonías. Siendo una carta de amor a la crítica de cine, lo que yo busco es generar cinefilia. Trato de llevar el discurso, el diálogo cinéfilo, a otros lugares que no sean los comunes.” (Alejandro G. Calvo)",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-18",
+                "time": "20:30",
+                "version": "Presentación y coloquio a cargo de Alejandro G. Calvo y Verónica Melguizo"
+            }
+        ]
+    },
+    {
+        "id": "santa-claus-conquista-a-los-marcianos-1964",
+        "title": "Santa Claus conquista a los marcianos",
+        "originalTitle": "Santa Claus Conquers the Martians",
+        "poster": "images/santa-claus-conquista-a-los-marcianos-1964.jpg",
+        "director": "Nicholas Webster",
+        "cast": [
+            "John Call",
+            "Leonard Hicks",
+            "Vincent Beck",
+            "Bill McCutcheon",
+            "Victor Stiles",
+            "Pia Zadora",
+            "Leila Martin",
+            "Doris Rich",
+            "Ned Wertimer"
+        ],
+        "year": 1964,
+        "duration": 81,
+        "country": "Estados Unidos",
+        "genres": [
+            "Ciencia ficción",
+            "Comedia",
+            "Extraterrestres",
+            "Robots",
+            "Navidad",
+            "Serie B",
+            "Película de culto"
+        ],
+        "synopsis": "En Marte, los niños viven apáticos y tristes, enganchados a las emisiones de la televisión terrestre. Para devolverles la alegría, el líder Kimar decide secuestrar a Santa Claus y a dos niños de la Tierra. Pero el malvado Voldar hará lo posible por sabotear la Navidad marciana.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-19",
+                "time": "17:30"
+            }
+        ]
+    },
+    {
+        "id": "el-libro-de-imagenes-2018",
+        "title": "El libro de imágenes",
+        "originalTitle": "Le Livre d'image",
+        "poster": "images/el-libro-de-imagenes-2018.jpg",
+        "director": "Jean-Luc Godard",
+        "cast": [
+            "Documental",
+            "Jean-Luc Godard",
+            "Anne-Marie Miéville",
+            "Jean-Pierre Gos"
+        ],
+        "year": 2018,
+        "duration": 88,
+        "country": "Suiza, Francia",
+        "genres": [
+            "Documental",
+            "Metraje encontrado",
+            "Cine experimental"
+        ],
+        "synopsis": "Ensayo en cinco capítulos que ensambla fragmentos de películas, pinturas, noticiarios y textos. Sobre las imágenes, la voz del propio Godard reflexiona sobre la violencia, la guerra, la representación y la mirada occidental hacia el mundo árabe.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-19",
+                "time": "19:00"
+            },
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-30",
+                "time": "20:30"
+            }
+        ]
+    },
+    {
+        "id": "escalofrio-en-la-noche-1971",
+        "title": "Escalofrío en la noche",
+        "originalTitle": "Play Misty for Me",
+        "poster": "images/escalofrio-en-la-noche-1971.jpg",
+        "director": "Clint Eastwood",
+        "cast": [
+            "Clint Eastwood",
+            "Jessica Walter",
+            "Donna Mills",
+            "John Larch",
+            "Jack Ging",
+            "Irene Hervey",
+            "James McEachin",
+            "Clarice Taylor",
+            "Don Siegel"
+        ],
+        "year": 1971,
+        "duration": 102,
+        "country": "Estados Unidos",
+        "genres": [
+            "Intriga",
+            "Drama",
+            "Crimen",
+            "Radio",
+            "Home Invasion"
+        ],
+        "synopsis": "Dave es un locutor de radio especializado en jazz en Carmel. Como suele atraer la atención de las mujeres, no le sorprende que Evelyn lo acompañe a casa para pasar una noche de pasión. A ella le gusta llamar a su programa para pedir el tema “Misty”. Cuando empieza a comportarse de forma extraña y posesiva, él intenta quitársela de encima, pero ella no capta la indirecta y sus acciones comienzan a adquirir un cariz siniestro.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-19",
+                "time": "20:30"
+            },
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-22",
+                "time": "17:30"
+            }
+        ]
+    },
+    {
+        "id": "bajo-los-techos-de-paris-1930",
+        "title": "Bajo los techos de París",
+        "originalTitle": "Sous les toits de Paris",
+        "poster": "images/bajo-los-techos-de-paris-1930.jpg",
+        "director": "René Clair",
+        "cast": [
+            "Albert Préjean",
+            "Pola Illéry",
+            "Edmond T. Gréville",
+            "Gaston Modot",
+            "Bill Bocket",
+            "Raymond Aimos",
+            "Paul Ollivier",
+            "Thomy Bourdelle",
+            "Jane Pierson"
+        ],
+        "year": 1930,
+        "duration": 96,
+        "country": "Francia",
+        "genres": [
+            "Comedia",
+            "Drama",
+            "Musical",
+            "Romance",
+            "Realismo poético francés"
+        ],
+        "synopsis": "Albert, cantante callejero que vende partituras en las calles de un barrio popular de París, se enamora de Pola, una joven rumana. Pero su amigo Louis y el matón Fred también la pretenden, y un malentendido lleva a Albert a la cárcel.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-20",
+                "time": "17:30",
+                "version": "Copia restaurada"
+            },
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-30",
+                "time": "17:30",
+                "version": "Copia restaurada"
+            }
+        ]
+    },
+    {
+        "id": "ejecucion-inminente-1999",
+        "title": "Ejecución inminente",
+        "originalTitle": "True Crime",
+        "poster": "images/ejecucion-inminente-1999.jpg",
+        "director": "Clint Eastwood",
+        "cast": [
+            "Clint Eastwood",
+            "Isaiah Washington",
+            "Lisa Gay Hamilton",
+            "James Woods",
+            "Denis Leary",
+            "Diane Venora",
+            "Bernard Hill",
+            "Michael McKean",
+            "Michael Jeter",
+            "Mary McCormack",
+            "Graham Beckel",
+            "Lucy Liu"
+        ],
+        "year": 1999,
+        "duration": 127,
+        "country": "Estados Unidos",
+        "genres": [
+            "Intriga",
+            "Thriller",
+            "Periodismo"
+        ],
+        "synopsis": "Everett fue un periodista estrella en The New York Times, pero renunció por principios cuando su editor descartó un reportaje que habría perjudicado al alcalde. Tras acabar relegado en The Oakland Tribune, Everett sigue dejándose llevar por su instinto o, como él lo llama, su “olfato”. En un caso criminal anterior, ese “olfato” le jugó una mala pasada, lo que contribuyó a que decidiera dejar el alcohol. Ahora, una sustitución de última hora —que lleva a Everett a entrevistar a un recluso condenado a muerte el mismo día de su ejecución— le brinda al periodista una segunda oportunidad.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-20",
+                "time": "20:30"
+            },
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-29",
+                "time": "17:30"
+            }
+        ]
+    },
+    {
+        "id": "allo-berlin-ici-paris-1932",
+        "title": "Allô Berlin? Ici Paris!",
+        "originalTitle": "Allo Berlin? Ici Paris!",
+        "poster": "images/allo-berlin-ici-paris-1932.jpg",
+        "director": "Julien Duvivier",
+        "cast": [
+            "Josette Day",
+            "Germaine Aussey",
+            "Wolfgang Klein",
+            "Karel Stepanek",
+            "Charles Redgie",
+            "Hans Henninger",
+            "Georges Boulanger",
+            "Albert Broquin"
+        ],
+        "year": 1932,
+        "duration": 85,
+        "country": "Francia, Alemania",
+        "genres": [
+            "Comedia",
+            "Romance"
+        ],
+        "synopsis": "Annette, telefonista en París, y Erich, operador en Berlín, se enamoran a través de la línea que conecta ambas capitales sin haberse visto nunca. Cuando por fin se encuentran, las confusiones y la intervención de su amiga Lili complican el romance.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-23",
+                "time": "17:30"
+            }
+        ]
+    },
+    {
+        "id": "rare-exports-un-cuento-gamberro-de-navidad-2010",
+        "title": "Rare Exports: Un cuento gamberro de Navidad",
+        "originalTitle": "Rare Exports: A Christmas Tale",
+        "poster": "images/rare-exports-un-cuento-gamberro-de-navidad-2010.jpg",
+        "director": "Jalmari Helander",
+        "cast": [
+            "Onni Tommila",
+            "Jorma Tommila",
+            "Per Christian Ellefsen",
+            "Tommi Korpela",
+            "Rauno Juvonen",
+            "Peeter Jakobi",
+            "Jonathan Hutchings",
+            "Ilmari Järvenpää",
+            "Risto Salmi"
+        ],
+        "year": 2010,
+        "duration": 82,
+        "country": "Finlandia, Noruega, Suecia, Francia",
+        "genres": [
+            "Fantástico",
+            "Comedia",
+            "Navidad",
+            "Caza",
+            "Zonas frías/polares",
+            "Comedia negra"
+        ],
+        "synopsis": "En la Laponia finlandesa, unas excavaciones en la montaña de Korvatunturi sacan a la luz un secreto ancestral, poco antes de Navidad. Pronto empiezan a desaparecer niños y los renos aparecen masacrados. El pequeño Pietari, que conoce la verdadera y terrible leyenda de Santa Claus, intentará salvar a su padre y a su pueblo.",
+        "screenings": [
+            {
+                "cinema": "Cine Doré",
+                "date": "2026-12-26",
+                "time": "17:30"
+            }
+        ]
+    },
 ]
