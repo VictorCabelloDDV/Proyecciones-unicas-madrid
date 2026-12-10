@@ -870,18 +870,7 @@ const movies = [
             "Comedia negra"
         ],
         "synopsis": "Un vendedor de coches endeudado contrata a dos delincuentes para que secuestren a su propia esposa y así sacarle dinero a su suegro, pero el plan se tuerce y desencadena una investigación liderada por una sagaz y embarazada jefa de policía de Minnesota.",
-        "screenings": [
-            {
-                "cinema": "mk2 Cine Paz",
-                "date": "2026-12-10",
-                "time": "20:00"
-            },
-            {
-                "cinema": "mk2 Palacio de Hielo",
-                "date": "2026-12-10",
-                "time": "20:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "flores-para-antonio",
@@ -1583,7 +1572,13 @@ const movies = [
             "Misterio"
         ],
         "synopsis": "Una aspirante a actriz llega a Los Ángeles y conoce a una mujer que ha perdido la memoria tras un accidente. Juntas intentan descubrir su identidad mientras se adentran en una misteriosa red de secretos.",
-        "screenings": []
+        "screenings": [
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-17",
+                "time": "22:15"
+            }
+        ]
     },
     {
         "id": "mágico-el-enviado-de-los-dioses",
@@ -8515,7 +8510,13 @@ const movies = [
             "Cine de culto"
         ],
         "synopsis": "A principios de los años ochenta en una pequeña ciudad de Kansas, dos niños de ocho años sufren un misterioso episodio de amnesia de cinco horas tras un supresor encuentro con su entrenador de béisbol. Una década más tarde, ya en la adolescencia, sus caminos divergen radicalmente: Brian se ha convertido en un joven solitario obsesionado con abducciones alienígenas, mientras que Neil sobrevive en Nueva York dedicándose a la prostitución masculina y arrastrando un doloroso vacío. Cuando sus vidas vuelven a cruzarse, saldrá a la luz una terrible y oscura verdad sobre su pasado común.",
-        "screenings": []
+        "screenings": [
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-15",
+                "time": "22:30"
+            }
+        ]
     },
     {
         "id": "portrait-dune-jeune-fille-1994",
@@ -10387,11 +10388,6 @@ const movies = [
         "screenings": [
             {
                 "cinema": "Sala Equis",
-                "date": "2026-12-08",
-                "time": "19:30"
-            },
-            {
-                "cinema": "Sala Equis",
                 "date": "2026-12-11",
                 "time": "18:00"
             }
@@ -10566,7 +10562,14 @@ const movies = [
             "Cine asiático"
         ],
         "synopsis": "Dos historias de amor paralelas ambientadas en el bullicioso y melancólico distrito de Tsim Sha Tsui, en Hong Kong. La primera sigue a un joven policía obsesionado con su expareja que conoce a una misteriosa mujer fatal con peluca rubia y gabardina. La segunda se centra en otro apático agente de policía cuya novia azafata le ha dejado, y cuya vida da un giro cuando una peculiar y alegre empleada de un puesto de comida rápida se obsesiona discretamente con él, colándose clandestinamente en su apartamento.",
-        "screenings": []
+        "screenings": [
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-14",
+                "time": "18:00",
+                "version": "Embajadores Río"
+            }
+        ]
     },
     {
         "id": "lawrence-de-arabia-1962",
@@ -10752,6 +10755,11 @@ const movies = [
         ],
         "synopsis": "Durante la Nochebuena, las súplicas y oraciones de sus seres queridos llegan al cielo en favor de George Bailey, un hombre bondadoso y generoso que ha dedicado toda su vida a ayudar a los habitantes de Bedford Falls, pero que se encuentra al borde del abismo y de la desesperación tras una terrible crisis económica y personal. Para evitar que cometa una locura, Clarence, un ángel de la guarda en prácticas que aún no ha ganado sus alas, es enviado a la Tierra con la misión de mostrarle cómo habría sido el mundo si él nunca hubiera existido.",
         "screenings": [
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-27",
+                "time": "11:45"
+            },
             {
                 "cinema": "Cines Embajadores",
                 "date": "2026-12-27",
@@ -12291,13 +12299,7 @@ const movies = [
             "Sobrenatural"
         ],
         "synopsis": "A los doctores Venkman, Stantz y Spengler, expertos en parapsicología, no les conceden una beca de investigación que habían solicitado. Al encontrarse sin trabajo, deciden fundar la empresa 'Los Cazafantasmas', dedicada a limpiar Nueva York de ectoplasmas. El aumento repentino de apariciones espectrales en la ciudad será el presagio de la llegada de un peligroso y poderoso demonio.",
-        "screenings": [
-            {
-                "cinema": "Cines Renoir",
-                "date": "2026-12-10",
-                "time": "20:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "macario-1960",
@@ -15206,14 +15208,7 @@ const movies = [
             "Drama"
         ],
         "synopsis": "Keller Dover se enfrenta a la peor de las pesadillas: Anna, su hija de seis años, ha desaparecido con su amiga Joy y, a medida que pasa el tiempo, el pánico lo va dominando. Desesperado, decide ocuparse personalmente del asunto. Pero, ¿hasta dónde está dispuesto a llegar para averiguar el paradero de su hija?",
-        "screenings": [
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-12-08",
-                "time": "20:30",
-                "version": "Embajadores Río"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "caravaggio-2025",
@@ -15361,13 +15356,7 @@ const movies = [
             "Drama"
         ],
         "synopsis": "Basilio es contratado para limpiar una playa en Bahía de los Ángeles, México, recogiendo basura de turistas, en su mayoría estadounidenses. A pesar de la belleza del lugar y de la amabilidad de los lugareños, su empleador no le ha pagado en dos meses. Necesita dinero para regresar con su familia a Estados Unidos, de donde fue deportado hace tres años, pero se niega a renunciar. En este paraíso prolifera la pesca ilegal de totoaba, la llamada 'cocaína del mar'. Cuando Basilio denuncia a un pescador, su sueño se convierte en pesadilla.",
-        "screenings": [
-            {
-                "cinema": "Casa de México",
-                "date": "2026-12-10",
-                "time": "19:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "juana-2025",
@@ -15555,12 +15544,6 @@ const movies = [
         "screenings": [
             {
                 "cinema": "Cines Embajadores",
-                "date": "2026-12-09",
-                "time": "19:30",
-                "version": "Preestreno – Coloquio con Meritxell Colell y Jara Yañez "
-            },
-            {
-                "cinema": "Cines Embajadores",
                 "date": "2026-12-12",
                 "time": "11:45",
                 "version": "Coloquio con Marianela Vega (presencial) y Meritxell Colell (online)"
@@ -15587,6 +15570,13 @@ const movies = [
                 "cinema": "Cine Estudio (Círculo de Bellas Artes)",
                 "date": "2026-12-11",
                 "time": "22:00"
+            },
+            {
+                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
+                "date": "2026-12-19",
+                "time": "21:45",
+                "version": "Presentación"
+
             }
         ]
     },
@@ -15626,14 +15616,7 @@ const movies = [
             "Música"
         ],
         "synopsis": "Las casas en mí es un retrato sin filtros del músico Leon Guallart en un debut sin precedentes: una gira mundial por 40 espacios icónicos de la arquitectura del siglo XX, incluyendo obras de Wright, Mies y Gaudí. Más allá de la magnitud del hito, la película expone el riesgo económico, la incertidumbre y la soledad que exige emprender en el arte hoy. Un viaje honesto sobre la ambición, la identidad y la determinación para lograr un proyecto imposible.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-08",
-                "time": "19:30",
-                "version": "Con la presencia del director"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "el-milagro-2026",
@@ -16056,7 +16039,13 @@ const movies = [
             "Fantasía"
         ],
         "synopsis": "Por orden imperial, la familia Atreides debe hacerse cargo de la explotación del desértico planeta Arrakis, también llamado \"Dune\". Es el único planeta donde se encuentra la especia, una potente droga que es indispensable para los vuelos espaciales. Antes el planeta había sido gobernado por los Harkonen, cuyo despotismo había dejado una huella indeleble en la población. Cuando, con el beneplácito del emperador, los Harkonen atacan el planeta para recuperar el poder perdido, Paul, el hijo del duque Leto Atreides, tiene que huir al desierto. Allí, además de afrontar múltiples peligros, se le presenta una oportunidad de derrocar a los Harkonen.",
-        "screenings": []
+        "screenings": [
+            {
+                "cinema": "Artistic Metropol",
+                "date": "2026-12-15",
+                "time": "21:30"
+            }
+        ]
     },
     {
         "id": "erase-una-vez-el-diablo-1985",
@@ -16148,13 +16137,7 @@ const movies = [
             "Inmigración"
         ],
         "synopsis": "Un acercamiento íntimo a Las Patronas, un grupo de mujeres mexicanas que desde 1995 prepara comida todos los días y la lanzan a los migrantes que viajan sobre el tren de carga La Bestia, que viaja rumbo a Estados Unidos. Un diario personal que traza la frontera entre la vida que toca vivir y la vida que se elige; un valiente y deslumbrante ejemplo de amor y solidaridad que contrasta con la violencia que viven las personas que viajan sobre el tren.",
-        "screenings": [
-            {
-                "cinema": "Casa de México",
-                "date": "2026-12-10",
-                "time": "16:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "du-fioul-dans-les-arteres-2026",
@@ -16787,14 +16770,7 @@ const movies = [
             "Cortometraje"
         ],
         "synopsis": "Sesión inaugural de ANIMARIO compuesta por dos obras:\n\n- Daughters of the Late Colonel (Elizabeth Hobbs, Reino Unido, 2026, 9’): Adaptación del relato homónimo de Katherine Mansfield (1920). Dos hermanas de mediana edad se encuentran perdidas tras la muerte de su padre, un hombre controlador de mal carácter. La visita de un sacerdote las anima a comenzar sus vidas de nuevo.\n\n- ¡Viva Carmen! (Carmen, l'oiseau rebelle) (Sébastien Laudenbach, Francia, Luxemburgo, 2026, 90'): Andalucía, 1840. Salva, un muchacho de 13 años que acompaña a un molinero ciego, regresa a Sevilla y queda fascinado por Carmen, una joven de voz extraordinaria. Cuando un presagio anuncia su muerte, reúne a Belén y a una pandilla de niños callejeros para desafiar al destino. De las tabernas a los tejados, de las minas a la plaza de toros, la ciudad se convierte en escenario de aventuras. Sébastien Laudenbach vuelve a hacer del dibujo un territorio de libertad: manchas de color, figuras esbozadas y una música que dialoga con Bizet y el flamenco.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-10",
-                "time": "20:00",
-                "version": "Presentación de la nueva edición de ANIMARIO"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "sesion-3-animario-26-2025-2026",
@@ -18247,14 +18223,7 @@ const movies = [
             "Cine dentro del cine"
         ],
         "synopsis": "En 1976, una joven inicia su carrera de actriz en El Pez que Fuma. Las consecuencias de desnudarse en pantalla marcan su vida. Décadas después, regresa a la icónica película.\n\nAl embarcarse en la producción del remake, su vida personal comienza a replicar el triángulo amoroso que interpreta en la ficción. Más allá de la redención profesional que anhela, EL PEZ QUE FUMA volverá a cambiar su destino de forma inesperada.\n\nLa ficción dentro de la ficción. El pez que fuma, el más famoso burdel de la década del 70 en Venezuela es presidido por La Garza. Mujer poderosa que navega la violencia patriarcal, sabe que debe sustituir al «hombre fuerte» de turno ante su evidente decadencia, para preservar el orden y «la familia». La llegada de un joven extranjero le abre un camino inesperado: una pasión que promete ser la última de su vida.",
-        "screenings": [
-            {
-                "cinema": "Casa de América",
-                "date": "2026-12-09",
-                "time": "18:00",
-                "version": "Coloquio posterior Luis Fernández, Mimi Lazo y Fran Berenguer"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "ink-el-escandalo-es-noticia-2026",
@@ -18287,14 +18256,9 @@ const movies = [
         "synopsis": "Ink narra el rápido y gran ascenso de The Sun, cuando un joven Rupert Murdoch y el editor Larry Lamb reúnen a un heterogéneo equipo de periodistas y revolucionan para siempre el panorama informativo.",
         "screenings": [
             {
-                "cinema": "Academia de Cine",
-                "date": "2026-12-10",
-                "time": "19:00"
-            },
-            {
                 "cinema": "Cines Embajadores",
-                "date": "2026-12-19",
-                "time": "12:00",
+                "date": "2026-12-22",
+                "time": "20:10",
                 "version": "Coloquio con Emilio Doménech - Embajadores Río"
             }
         ]
@@ -18558,8 +18522,8 @@ const movies = [
         "screenings": [
             {
                 "cinema": "Cines Embajadores",
-                "date": "2026-12-10",
-                "time": "19:40"
+                "date": "2026-12-12",
+                "time": "12:00"
             }
         ]
     },
@@ -18723,14 +18687,7 @@ const movies = [
             "Adolescencia"
         ],
         "synopsis": "Álex, Gabi y Oki, tres adolescentes que viven en una gran ciudad, son unos perfectos desconocidos para sus padres, para sus profesores y para sí mismos. Su aislamiento emocional, llevado al límite, tendrá inesperadas y terribles consecuencias que sacudirán a la sociedad.",
-        "screenings": [
-            {
-                "cinema": "Sala Berlanga",
-                "date": "2026-12-08",
-                "time": "19:00",
-                "version": "Proyección precedida del cortometraje 'La boda' (Marina Seresesky, 2012) + Coloquio con Cristina Andreu, Virginia Yagüe y Fernando Lara"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "viaje-al-cuarto-de-una-madre-2018",
@@ -18756,14 +18713,7 @@ const movies = [
             "Familia"
         ],
         "synopsis": "Leonor quiere marcharse de casa, pero no se atreve a decírselo a su madre. Estrella no quiere que se vaya, pero tampoco es capaz de retenerla a su lado. Madre e hija tendrán que afrontar esa nueva etapa de la vida en la que su mundo en común se tambalea.",
-        "screenings": [
-            {
-                "cinema": "Sala Berlanga",
-                "date": "2026-12-09",
-                "time": "19:00",
-                "version": "Proyección precedida del cortometraje 'El adiós' (Clara Roquet, 2015) + Coloquio con Sandra Tapia moderado por Lucía Tello"
-            }
-        ]
+        "screenings": []
     },
     {
     "id": "vampiros-a-la-sombra-1990",
@@ -18791,13 +18741,7 @@ const movies = [
         "Western"
     ],
     "synopsis": "Una comunidad de vampiros se establece en el oeste norteamericano, donde están lejos del apetito por la sangre humana. Pero la llegada de una familia de humanos se convierte en una gran tentación para ellos.",
-    "screenings": [
-            {
-            "cinema": "Artistic Metropol",
-            "date": "2026-12-08",
-            "time": "22:00"
-        }
-        ]
+    "screenings": []
     },
     {
         "id": "navidades-infernales-1980",
@@ -18828,13 +18772,7 @@ const movies = [
             "Navidad"
         ],
         "synopsis": "Esta es la historia de un niño que ama la Navidad y que se queda traumatizado cuando se entera que Papá Noel no es real. Durante el resto de su vida, fabricará juguetes para intentar hacer realidad el espíritu navideño. Se obsesiona con el comportamiento de los niños y la calidad de los juguetes que fabrica. Cuando se encuentra con la hipocresía y el cinismo de muchas personas, reacciona provocando una ola de asesinatos navideños. En opinión del realizador de Pink Flamingos, John Waters, \"la mejor película navideña de todos los tiempos\".",
-        "screenings": [
-            {
-                "cinema": "Artistic Metropol",
-                "date": "2026-12-09",
-                "time": "22:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "el-samurai-y-el-prisionero-2026",
@@ -19046,18 +18984,7 @@ const movies = [
             "Pintura"
         ],
         "synopsis": "Durante muchos años nadie se interesó por el arte de los impresionistas. Artistas como Monet, Degas y Renoir fueron atacados y despreciados por la crítica y la sociedad quedando en la ruina como resultado. Entonces ocurrió algo extraordinario. Surgió una nueva corriente de coleccionistas y, en poco tiempo, estaban luchando por adquirir cualquier obra que pudieran encontrar de estos nuevos artistas radicales. Entre ellos estaba el visionario danés Wilhelm Hansen. Fue un momento en la historia del arte; lleno de drama, intriga y subterfugios.",
-        "screenings": [
-            {
-                "cinema": "Cines Verdi",
-                "date": "2026-12-09",
-                "time": "11:30"
-            },
-            {
-                "cinema": "Cines Verdi",
-                "date": "2026-12-09",
-                "time": "18:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "el-dulce-porvenir-1997",
@@ -19085,18 +19012,7 @@ const movies = [
             "Zonas frías/polares"
         ],
         "synopsis": "Un autobús escolar se despeña montaña abajo y se hunde en un lago helado. En el accidente mueren todos los niños del pueblo. El abogado Mitchell Stevens se entrevista con los padres, reabre sus heridas del pasado y les propone llevar el caso a los tribunales.",
-        "screenings": [
-            {
-                "cinema": "Cines Verdi",
-                "date": "2026-12-10",
-                "time": "11:30"
-            },
-            {
-                "cinema": "Cines Verdi",
-                "date": "2026-12-10",
-                "time": "20:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "los-monaguillos-2025",
@@ -19558,11 +19474,6 @@ const movies = [
         "screenings": [
             {
                 "cinema": "Sala Equis",
-                "date": "2026-12-08",
-                "time": "21:30"
-            },
-            {
-                "cinema": "Sala Equis",
                 "date": "2026-12-16",
                 "time": "19:30"
             }
@@ -19600,14 +19511,7 @@ const movies = [
             "Infiltrados"
         ],
         "synopsis": "Cuando Deividas, un activista LGBTQ+ que organiza el primer Pride de Kaunas, es brutalmente asesinado, su novio Andrius decide investigar por su cuenta ante la indiferencia de la policía y de la sociedad. Para descubrir al culpable, se infiltra en un grupo neonazi radical y se adentra en un entorno marcado por el odio, la violencia y la homofobia. A medida que se acerca a la verdad, la línea entre la búsqueda de justicia y el deseo de venganza comienza a desdibujarse.",
-        "screenings": [
-            {
-                "cinema": "Sala Equis",
-                "date": "2026-12-09",
-                "time": "19:30",
-                "version": "Presentación y coloquio posterior con su director y coguionista, Romas Zabarauskas"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "2046-2004",
@@ -19708,6 +19612,16 @@ const movies = [
                 "date": "2026-12-11",
                 "time": "19:30",
                 "version": "Presentación con Sara Ruizo - Embajadores Río"
+            },
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-12",
+                "time": "22:35"
+            },
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-13",
+                "time": "22:30"
             }
         ]
     },
@@ -20042,13 +19956,7 @@ const movies = [
             "Remake"
         ],
         "synopsis": "Un forastero sin nombre llega al polvoriento y fronterizo pueblo de San Miguel. Ahí descubre una fuerte rivalidad entre el clan de los Rojos y el de los Baxter. El recién llegado se pondrá de parte de los Rojos, pero secretamente ayudará también a los Baxter, en una estrategia para limpiar el lugar de indeseables y salir personalmente beneficiado con un puñado de dólares.",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-12-09",
-                "time": "20:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "las-bicicletas-son-para-el-verano-1984",
@@ -20124,13 +20032,7 @@ const movies = [
             "Película de culto"
         ],
         "synopsis": "Dos cazarrecompensas, conocidos como Manco y el Coronel Douglas Mortimer, aúnan sus fuerzas para capturar a Indio, un despiadado criminal que ha huido de prisión y que junto a su banda de sanguinarios esbirros se propone atracar el banco de El Paso para hacerse con un botín de casi un millón de dólares.",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-12-10",
-                "time": "20:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "le-pere-noel-est-une-ordure-1982",
@@ -20265,14 +20167,7 @@ const movies = [
             "Drama"
         ],
         "synopsis": "El libro Campaña en el Ejército Grande de Domingo Faustino Sarmiento es la armadura de clave para esta fantasía sentimental que se organiza alrededor de Mercedes Montt, una joven argentina que trabaja de guía en el Museo de Arte Español Enrique Larreta, pero que ocupa sus ratos libres en la lectura apasionada de este texto sarmientino que aplica desprejuiciadamente a la vida sentimental y laboral de aquellos que la rodean: su pareja, Leandro López Jordán; su amiga, Leticia Lamadrid; el novio de su amiga, Andrés Rademil y la sospechada amiga del novio de la amiga, Clara Virasoro.\n\nDe esta manera, los complots son posibles; los sistemas casi perfectos y los enredos, entonces, probables.",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-12-09",
-                "time": "17:30",
-                "version": "Sesión acompañada del cortometraje:\n\nJ'ai oublié (Eduardo Williams, Nahuel Pérez Biscayart, 2014, Vietnam, Francia, 28'): trépense ahí, saltemos, los campos son verdes y las casas grises. Somos muy chiquitos y siento que los poros de mi piel se están agrandando.\n\nDuración total de la sesión: 119'"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "el-amor-solfeando-1930",
@@ -20298,14 +20193,7 @@ const movies = [
             "Comedia"
         ],
         "synopsis": "Sara es una mujer coqueta, casada, que mantiene una aventura con Fernando. En sus ausencias, le dice a su marido que va a ver al profesor de canto Ribera, que vive en el edificio. Y poco a poco ese “affaire” se entremezclará con varios líos amorosos y equívocos con otros vecinos implicados, como el portero de la finca, la vedette Lulú o diferentes estudiantes de canto.",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-12-09",
-                "time": "19:00",
-                "version": "35MM (copia incompleta conservada pero el argumento del film puede seguirse sin problema)"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "la-lengua-de-las-mariposas-1999",
@@ -20344,12 +20232,6 @@ const movies = [
         "screenings": [
             {
                 "cinema": "Cine Doré",
-                "date": "2026-12-10",
-                "time": "17:30",
-                "version": "Presentación del libro 'Rafael Azcona. Lo que no pudo ser' a cargo de Santiago Aguilar y Bernardo Sánchez"
-            },
-            {
-                "cinema": "Cine Doré",
                 "date": "2026-12-16",
                 "time": "19:00",
                 "version": "Sesión acompañada del cortometraje:\n\nLa república protege a sus niños (1938, España, DCP, B/N, 11'): el Ministerio de Instrucción Pública y Sanidad del gobierno republicano realiza este documental sobre el cuidado a los hijos de los caídos en combate y los detalles sobre su estancia en la residencia infantil 'Santiago Rusiñol'.\n\nDuración total de la sesión: 108'"
@@ -20378,14 +20260,7 @@ const movies = [
             "Adolescencia"
         ],
         "synopsis": "Cuando Tano reincide en un delito es enviado a vivir con su padre al campo, donde se hace amigo de un tímido joven mapuche llamado Cheo. Un conflicto político y las turbulentas relaciones con sus padres los desafían a enfrentarse a los prejuicios con los que cargan en su complicada adolescencia.",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-12-10",
-                "time": "19:00",
-                "version": "Sesión acompañada de los cortometrajes:\n\n1. Mapu Kufüll (Seba Calfuqueo, 2020, Chile, 5'): Mapu Kufüll (mariscos terrestres) es la forma de designar a los hongos en mapudungun. Este “cuento” animado reflexiona sobre la perspectiva cosmológica del pueblo mapuche en relación con la recolección de hongos y cómo estos han sido un símbolo de resistencia para esta comunidad.\n\n2. Trankal kura / Piedra trueno (Francisco Huichaqueo, 2022, Chile, 9'): filmada en la localidad de Chamichaco, en Ercilla (Chile), la película recoge los bailes del choike purün y del kollón purün. Estas danzas tuvieron lugar en un territorio familiar que hoy está ocupado por una empresa forestal.\n\nDuración total de la sesión: 100'"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "angelina-o-el-honor-de-un-brigadier-1935",
@@ -21106,14 +20981,7 @@ const movies = [
             "Documental"
         ],
         "synopsis": "Iván es un músico napolitano ciego de nacimiento que vive en Berlin. Después de años viviendo lejos de casa, vuelve a su ciudad de origen para someterse a una última, decisiva serie de exámenes genéticos: los resultados determinarán si es apto para una intervención experimental que podría devolverle la vista. En espera de la decisión de los médicos, Iván emprende un tránsito íntimo y sensorial entre las callejuelas y las voces de Nápoles. Un recorrido suspendido entre pasado y futuro, en donde la perspectiva de descubrir el mundo de colores se entrelaza con el miedo a perder la identidad construida hasta ese momento a través de sonidos, olores, tacto y sombras. Un retrato delicado y profundo sobre el significado de la mirada y sobre lo que define realmente nuestro modo de habitar la realidad.",
-        "screenings": [
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-12-08",
-                "time": "17:00",
-                "version": "Entrada libre hasta completar aforo"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "in-un-battito-2026",
@@ -21129,14 +20997,7 @@ const movies = [
             "Documental"
         ],
         "synopsis": "El documental narra la historia del futbolista Edoardo Bove y los meses dramáticos posteriores al 1 de diciembre de 2004, cuando – durante el partido de Serie A entre la Fiorentina y el Inter – el joven centro campista se desplomó repentinamente en el terreno de juego a causa de un paro cardiaco.La rápida intervención de los servicios de asistencia le salvaron la vida, pero ese episodio suspendió de repente una carrera en ascenso y una vida ya trazada. La implantación de un desfibrilador subcutáneo, aun salvándole la vida, le impide seguir jugando en Italia según la normativa deportiva en vigor.",
-        "screenings": [
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-12-08",
-                "time": "19:00",
-                "version": "Entrada libre hasta completar aforo"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "still-game-2026",
@@ -21152,14 +21013,7 @@ const movies = [
             "Documental"
         ],
         "synopsis": "Anna tiene dieciocho años, pasión por la música y un futuro prometedor en voleibol. Cuando una indisposición en el campo la lleva a descubrir que tiene diabetes de tipo 1, su mundo parece detenerse: desbordada por el miedo y por el rechazo a la etiqueta de “enferma”, decide abandonar el deporte y aislarse. Será el encuentro con Samu, un coetáneo que convive con la misma enfermedad, lo que la ayudará a cambiar de perspectiva y a descubrir que un diagnóstico no termina con tus sueños, sino que marca el inicio de un nuevo partido que jugar.",
-        "screenings": [
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-12-10",
-                "time": "17:00",
-                "version": "Entrada libre hasta completar aforo"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "aspettando-mr-hyde-2026",
@@ -21717,7 +21571,13 @@ const movies = [
             {
                 "cinema": "Cines Embajadores",
                 "date": "2026-12-12",
-                "time": "22:30"
+                "time": "22:35"
+            },
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-14",
+                "time": "22:20",
+                "version": "Embajadores Río"
             }
         ]
     },
@@ -22135,6 +21995,439 @@ const movies = [
                 "date": "2027-01-15",
                 "time": "20:00",
                 "version": "Coloquio en directo con La Cueva Show"
+            }
+        ]
+    },
+    {
+        "id": "noche-de-paz-noche-de-muerte-1984",
+        "title": "Noche de paz, noche de muerte",
+        "originalTitle": "Silent Night, Deadly Night",
+        "poster": "images/noche-de-paz-noche-de-muerte-1984.jpg",
+        "director": "Charles E. Sellier Jr.",
+        "cast": [
+            "Lilyan Chauvin",
+            "Gilmer McCormick",
+            "Toni Nero",
+            "Robert Brian Wilson",
+            "Britt Leach",
+            "Nancy Borgenicht",
+            "H.E.D. Redford"
+        ],
+        "year": 1984,
+        "duration": 80,
+        "country": "Estados Unidos",
+        "genres": [
+            "Terror"
+        ],
+        "synopsis": "A los cinco años, Billy presencia cómo un hombre disfrazado de \"Santa Claus\" asesina brutalmente a sus padres. Años después, el joven, trastornado por su pasado, inicia una serie de macabros crímenes disfrazado como el asesino de sus progenitores.",
+        "screenings": [
+            {
+                "cinema": "Artistic Metropol",
+                "date": "2026-12-17",
+                "time": "22:20"
+            }
+        ]
+    },
+    {
+        "id": "el-dia-que-ella-volvio-2026",
+        "title": "El día que ella volvió",
+        "originalTitle": "The Day She Returns",
+        "poster": "images/el-dia-que-ella-volvio-2026.jpg",
+        "director": "Hong Sangsoo",
+        "cast": [
+            "Song Seon-mi",
+            "Cho Yun-hee",
+            "Park Mi-so",
+            "Kim Sun-jin",
+            "Oh Yun-su",
+            "Kang So-yi",
+            "Ha Seong-guk",
+            "Shin Seok-ho"
+        ],
+        "year": 2026,
+        "duration": 84,
+        "country": "Corea del Sur",
+        "genres": [
+            "Drama"
+        ],
+        "synopsis": "Tras doce años alejada de las pantallas, una célebre actriz coreana regresa al cine animada por su hija. Con motivo del estreno de su próxima película, dirigida por un cineasta independiente, tres periodistas se reúnen con ella para hablar de su carrera y de su vida personal. Por la tarde, en su clase de interpretación, su profesora le pide que recree aquellas entrevistas. Sin embargo, es incapaz de recordarlas.",
+        "screenings": [
+            {
+                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
+                "date": "2026-12-16",
+                "time": "22:00",
+                "version": "Precio Reducido"
+            },
+            {
+                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
+                "date": "2026-12-20",
+                "time": "21:00",
+                "version": "Precio reducido"
+            }
+        ]
+    },
+    {
+        "id": "presentacion-de-from-where-do-you-start-when-drawing-a-flower-2026",
+        "title": "From Where Do You Start When Drawing a Flower?",
+        "originalTitle": "From Where Do You Start When Drawing a Flower?",
+        "poster": "images/presentacion-de-from-where-do-you-start-when-drawing-a-flower-2026.jpg",
+        "director": "Matías Piñeiro",
+        "cast": [],
+        "year": 2026,
+        "duration": 0,
+        "country": "Argentina",
+        "genres": [
+            "Evento",
+            "Presentación"
+        ],
+        "synopsis": "From Where Do You Start When Drawing a Flower?, publicado por Fireflies Press y Batalha Centro de Cinema ofrece una mirada lúdica e íntima al universo creativo del cineasta argentino Matías Piñeiro. A través de textos, fotografías, acuarelas, bocetos, notas manuscritas y fragmentos de archivo, la publicación explora las conexiones entre el cine, la literatura y la vida cotidiana. Este libro, que abarca dos décadas de trayectoria cinematográfica, se despliega como un viaje abierto a través del proceso creativo, las influencias y las colaboraciones de Piñeiro. Concebido como una vibrante constelación de imágenes e ideas, revela las inesperadas asociaciones, gestos y descubrimientos que dan forma a su obra, ofreciendo una visión del pensamiento que subyace a sus películas. Presentación a cargo de Garbiñe Ortega (editora del libro) y Matías Piñeiro (cineasta).",
+        "screenings": [
+            {
+                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
+                "date": "2026-12-19",
+                "time": "19:00",
+                "version": "Entrada libre hasta completar aforo. Presentación"
+            }
+        ]
+    },
+    {
+        "id": "todos-mienten-2009",
+        "title": "Todos mienten",
+        "originalTitle": "Todos mienten",
+        "poster": "images/todos-mienten-2009.jpg",
+        "director": "Matías Piñeiro",
+        "cast": [
+            "Romina Paula",
+            "Pilar Gamboa",
+            "María Villar",
+            "Julia Martínez Rubio",
+            "Julián Tello",
+            "Julián Larquier Tellarini",
+            "Esteban Bigliardi",
+            "Esteban Lamothe"
+        ],
+        "year": 2009,
+        "duration": 78,
+        "country": "Argentina",
+        "genres": [
+            "Comedia"
+        ],
+        "synopsis": "En una ajada quinta de aires coloniales, rodeada de vegetación crecida por demás, cuatro chicas hermosas tiran al fuego objetos de madera, cuadros abstractos, recortes de diarios. Antes de esto una de ellas, Helena, la chica centro de esta película, había relatado a su pequeño grabador una historia extraña: la suya. Ella es la tataranieta (bastarda) de Domingo Faustino Sarmiento. En esa rama de la familia sólo nacieron hijas mujeres, luego de cuyo nacimiento se sucedió, en todos los casos, la muerte del progenitor masculino. En esa quinta entonces, donde también hay tres chicos hermosos, en ese lánguido verano fuera de la ciudad, es muy probable que alguien corra peligro de muerte.",
+        "screenings": [
+            {
+                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
+                "date": "2026-12-19",
+                "time": "20:15"
+            }
+        ]
+    },
+    {
+        "id": "cometiendo-aciertos-2026",
+        "title": "Cometiendo aciertos",
+        "originalTitle": "Cometiendo aciertos",
+        "poster": "images/cometiendo-aciertos-2026.jpg",
+        "director": "Aitor Gata",
+        "cast": [],
+        "year": 2026,
+        "duration": 0,
+        "country": "España",
+        "genres": [
+            "Drama"
+        ],
+        "synopsis": "Carlos y Candela han destruido su relación exigiendo más de lo que pueden dar. Intentan cubrir el vacío que deja la otra parte desde el orgullo y la incomunicación. Cometiendo todos los aciertos de las personas que necesitan volver a encontrarse después de lo que no saben si fue un inmenso o equivocado amor.",
+        "screenings": [
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-17",
+                "time": "20:00",
+                "version": "Embajadores Río"
+            },
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-18",
+                "time": "22:00",
+                "version": "Embajadores Río"
+            },
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-19",
+                "time": "12:00",
+                "version": "Embajadores Río"
+            }
+        ]
+    },
+    {
+        "id": "tabu-egon-schiele-2026",
+        "title": "Tabú - Egon Schiele",
+        "originalTitle": "Tabù - Egon Schiele",
+        "poster": "images/tabu-egon-schiele-2026.jpg",
+        "director": "Michele Mally",
+        "cast": [
+            "Elio Grazioli",
+            "Erika Carletto",
+            "Romina Casagrande",
+            "Elisabeth Dutz",
+            "Verena Gamper",
+            "Ralph Gleis",
+            "Kerstin Jesse",
+            "Jane Kallir"
+        ],
+        "year": 2026,
+        "duration": 70,
+        "country": "Italia",
+        "genres": [
+            "Documental",
+            "Biográfico"
+        ],
+        "synopsis": "'TABÚ: EGON SCHIELE' nos invita a adentrarnos en la vida y la obra de uno de los artistas más transgresores del siglo XX. A través de los lugares que marcaron su existencia, sus relaciones personales y su vínculo con figuras como Franz Kafka, el documental explora las raíces de un universo artístico que desafió las convenciones estéticas, morales y psicológicas de su tiempo. El eterno retorno a los orígenes, la obsesión por la muerte, la fragilidad, la soledad y el deseo de comprender la propia identidad atraviesan una obra que sigue interpelándonos más de un siglo después. Porque Schiele no solo cuestionó los tabúes de su época: también nos obliga a enfrentarnos a los nuestros.",
+        "screenings": [
+            {
+                "cinema": "Cines Verdi",
+                "date": "2026-12-16",
+                "time": "11:30"
+            },
+            {
+                "cinema": "Cines Verdi",
+                "date": "2026-12-16",
+                "time": "18:15"
+            }
+        ]
+    },
+    {
+        "id": "el-chico-los-naufragos-del-destino-1921",
+        "title": "El chico + Los náufragos del destino",
+        "originalTitle": "The Kid + Les naufragés du sort",
+        "poster": "images/el-chico-los-naufragos-del-destino-1921.jpg",
+        "director": "Charles Chaplin, René Champigny",
+        "cast": [
+            "Charles Chaplin",
+            "Jackie Coogan",
+            "Edna Purviance",
+            "Carl Miller",
+            "Tom Wilson",
+            "Henry Bergman",
+            "Lita Grey",
+            "Minia Grey",
+            "Thérèse Vasseur",
+            "Germaine Dermoz"
+        ],
+        "year": 1921,
+        "duration": 137,
+        "country": "Estados Unidos, Francia",
+        "genres": [
+            "Comedia",
+            "Drama",
+            "Familiar"
+        ],
+        "synopsis": "EL CHICO (60 min): Un poco de mala gana, el vagabundo Charlot adopta a un niño de 6 años abandonado. No tarda en tomarle cariño y enseñarle algunas técnicas esenciales de supervivencia callejera. Con el tiempo los dos forman un gran equipo. Pero un día el chico enferma y los servicios sociales tratan de arrebatarle la custodia a Charlot.\n\nLOS NÁUFRAGOS DEL DESTINO (77 min): Pedro Pascal, un pintor viudo y padre devoto, vive con su hija Cristina en una villa junto al Mediterráneo. Ella está a punto de casarse con Juan de Lancry, un joven parisino de buena posición. Su romance parece inquebrantable, pero cuando el pasado sentimental oculto de Juan irrumpa en sus vidas, el destino de la pareja cambiará para siempre.",
+        "screenings": [
+            {
+                "cinema": "Cines Verdi",
+                "date": "2026-12-17",
+                "time": "11:30",
+                "version": "Sesión doble (Restauración CNC – Filmoteca de Catalunya)"
+            },
+            {
+                "cinema": "Cines Verdi",
+                "date": "2026-12-17",
+                "time": "20:15",
+                "version": "Sesión doble (Restauración CNC – Filmoteca de Catalunya)"
+            }
+        ]
+    },
+    {
+        "id": "divinas-palabras-1987",
+        "title": "Divinas palabras",
+        "originalTitle": "Divinas palabras",
+        "poster": "images/divinas-palabras-1987.jpg",
+        "director": "José Luis García Sánchez",
+        "cast": [
+            "Ana Belén",
+            "Francisco Rabal",
+            "Imanol Arias",
+            "Esperanza Roy",
+            "Aurora Bautista",
+            "Juan Echanove",
+            "Nicolás Dueñas",
+            "Antonio Gamero",
+            "Luis Ciges",
+            "Ernesto Chao",
+            "Ofelia Angélica",
+            "Tito García",
+            "Francisco Merino"
+        ],
+        "year": 1987,
+        "duration": 107,
+        "country": "España",
+        "genres": [
+            "Drama"
+        ],
+        "synopsis": "La acción de este descarnado retrato de la naturaleza humana, basado en la obra de Valle-Inclán, transcurre en la Galicia de principios del siglo XX. Para huir de la pobreza, la esposa de un sacristán de aldea utiliza a un niño hidrocéfalo como atracción de feria. Eso la llevará a enfrentarse a su cuñada, que tiene el mismo propósito, y a meterse de lleno en un mundo en que residen las más bajas pasiones.",
+        "screenings": [
+            {
+                "cinema": "Sala Berlanga",
+                "date": "2026-12-18",
+                "time": "19:30",
+                "version": "Coloquio posterior con Inés París, Víctor García León, Juan Gona y Manuel Gutiérrez Aragón"
+            }
+        ]
+    },
+    {
+        "id": "tirano-banderas-1993",
+        "title": "Tirano Banderas",
+        "originalTitle": "Tirano Banderas",
+        "poster": "images/tirano-banderas-1993.jpg",
+        "director": "José Luis García Sánchez",
+        "cast": [
+            "Gian Maria Volonté",
+            "Ana Belén",
+            "Fernando Guillén",
+            "Juan Diego",
+            "Javier Gurruchaga",
+            "Manuel Bandera",
+            "Enrique San Francisco",
+            "Gabriela Roel",
+            "Ignacio López Tarso",
+            "Omar Valdés",
+            "Patricio Contreras",
+            "Daisy Granados",
+            "Gillian Vargas",
+            "María Galiana"
+        ],
+        "year": 1993,
+        "duration": 91,
+        "country": "España",
+        "genres": [
+            "Drama"
+        ],
+        "synopsis": "El dictador sudamericano Santos Banderas es un hombre solitario y amargado, que vive rodeado de intrigantes y aduladores. Las fuerzas rebeldes están cada vez mejor organizadas, y el hecho de que Santos sea el responsable de la muerte del hijo de un pobre indígena hace estallar las iras del pueblo, que convierte en un símbolo los restos del chico.",
+        "screenings": [
+            {
+                "cinema": "Sala Berlanga",
+                "date": "2026-12-19",
+                "time": "18:30"
+            }
+        ]
+    },
+    {
+        "id": "el-vuelo-de-la-paloma-1989",
+        "title": "El vuelo de la paloma",
+        "originalTitle": "El vuelo de la paloma",
+        "poster": "images/el-vuelo-de-la-paloma-1989.jpg",
+        "director": "José Luis García Sánchez",
+        "cast": [
+            "Ana Belén",
+            "José Sacristán",
+            "Juan Luis Galiardo",
+            "Juan Echanove",
+            "Miguel Rellán",
+            "Antonio Resines",
+            "Luis Ciges",
+            "Manuel Huete",
+            "José María Cañete",
+            "Amparo Valle",
+            "Juan de Pablos"
+        ],
+        "year": 1989,
+        "duration": 90,
+        "country": "España",
+        "genres": [
+            "Comedia"
+        ],
+        "synopsis": "Paloma, una hermosa mujer que malvive con su marido, conoce a un actor al que admira. A partir de ese momento, los limitados horizontes de su vida empiezan a ensancharse.",
+        "screenings": [
+            {
+                "cinema": "Sala Berlanga",
+                "date": "2026-12-19",
+                "time": "20:30"
+            }
+        ]
+    },
+    {
+        "id": "la-noche-mas-larga-1991",
+        "title": "La noche más larga",
+        "originalTitle": "La noche más larga",
+        "poster": "images/la-noche-mas-larga-1991.jpg",
+        "director": "José Luis García Sánchez",
+        "cast": [
+            "Juan Echanove",
+            "Carmen Conesa",
+            "Juan Diego",
+            "Juan José Otegui",
+            "Gabino Diego",
+            "Fernando Guillén Cuervo",
+            "Alberto Alonso",
+            "Joaquín Climent",
+            "Enrique Escudero",
+            "Silvia Casanova",
+            "María Galiana",
+            "Paula Soldevila",
+            "Francisco Casares",
+            "Pilar Massa"
+        ],
+        "year": 1991,
+        "duration": 93,
+        "country": "España",
+        "genres": [
+            "Drama"
+        ],
+        "synopsis": "Un abogado y un fiscal militar recuerdan el juicio sumarísimo que condujo a los últimos fusilamientos decretados en 1975 por el Generalísimo Franco, poco antes de su muerte. Los acusados eran unos jóvenes pertenecientes a una organización terrorista que habían asesinado a un sargento de la Guardia Civil.",
+        "screenings": [
+            {
+                "cinema": "Sala Berlanga",
+                "date": "2026-12-17",
+                "time": "18:30"
+            }
+        ]
+    },
+    {
+        "id": "las-truchas-1978",
+        "title": "Las truchas",
+        "originalTitle": "Las truchas",
+        "poster": "images/las-truchas-1978.jpg",
+        "director": "José Luis García Sánchez",
+        "cast": [
+            "Héctor Alterio",
+            "Roberto Font",
+            "Lautaro Murúa",
+            "Verónica Forqué",
+            "Antonio Gamero",
+            "Eduardo MacGregor",
+            "Paloma Hurtado",
+            "Mary Carrillo",
+            "Luis Ciges",
+            "Luis Politti",
+            "Manuel Huete",
+            "Juan Amigo",
+            "Antonio Passy",
+            "Carla Cristi",
+            "Juan Sala",
+            "Walter Vidarte",
+            "Alfonso Vallejo",
+            "Yelena Samarina",
+            "Amparo Valle",
+            "Antonio Requena",
+            "Ofelia Angélica",
+            "Carmen Arévalo",
+            "Montserrat Julió",
+            "María Elena Flores",
+            "Irina Kuberskaya",
+            "Enrique San Francisco",
+            "Cristina Torres"
+        ],
+        "year": 1978,
+        "duration": 99,
+        "country": "España",
+        "genres": [
+            "Comedia",
+            "Drama"
+        ],
+        "synopsis": "Un día veraniego, en un apartado restaurante, un grupo de pescadores de caña se reúnen para celebrar su banquete anual conmemorativo. Pero en esta ocasión parece como si las circunstancias se hubieran conjurado en contra de los comensales y se intentara boicotear el acto. Primero, porque cientos de gorrones incontrolados irrumpen en el local. Después, porque los empleados de la cocina se han declarado en huelga.",
+        "screenings": [
+            {
+                "cinema": "Sala Berlanga",
+                "date": "2026-12-17",
+                "time": "20:30"
             }
         ]
     },
