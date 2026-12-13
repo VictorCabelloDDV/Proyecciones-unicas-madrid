@@ -5733,7 +5733,23 @@ const movies = [
             "Música"
         ],
         "synopsis": "Retrato íntimo, libre y musical de Chicho Sánchez Ferlosio, un singular autor, poeta y compositor anarquista que vivía al margen de la industria comercial, cantando sus coplas, canciones populares y reflexiones sobre la vida, la política y la libertad. La película vuelve a las salas tras una restauración llevada a cabo por la ECAM, bajo la supervisión de Javier Mosqueda, a partir del negativo original en 16 mm.",
-        "screenings": []
+        "screenings": [
+            {
+                "cinema": "Sala Berlanga",
+                "date": "2026-12-22",
+                "time": "21:00"
+            },
+            {
+                "cinema": "Sala Berlanga",
+                "date": "2026-12-30",
+                "time": "20:30"
+            },
+            {
+                "cinema": "Sala Berlanga",
+                "date": "2027-01-09",
+                "time": "18:00"
+            }
+        ]
     },
     {
         "id": "scanners-ii-the-new-order",
@@ -7876,12 +7892,6 @@ const movies = [
         "screenings": [
             {
                 "cinema": "Cines Embajadores",
-                "date": "2026-12-13",
-                "time": "20:30",
-                "version": "Embajadores Río"
-            },
-            {
-                "cinema": "Cines Embajadores",
                 "date": "2026-12-14",
                 "time": "20:30",
                 "version": "Embajadores Río"
@@ -9464,13 +9474,7 @@ const movies = [
             "Fantasía"
         ],
         "synopsis": "Hollywood, 1947. Eddie Valiant, un detective privado cínico y alcohólico, es contratado para investigar un caso de celos que involucra a Jessica Rabbit, la sensual esposa de la estrella de dibujos animados Roger Rabbit. Cuando el dueño del club nocturno en el que trabaja Jessica aparece asesinado, todas las pruebas apuntan a Roger, desatando una divertida e ingeniosa conspiración entre el mundo real y el de los 'toons'.",
-        "screenings": [
-            {
-                "cinema": "mk2 Cine Paz",
-                "date": "2026-12-12",
-                "time": "12:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "la-donna-scimmia-1964",
@@ -9868,14 +9872,7 @@ const movies = [
             "Cine de autor"
         ],
         "synopsis": "Toni, un chico gitano de 15 años, vive en el asentamiento irregular más grande de Europa, a las afueras de Madrid. Orgulloso de pertenecer a una familia de chatarreros, sigue a su abuelo a todas partes. Pero los derribos se acercan a su parcela y su abuelo se niega a marcharse, sea cual sea el sacrificio. En oscuras noches sin electricidad, mientras las leyendas de su infancia cobran vida, Toni debe elegir: enfrentarse a un futuro incierto o aferrarse a un mundo que se desvanece.",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-12-11",
-                "time": "17:30",
-                "version": "Sesión precedida de presentación y coloquio con la productora Marina García López, los actores Antonio Fernández Gabarre y Bilal Sedraoui, y la investigadora María García Mayo."
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "spain-is-not-different-2026",
@@ -10385,13 +10382,7 @@ const movies = [
             "Drama familiar"
         ],
         "synopsis": "A finales de los años 90, Sasha, una niña de ocho años, y su familia se mudan a una nueva casa en la isla de Vancouver. Esta nueva vida se verá afectada por el comportamiento cada vez más impredecible de Jeremy, el hijo mayor. Desesperados, sus padres se enfrentarán a una decisión complicada.",
-        "screenings": [
-            {
-                "cinema": "Sala Equis",
-                "date": "2026-12-11",
-                "time": "18:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "nosferatu-cine-con-piano-1922",
@@ -10723,13 +10714,7 @@ const movies = [
             "Cine clásico"
         ],
         "synopsis": "June de 1944, desembarco de Normandía. Tras la sangrienta toma de la playa de Omaha, al capitán John Miller se le encomienda una peligrosa misión especial junto a su escuadrón: adentrarse en territorio enemigo en Francia para buscar al soldado James Ryan, cuyos tres hermanos han muerto en combate en el frente. El alto mando militar ha decidido licenciar al último superviviente de la familia para enviarlo de vuelta a casa con su madre. Mientras avanzan por los campos franceses asolados por la guerra, los soldados comienzan a cuestionarse el sentido de arriesgar sus propias vidas para salvar la de un solo hombre.",
-        "screenings": [
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-12-13",
-                "time": "12:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "que-bello-es-vivir-1946",
@@ -11897,6 +11882,11 @@ const movies = [
         ],
         "synopsis": "Repaso a la trayectoria de Pinito del Oro, considerada la mejor trapecista del mundo. Desde su formación familiar en el alambre y el trapecio hasta su triunfo durante casi una década en los Estados Unidos como estrella del circo Ringling y su regreso para finalizar su carrera en el circo Price de Madrid, arriesgando la vida al actuar a más de 14 metros de altura y sin red.",
         "screenings": [
+            {
+                "cinema": "Cineteca Madrid",
+                "date": "2026-12-17",
+                "time": "20:00"
+            }
         ]
     },
     {
@@ -15152,13 +15142,7 @@ const movies = [
             "Documental"
         ],
         "synopsis": "La intersección entre la memoria nacional y la familiar se muestra en este documental que surge de un descubrimiento que realiza el cineasta tras la muerte de su abuelo: un cuaderno con las memorias de su bisabuelo Eloy, aprisionado en Soria durante la Guerra Civil por formar parte de la Confederación Nacional del Trabajo (CNT). Siguiendo las huellas de su camino revolucionario, ‘Los Cangrejos’ es un ejercicio de reconstrucción a partir de las voces silenciadas en una región que, aunque lejos del frente de batalla, lleva consigo la herida del olvido y el eco de la represión.",
-        "screenings": [
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-12-11",
-                "time": "17:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "la-llegada-2016",
@@ -15380,13 +15364,7 @@ const movies = [
             "Thriller"
         ],
         "synopsis": "Ciudad de México. Juana, de 45 años, es una periodista solitaria que lidia con su monótona existencia trabajando en el periódico Siglo XXI y visitando a su madre senil. Durante más de una década, Juana ha dominado el arte de enterrar sus traumas hasta que un nombre los trae de vuelta, Pedro Núñez, político corrupto y principal sospechoso de una red de pornografía infantil, y los asesinatos de Armando, su novio, y Joaquín, su colega. Esto despierta en Juana una fuerza que creía olvidada. Hará todo lo posible por obtener justicia.",
-        "screenings": [
-            {
-                "cinema": "Casa de México",
-                "date": "2026-12-11",
-                "time": "19:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "dreams-2025",
@@ -15410,13 +15388,7 @@ const movies = [
             "Romance"
         ],
         "synopsis": "El romance florece entre una acaudalada dama de la alta sociedad y un joven bailarín de ballet mexicano. Creyendo que su amante le apoyará, él cruza la frontera para perseguir sus sueños en San Francisco. Pero cuando la ambición y el amor chocan con la dura realidad, él debe enfrentarse a la verdadera naturaleza de su relación.",
-        "screenings": [
-            {
-                "cinema": "Casa de México",
-                "date": "2026-12-12",
-                "time": "19:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "cafe-chairel-2025",
@@ -15543,12 +15515,6 @@ const movies = [
         "synopsis": "Adela, una artista sonora mexicana, viaja desde la selva hasta los Andes peruanos junto a Lucho (guía y traductor). Siguiendo el legado de su abuelo —un republicano exiliado en México—, teje un mapa sonoro de lenguas en peligro de extinción. Cuando irrumpe el miedo a la muerte, la realidad se fractura. El viaje se transforma en un tránsito íntimo que la enfrenta a la memoria, el duelo, el desarraigo y la identidad.",
         "screenings": [
             {
-                "cinema": "Cines Embajadores",
-                "date": "2026-12-12",
-                "time": "11:45",
-                "version": "Coloquio con Marianela Vega (presencial) y Meritxell Colell (online)"
-            },
-            {
                 "cinema": "Cineteca Madrid",
                 "date": "2026-12-24",
                 "time": "20:00",
@@ -15565,11 +15531,6 @@ const movies = [
                 "date": "2026-12-19",
                 "time": "20:00",
                 "version": "Con la presencia de la directora"
-            },
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-12-11",
-                "time": "22:00"
             },
             {
                 "cinema": "Cine Estudio (Círculo de Bellas Artes)",
@@ -15974,13 +15935,7 @@ const movies = [
             "Político"
         ],
         "synopsis": "Basada en la vida de Edgar Jopson, un joven procedente de una familia acomodada educado en el Ateneo que abandonó su vida de privilegios para convertirse en un activista clandestino del Partido Comunista de Filipinas, enfrentándose al régimen del presidente Ferdinand Marcos. La película entrelaza su desarrollo político y su vertiente más humana y familiar.",
-        "screenings": [
-            {
-                "cinema": "mk2 Cine Paz",
-                "date": "2026-12-12",
-                "time": "12:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "performing-kaorus-funeral-2024",
@@ -16787,18 +16742,7 @@ const movies = [
             "Cortometraje"
         ],
         "synopsis": "Sesión de cortometrajes de ANIMARIO 26 compuesta por cinco obras:\n\n- The End (Niki Lindroth von Bahr, Dinamarca-Francia-Suecia, 2026, 17’): Una historia sobre la muerte y la existencia ambientada en un gran aeropuerto internacional.\n\n- With Tapes and Toasts in the Car (Im Auto Tapes und Butterbrot) (Kiana Naghshineh, Alemania-Francia, 2025, 15’): Ante el desvanecimiento de su cuerpo en polvo de estrellas, Shari se da cuenta de lo que realmente le importa. Aborda de manera accesible temas difíciles como la enfermedad o la pérdida.\n\n- La Veritat et rebutja, Cornelius (Khris Cembe, Marc Torices, España, 2026, 17’): En una sesión de terapia, Cornelius intenta comprender su psique fracturada con un optimismo que, en realidad, encubre otra forma de abuso. Primera adaptación de Ruibarbo del cómic original de Marc Torices.\n\n- Virgin Fandango (Marcy Page, Canadá-Portugal, 2026, 11’): Cortometraje musical que utiliza una novedosa técnica de azulejos animados para dar voz a célebres mujeres de la historia en su lucha por la igualdad.\n\n- Uka-Uka (Henri Veermäe, Estonia, 2026, 12’): Un niño de 8 años al cuidado de sus abuelos combate el aburrimiento del verano metiéndose en el maletero del coche, y desde allí observa silencioso e inmóvil el mundo exterior. Cuando salga, su vida será un poco diferente a la de antes.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-11",
-                "time": "16:30"
-            },
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-13",
-                "time": "18:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "amor-azar-y-otras-anomalias-priit-y-olga-parn-1998-2024",
@@ -16815,14 +16759,7 @@ const movies = [
             "Cortometraje"
         ],
         "synopsis": "Sesión retrospectiva dedicada a Priit y Olga Pärn compuesta por tres cortometrajes:\n\n- Night Of The Carrots (Porgandite öö) (Priit Pärn, Estonia, 1998, 29'): Controlados por una misteriosa organización, unos personajes bizarros esperan la noche en que todos los conejos dominantes se conviertan en zanahorias. En esta obra, ganadora del Gran Premio del Festival de Animación de Ottawa, Pärn despliega un universo puramente imaginativo, donde su talento visual se une a un extravagante diálogo.\n\n- Divers in the Rain (Tuukrid vihmas) (Priit Pärn, Olga Pärn, Estonia-Francia, 2009, 23'): La segunda obra en común de la pareja artística sigue la romántica imposibilidad entre un buzo diurno y una dentista nocturna desvelada, que se cruzan sin encontrarse, mientras su amor lucha por mantenerse a flote como un barco bajo la lluvia.\n\n- Luna Rossa (Priit Pärn, Olga Pärn, Estonia, 2024, 33'): Terroristas desinhibidos y seductores protagonizan esta colorida obra, que transita entre espacios y dimensiones temporales en una trama de suspense. Mantiene un estilo híbrido entre captura de movimiento, animación dibujada a mano y 3D.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-11",
-                "time": "17:00",
-                "version": "Sesión no recomendada para menores de 18 años"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "sesion-1-animario-26-2025-2026",
@@ -16839,18 +16776,7 @@ const movies = [
             "Cortometraje"
         ],
         "synopsis": "Sesión de cortometrajes de ANIMARIO 26 compuesta por siete obras:\n\n- Only Rats (Paz del Carre, España, 2026, 12'): Tras un percance en una estación de metro, una ardilla con prejuicios hacia las ratas descubre que las diferencias entre estos dos tipos de roedores no van mucho más allá de unos cuantos pelos en la cola. Realizado con grabaciones reales de personas sin hogar.\n\n- Le Bain des Sirènes (Lola Degove, Francia, 2026, 15'): Cada año, Rose y Lina, dos hermanas que no están especialmente unidas, tienen que viajar a la costa belga para el tradicional baño de Año Nuevo impuesto por su madre. El problema es que ella ya no está, ha muerto.\n\n- La Volière (Mathias Barnabé, Inès Dolivet, Victor Lesaffre, Sasha Monteiro, Peiwen Tang, Wei Hsin Weng, Francia, 2026, 8'): Una joven sopladora de vidrio que vive sola en un desierto crea un niño de cristal. Preocupada por la fragilidad de su bebé, tendrá que enfrentarse tanto a sus miedos internos como externos.\n\n- Two ice creams please (Jasmine Elsen, Bélgica, 2025, 12'): Durante sus vacaciones, dos mujeres jóvenes se pierden en una selva tropical. Tras deambular durante días, aumenta la irritación entre ambas. A medida que los sueños sobre helados se infiltran cada vez más en su realidad, se vuelven conscientes de su propia vulnerabilidad.\n\n- The Nest (Gniazdo) (Jakub Baniak, Polonia, 2026, 10'): Cuando un hombre ignora una presencia inquietante en su hogar, el espacio que antes controlaba empieza a transformarse, a desmoronarse y a consumir lentamente todo a su paso.\n\n- The Taste of Pineapple Bread (Manfei Li, Suiza, 2026, 10'): Una joven regresa, a través de un mapa virtual, al mundo de su infancia para volver a sentirse cerca de su difunto abuelo.\n\n- Cartoon Physics (Ru Kuwahata, Max Porter, Francia, 2026, 7'): Cuando una niña descubre un pájaro muerto en el patio trasero, su madre se esfuerza por proteger su capacidad de asombro, aun sabiendo que tarde o temprano deberá enfrentarse a la verdad.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-11",
-                "time": "19:30"
-            },
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-12",
-                "time": "16:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "trazando-el-camino-1962-1982",
@@ -16867,13 +16793,7 @@ const movies = [
             "Cortometraje"
         ],
         "synopsis": "Sesión retrospectiva que reúne obras clave de la animación estonia compuesta por seis cortometrajes:\n\n- An Almost Unbelievable Story (Peaaegu uskumatu lugu) (Elbert Tuganov, URSS, 1962, 9'): Para romper la huelga de sus trabajadores, el dueño de una fábrica los reemplaza por monos, a quienes solo tiene que pagar con plátanos. Esta sátira social poco conocida y aparentemente concebida como propaganda anticapitalista, resulta hoy sorprendentemente actual.\n\n- Hell (Põrgu) (Rein Raamat, URSS, 1962, 17'): Basada en tres grabados apocalípticos de Eduard Viiralt, esta obra maestra frenética transforma su universo en una visión inquietante de la decadencia, la guerra y la destrucción con un mensaje vigente ante las amenazas de cada época.\n\n- Nail I (Nael I) (Heino Pars, URSS, 1972, 9'): Cuatro historias protagonizadas por clavos animados que satirizan con humor negro los defectos humanos, desde el alcoholismo hasta el servilismo y el abuso de poder. Mediante la animación stop-motion y una alegoría audaz, la obra logra criticar la sociedad soviética pese a la censura.\n\n- Tyll the Giant (Suur Tõll) (Rein Raamat, URSS, 1980, 14'): Un gigante protege su tierra de los invasores y desafía a la muerte en combate. Encarnación de los ideales y aspiraciones del pueblo, este héroe legendario del folclore estonio cobra vida a través de los originales diseños del artista Jüri Arrak.\n\n- The War (Sõda) (Riho Unt, Hardi Volmer, URSS, 1980, 17'): Un murciélago vive en un molino y lucha contra las ratas y los cuervos por su libertad. Es una guerra entre adversarios desiguales en la que se imponen la astucia, la sabiduría y la habilidad.\n\n- The Triangle (Kolmnurk) (Priit Pärn, URSS, 1982, 15'): El matrimonio de Viktor y Julia está atrapado en la rutina. Cuando aparece Eduard, un intruso que conquista la atención de Julia y se apropia de la comida, aflora una sátira absurda y erótica sobre el deseo, los roles de género y las tensiones sociales de la Estonia soviética.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-11",
-                "time": "20:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "contemporaneos-nuevas-voces-2017-2024",
@@ -16890,13 +16810,7 @@ const movies = [
             "Cortometraje"
         ],
         "synopsis": "Sesión dedicada a la nueva generación de animadores estonios compuesta por seis cortometrajes:\n\n- Sierra (Sander Joon, Estonia, 2022, 16'): Un padre y su hijo están perdiendo una carrera y para ganar, el niño se transforma en un neumático. Inspirada en la infancia del director, esta comedia negra incluye fragmentos de un stop-motion realizado por el padre de Joon durante la época soviética.\n\n- Eating Time (Ajasööja) (Mari Kivi, Estonia, 2022, 16'): Tras una explosión, una anciana aparece en el taller de un zapatero y emprende un viaje por un laberinto de recuerdos. Entre el presente y su infancia, recorre pasillos y estancias de su memoria en un intento de atravesar el tiempo y reencontrarse con su pasado.\n\n- Manivald (Chintis Lundgren, Estonia-Croacia-Canadá, 2017, 13'): Manivald, un zorro de 33 años, sobrecualificado y desempleado, vive bajo la sombra de su madre dominante. Su cómoda pero insatisfactoria rutina da un giro cuando Toomas, un atractivo lobo técnico, llega para reparar la lavadora y, de paso, sus complicadas vidas.\n\n- On Weary Wings Go By (Linnud läinud) (Anu-Laura Tuttelberg, Estonia-Lituania, 2024, 11'): Un poema invernal sobre la naturaleza nórdica. Mientras los días se acortan y el sol desciende, las aves emigran y los animales e insectos de porcelana se refugian del frío. Solo una pequeña niña de porcelana vaga sin rumbo por un paisaje desolado.\n\n- Yummy (Martinus Klemet, Estonia, 2024, 9'): Julia trabaja como catadora de comida para perros pero, tras una ruptura, la comida de perros nunca volverá a saber igual. Combina surrealismo, arte pop, elementos grotescos y humor.\n\n- Eeva (Lucija Mrzljak, Morten Tšinakov, Estonia-Croacia, 2023, 16'): En el funeral de su marido, Eva afronta un día marcado por la lluvia, el llanto y el vino. La muerte de un pájaro carpintero mensajero y una serie de sueños revelan fragmentos de su historia.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-11",
-                "time": "20:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "mu-ki-ra-2026",
@@ -16923,13 +16837,7 @@ const movies = [
             "Monstruos"
         ],
         "synopsis": "Cleo tiene trece años y vive en un territorio donde la selva parece engendrar monstruos. Cuando uno de ellos se lleva a su hermano Martín, decide internarse en la espesura para recuperarlo. La acompañan Iolo, una anciana con poderes mágicos, y una osa hormiguera tan divertida como imprevisible. Pero bajo el pelaje de las criaturas se esconde un secreto que cambiará su manera de mirar la naturaleza. La colombiana Estefanía Piñeres Duque, autora del corto Color-ido, debuta en el largometraje con una aventura musical en animación 2D, coproducida por Abano Producións. Una historia para público familiar que entrelaza la amistad, la imaginación y el respeto por los saberes indígenas.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-12",
-                "time": "12:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "panorama-de-animacion-espanola-animario-26-2025-2026",
@@ -16946,13 +16854,7 @@ const movies = [
             "Cortometraje"
         ],
         "synopsis": "Sesión de cortometrajes de ANIMARIO 26 dedicada a la animación española compuesta por diez obras:\n\n- Al principi (Ala Nunu, España-Portugal-Polonia, 2026, 11’): Tres historias inspiradas en aves del paraíso sin patas, y en el gran sacrificio de hámsters y tardígrados en la Luna que muestran el esfuerzo humano por la preservación a través del control de la narrativa.\n\n- Tsunami (María Pulido, España, 2026, 9’): Mientras vacía la casa costera de su abuela, Ana halla la última foto con su abuela antes de que falleciera. Entonces una ola irrumpe, el tsunami lo arrasa todo y comprende que la casa no es el hogar.\n\n- Azul: La última semilla (Aline Romero, España, 2026, 9’): Tras un largo periodo de sequía, la joven guardiana Azul emprende un peligroso viaje con su mejor amigo Tlacu para proteger la última semilla, la única esperanza para la vida que les queda.\n\n- Sota el sol (Anna Solanas, Marc Riba, España, 2026, 7’): Un abrasador día de verano. Un campo inmenso. Un coche. Roc quiere saberlo todo. Rita ya lo sabe todo. Inspirado en diálogos infantiles reales.\n\n- Tina (Eliana Fernández, España, 2026, 6’): Una joven deprimida adopta a una perra con la esperanza de que sea su salvación, pero la perra está peor que ella y la relación no funciona.\n\n- CALM, el último cuento de Horacio Quiroga (María Ruisánchez, Álvaro León, España-Argentina-México, 2026, 9’): Inspirado en el universo literario de Horacio Quiroga, narra la última noche en un hospital de Buenos Aires del escritor argentino mientras se enfrenta a sus recuerdos y obsesiones.\n\n- Mi juego (David Navarro, España, 2025, 7’): En un videoclub que agoniza, un empleado nostálgico de otros tiempos decide romper su monotonía con un peligroso juego que pone en riesgo la vida de los clientes y la suya propia.\n\n- Michelle (Julia Hernández, Inés Matos, Lautaro Machuca, España, 2026, 6’): Jake es un hombre afligido tras el trágico final de su relación amorosa con Michelle. Desesperado por enmendar sus errores, se obsesiona por recuperar esta relación pasada.\n\n- Unplug (Comandante Bebé, España, 2026, 10’): Yoni tiene una única misión: asearse y volver rápido a su siguiente clase. Así es como se sumergirá literalmente en la dimensión desconocida de su propio cuerpo.\n\n- La Llama (Turbo - Pau López, Gerardo del Hierro, España, 2026, 7’): Recorrido visual por más de un siglo de creatividad española. Forma parte de la campaña “Where Talent Ignites” de Audiovisual From Spain (ICEX).",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-12",
-                "time": "17:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "ulo-pikkov-objetos-contra-el-olvido-2011-2024",
@@ -16970,13 +16872,7 @@ const movies = [
             "Cortometraje"
         ],
         "synopsis": "Sesión retrospectiva dedicada a la animación documental de Ülo Pikkov compuesta por seis cortometrajes:\n\n- Sewing Machine (Õmblusmasin) (Ülo Pikkov, Estonia, 2024, 17'): El destino de su bisabuela sirve a Pikkov para evocar la historia de Petseri, marcada por la violencia bolchevique y la Guerra de Independencia de Estonia. Entre las primeras imágenes filmadas de la ciudad por un voluntario danés, quizá también perdura su figura.\n\n- Body Memory (Keha mälu) (Ülo Pikkov, Estonia, 2011, 9'): Durante las deportaciones soviéticas de 1949, un manzano presencia cómo los compañeros de clase del padre del director desaparecen rumbo a Siberia. A través de la animación stop-motion, el árbol dibuja los recuerdos del terror, el miedo y la crueldad que permanecen inscritos en la memoria colectiva.\n\n- Tik-Tak (Ülo Pikkov, Estonia, 2014, 10'): En un taller de relojería de Tallin destruido durante la Segunda Guerra Mundial, un relojero y un ratón emprenden una persecución que se convierte en una carrera contra el tiempo. Recuperando los relojes originales del edificio, Pikkov reflexiona sobre el paso de la vida, la inevitabilidad de la muerte y el deseo de alcanzar la eternidad.\n\n- The Tortoise and the Hare (Kilpkonn ja jänes) (Ülo Pikkov, Estonia, 2020, 9’): Los viajes en coche para acompañar a su madre enferma al tratamiento se convierten para el autor en un registro de momentos cotidianos que acabarán siendo recuerdos. Inspirada en la fábula de la liebre y la tortuga, la película reflexiona sobre el tiempo, la muerte y la despedida.\n\n- ’Til We Meet Again (Taaskohtumine) (Ülo Pikkov, Estonia, 2021, 14’): Tras la evacuación de Ruhnu durante la Segunda Guerra Mundial, algunos de sus antiguos habitantes regresan a la isla en busca de los vestigios de sus vidas pasadas. Piedras, plumas y casas supervivientes reconstruyen una memoria frágil, animada con materiales recogidos de la propia naturaleza.\n\n- Empty Space (Tühi ruum) (Ülo Pikkov, Estonia, 2016, 11'): Una niña juega con los muebles en miniatura de una casa mientras la luz entra por las ventanas. Tras esta escena cotidiana se esconde una historia de ausencia: durante la ocupación soviética, su padre pasó diez años oculto en el sótano familiar. Al salir, le regaló una réplica de su hogar, pero ya era demasiado tarde para recuperar su infancia.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-12",
-                "time": "17:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "sesion-2-animario-26-2025-2026",
@@ -16993,18 +16889,7 @@ const movies = [
             "Cortometraje"
         ],
         "synopsis": "Sesión de cortometrajes de ANIMARIO 26 compuesta por cinco obras:\n\n- Terminal (Alexandre Siqueira, Francia-Portugal-España, 2026, 16’): Jorge es un hombre de unos 50 años que regresa a la casa de su madre tras más de treinta años viajando por el mundo.\n\n- Adgwa-Ata (Zsuzsana Kreif, Hungría-Francia, 2026, 16’): Tres chicas adolescentes en un mundo tropical son secuestradas por una misteriosa tribu de mujeres para que domen a sus animales espirituales y entren en contacto con su dimensión divina. Animación 2D sin diálogos.\n\n- A Última Meia (My Oddly Unexpected Bond) (Carolina Batista, Portugal, 2025, 10’): En un pueblo donde todos controlan la imagen que transmiten a los demás, una niña traviesa crea una marioneta con un calcetín robado a sus vecinos. Tras infiltrarse en la lavandería central, se desata un clima de miedo y ansiedad cuando todos empiecen a recibir paquetes incompletos de ropa.\n\n- Penguin (Pingviin) (Kaspar Jancis, Estonia-Francia, 2026, 15’): Un hombre regresa de la Antártida con un regalo inusual para su pareja, lo que provoca un cambio en la relación difícil de asimilar.\n\n- Con café (Cuentos con la C) (María Manero Muro, Francia-España, 2026, 12’): Un poema en forma de animación experimental creado solo con palabras que empiezan por la letra C, y que conduce a un viaje hacia el subconsciente de una protagonista que se busca a sí misma en la espuma del café en el que está absorta.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-12",
-                "time": "19:00"
-            },
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-13",
-                "time": "16:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "contemporaneos-cuerpos-instintos-y-otros-monstruos-1999-2009",
@@ -17021,13 +16906,7 @@ const movies = [
             "Cortometraje"
         ],
         "synopsis": "Sesión dedicada a la generación postsoviética de animadores estonios compuesta por cinco cortometrajes:\n\n- On the Possibility of Love (Armastuse võimalikkusest) (Janno Põldma, Estonia, 1999, 15'): A través de diversas interacciones entre personas y otros seres vivos, Janno Põldma nos convence de que la vida es mucho más diversa, compleja e imprevisible de lo que imaginamos, y cuestiona la naturaleza y los límites de las relaciones y el amor.\n\n- The Table (Laud) (Jelena Girlin, Mari-Liis Bassovskaja (Karula), Estonia, 2004, 20’): Roza ha tenido muchos hijos, cada uno de un hombre diferente. La protagonista es Rita, su hija menor, cuyo destino, como el de su madre, es soportar el esfuerzo y el dolor del parto.\n\n- Mont Blanc (Priit Tender, Estonia, 2001, 11'): Un hombre japonés abandona a una mujer francesa por una montaña. Una película sobre la búsqueda eterna del pico: demasiado cerca para poder verlo, porque se encuentra en el propio corazón.\n\n- Instinct (Instinkt) (Rao Heidmets, Estonia, 2003, 10'): Dios mantiene el orden en un paraíso de disco plano mientras el Diablo experimenta con la creación hasta dar vida a una mujer que trastoca el sistema. Rao Heidmets reinterpreta el mito bíblico con humor, fantasía, una ambigua y profundamente machista reflexión sobre el instinto humano de superar los límites.\n\n- Crocodile (Krokodill) (Kaspar Jancis, Estonia, 2009, 17'): Un cantante de ópera en decadencia conoce a una mujer que esconde un monstruoso secreto. Con humor negro y melancolía, retrata la soledad y la búsqueda de conexión humana en la gris monotonía de los bloques de viviendas de la Estonia postsoviética.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-12",
-                "time": "19:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "o-filho-da-puta-2026",
@@ -17045,13 +16924,7 @@ const movies = [
             "Prostitución"
         ],
         "synopsis": "En Veredas, una pequeña ciudad de Minas Gerais, la Casa Rosa es el burdel que regenta la madre de Ismael. A él todos lo llaman “O Filho da Puta” (el hijo de puta). Harto de cargar con ese nombre y con una vida que parece escrita de antemano, emprende con su perro Bacalhau un viaje hacia la costa en busca del padre ausente. Sus cuatro directores convierten el trayecto en una odisea brasileña de humor áspero, ternura inesperada y dibujo sin domesticar. Una road movie a pie, fresca y divertida.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-12",
-                "time": "20:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "clasicos-deliciosos-para-peques-1965-1991",
@@ -17069,13 +16942,7 @@ const movies = [
             "Cortometraje"
         ],
         "synopsis": "Sesión infantil de animación compuesta por seis cortometrajes:\n\n- Coloured Pencils (Värvipliiatsid) (Avo Paistik, URSS, 1973, 10’): La historia de tres amigos –un lápiz rojo, otro amarillo y otro azul– y de un trozo de lápiz negro pendenciero, cuyas travesuras disgustan a los demás. La colorida paleta abstracta de esta pequeña joya de la animación dibujada está libre de diálogos, pero acompañada por las composiciones de Arvo Pärt.\n\n- The Gnome’s Tree (Päkapikupuu) (Rao Heidmets, Estonia, 1991, 10'): Antes de Navidad, despierta un mundo de enanitos blancos que fabrican regalos con nieve y hielo. A medida que trabajan, ellos mismos van adquiriendo color, y su mundo cobra sentido.\n\n- …And Plays Tricks (…Ja teeb trike) (Priit Pärn, URSS, 1978, 10'): Un oso intenta entretener a los animales del bosque con su capacidad mágica de transformarse en cualquier cosa, pero solo consigue irritarlos. Cuando estos deciden perseguirlo, debe recurrir a otro truco para salvarse.\n\n- Jack and the Robot (Jaak ja robot) (Heino Pars, URSS, 1965, 11'): Jack construye un robot capaz de hacerlo todo, pero se vuelve tan perezoso que lo envía a la escuela en su lugar. El robot se harta de su holgazanería y lo castiga.\n\n- Klaabu, Nipi and the Fish (Klaabu, Nipi ja tige kala) (Avo Paistik, URSS, 1979, 9'): Klaabu y Nipi navegan por el mar en un barco gramófono y se encuentran con un pez que se los traga. Dentro de su vientre, los amigos montan un circo hasta que el buen humor y la diversión vencerán al mal.\n\n- Sisters (Õed) (Elbert Tuganov, URSS, 1974, 8'): Una divertida historia sobre dos hermanas pendencieras que se pelean constantemente desde la infancia hasta la vejez. Combinando ficción y animación de marionetas, añade a su dulzura las composiciones para piano de Arvo Pärt.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-13",
-                "time": "12:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "mirando-al-futuro-2012-2025",
@@ -17092,13 +16959,7 @@ const movies = [
             "Cortometraje"
         ],
         "synopsis": "Sesión que reúne obras de estudiantes de animación de EKA (Academia de Artes de Estonia) compuesta por once cortometrajes:\n\n- Pura vida (Nata Metlukh, Estonia, 2018, 10’): Cuatro amigos viajan a un paraíso tropical en busca de aventuras, pero nada sale como esperaban. Entre contratiempos y situaciones inesperadas, descubrirán que, como dice el refrán: «Como en casa, en ningún sitio».\n\n- Fly Mill (Kärbeste veski) (Anu-Laura Tuttelberg, Estonia, 2012, 7’): En un campo otoñal, unos cazadores y unas moscas que deambulan aturdidas por la ventana del ático de un molino parecen estar misteriosamente conectados.\n\n- Procrastination (Nata Metlukh, Estonia, 2018, 1’): Un pájaro intenta cumplir con una fecha límite. Con un estilo de dibujo extremamente sencillo, como un garabato trazado a toda prisa ante la implacable fuga del tiempo, la autora consigue expresar el bloqueo mental, la ansiedad y el estrés detrás de la procrastinación.\n\n- Sounds Good (Sander Joon, Estonia, 2018, 10’): Un técnico de sonido emprende una misión surrealista: grabar el sonido de unas setas al crecer. A través de una animación minimalista y un paisaje sonoro experimental, el cortometraje invita a redescubrir con humor nuestra percepción del mundo y el arte de escuchar.\n\n- Pearlfall (Leonid Shmelkov, Estonia, 2017, 3’): ¡Cuidado con la caída de peras! Puede ocurrir en cualquier momento, por lo que conviene estar preparado. Pero los papeles siempre pueden invertirse.\n\n- Soul Bird (Hingelind) (Piret Potter, Estonia, 2024, 6’): Una obra estilizada en blanco y negro, protagonizada por una niña llena de energía que descubre un pájaro muerto. Al ver cómo su alma se adentra en el bosque, decide seguirla por curiosidad y acaba en el oscuro mundo de los espíritus, desde donde deberá encontrar el camino de vuelta a casa.\n\n- Anima Natura (Andrea Gudino, Estonia, 2024, 6’): Un paisaje desaparece y el viento transforma aquello que parecía inamovible, a veces como un aliento de vida, otras como una catástrofe. Ante el cambio constante, un cuaderno de paisajes busca preservar su huella y capturar lo efímero en este experimento sensorial.\n\n- Poppy Flowers (Evridiki Papaiakovou, Estonia, 2024, 4’): A través de los rituales que compartió con su madre, una hija reconstruye recuerdos en busca de la reconciliación. La película de 35 mm se convierte en un archivo de la memoria, donde incluso los fotogramas en blanco revelan las huellas de una relación compleja.\n\n- The Juggler’s Guide (Rebeka Kruus, Estonia, 2023, 3’): La vida de un talentoso malabarista da un giro inesperado cuando le roban sus preciadas bolas. Decidido a recuperarlas, emprende una aventura surrealista junto a conejos acróbatas y ranas bailarinas.\n\n- The Eastern Rain (Milly Yencken, Estonia, 2023, 9’): ¿Qué ocurriría si lloviera dentro de casa, pero nunca en el exterior? ¿Dónde buscaríamos refugio? Una obra abstracta y visualmente rica que transita entre el blanco y negro y el color, entre la gráfica y la pintura.\n\n- Winter In March (Natalia Mirzoyan, Estonia, 2025, 16’): Eco de la guerra de Ucrania, sigue a una joven pareja que huye de la represión estatal, pero cuyo escape se transforma en una pesadilla surrealista.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-13",
-                "time": "18:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "tarkan-vs-the-vikings-1971",
@@ -17125,13 +16986,7 @@ const movies = [
             "Fantasía"
         ],
         "synopsis": "Tarkan, un poderoso guerrero, sirve como protector de Yonca. El malvado vikingo Toro y sus esbirros consiguen secuestrar a Yonca, por lo que Tarkan deberá combatirlos y liberar a su protegida.",
-        "screenings": [
-            {
-                "cinema": "mk2 Cine Paz",
-                "date": "2026-12-11",
-                "time": "22:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "india-song-1975",
@@ -18260,6 +18115,12 @@ const movies = [
                 "date": "2026-12-22",
                 "time": "20:10",
                 "version": "Coloquio con Emilio Doménech - Embajadores Río"
+            },
+            {
+                "cinema": "mk2 Cine Paz",
+                "date": "2026-12-16",
+                "time": "20:00",
+                "version": "Coloquio posterior con el periodista cinematográfico Gregorio Belinchón."
             }
         ]
     },
@@ -18291,14 +18152,7 @@ const movies = [
             "Cine independiente USA"
         ],
         "synopsis": "Tras usar un misterioso objeto para conquistar a su amor platónico, un romántico empedernido verá cumplido su mayor anhelo…, pero no tardará en descubrir el oscuro y siniestro precio de algunos deseos.",
-        "screenings": [
-            {
-                "cinema": "Academia de Cine",
-                "date": "2026-12-11",
-                "time": "19:00",
-                "version": "Encuentro tras la proyección con Inde Navarrette, moderado por Juan Carlos Fresnadillo"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "ana-y-los-lobos-1973",
@@ -18519,13 +18373,7 @@ const movies = [
             "Franquismo"
         ],
         "synopsis": "En 1939, Esperanza, una joven conservadora del Museo del Prado es interrogada por la desaparición de un cuadro que un coronel quiere incautar. Ochenta años después, su nieta Aurora busca sus restos en una de las fosas comunes del franquismo.",
-        "screenings": [
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-12-12",
-                "time": "12:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "gazelle-2025",
@@ -18634,13 +18482,7 @@ const movies = [
             "Cyberpunk"
         ],
         "synopsis": "Tras la desaparición de la Mayor Motoko Kusanagi, Batou, detective cyborg de la Seguridad Pública, investiga unos homicidios cometidos por androides diseñados para el sexo. La búsqueda del asesino acaba convirtiéndose en la lucha de Batou por aferrarse a lo que le queda de humanidad. Lo único que conserva Batou de su humanidad es el cerebro y el recuerdo de una mujer. De algún modo, está seguro de que ella continúa viva en algún lugar de la inmensidad de la Red…",
-        "screenings": [
-            {
-                "cinema": "Cines Verdi",
-                "date": "2026-12-11",
-                "time": "22:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "ernest-y-celestine-cuentos-de-invierno-2017",
@@ -19239,14 +19081,7 @@ const movies = [
             "Comedia"
         ],
         "synopsis": "Proyecciones incluidas en la sesión:\n\n'Cuatro perros' (Néstor Fernández | España, 2026, 9'): cuatro perros esperan a la salida de un supermercado y, hartos de quedarse fuera, deciden hacerse pasar por humanos disfrazándose con una gabardina, un sombrero y unas gafas de broma.\n\n'Blaise' (Jean-Paul Guigue, Dimitri Planchon | Francia, 2026, 81'): una sátira de clase y familia en animación cut-out sobre los miembros de la familia Savage y su hijo Blaise, de 16 años, quien se deja arrastrar por Joséphine a una revuelta tan violenta como absurda.",
-        "screenings": [
-            {
-                "cinema": "Cineteca Madrid",
-                "date": "2026-12-13",
-                "time": "20:00",
-                "version": "Sesión de clausura y entrega de premios. Con la presencia de Néstor Fernández"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "big-shark-2023",
@@ -19534,14 +19369,7 @@ const movies = [
             "Romance"
         ],
         "synopsis": "Un escritor que creía escribir sobre el futuro, en realidad estaba escribiendo sobre el pasado. En su novela, un misterioso tren salía de cuando en cuando con dirección al año 2046. Todos los que subían a él lo hacían con el mismo propósito: recobrar los recuerdos perdidos. Se decía que en 2046 nada cambiaba. Nadie sabía a ciencia cierta si eso era verdad, porque ninguno de los que viajaron regresó jamás. Con una excepción. Él estuvo allí. Se marchó voluntariamente. Quería cambiar.",
-        "screenings": [
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-12-10",
-                "time": "22:35",
-                "version": "Embajadores Río"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "la-tumba-de-las-luciernagas-1988",
@@ -19564,14 +19392,7 @@ const movies = [
             "Película de culto"
         ],
         "synopsis": "Segunda Guerra Mundial (1939-1945). Seita y Setsuko son hijos de un oficial de la marina japonesa que viven en Kobe. Un día, durante un bombardeo, no consiguen llegar a tiempo al búnker donde su madre los espera. Cuando después buscan a su madre, la encuentran malherida en la escuela, que ha sido convertida en un hospital de urgencia.",
-        "screenings": [
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-12-10",
-                "time": "22:30",
-                "version": "Embajadores Río"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "the-holiday-vacaciones-2006",
@@ -19608,20 +19429,28 @@ const movies = [
         "synopsis": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
         "screenings": [
             {
-                "cinema": "Cines Embajadores",
-                "date": "2026-12-11",
-                "time": "19:30",
-                "version": "Presentación con Sara Ruizo - Embajadores Río"
+                "cinema": "Kinépolis Ciudad de la Imagen",
+                "date": "2026-12-14",
+                "time": "17:50",
+                "version": "Doblada al español"
             },
             {
-                "cinema": "Cines Embajadores",
-                "date": "2026-12-12",
-                "time": "22:35"
+                "cinema": "Kinépolis Ciudad de la Imagen",
+                "date": "2026-12-15",
+                "time": "17:50",
+                "version": "Doblada al español"
             },
             {
-                "cinema": "Cines Embajadores",
-                "date": "2026-12-13",
-                "time": "22:30"
+                "cinema": "Kinépolis Ciudad de la Imagen",
+                "date": "2026-12-16",
+                "time": "17:50",
+                "version": "Doblada al español"
+            },
+            {
+                "cinema": "Kinépolis Ciudad de la Imagen",
+                "date": "2026-12-17",
+                "time": "17:50",
+                "version": "Doblada al español"
             }
         ]
     },
@@ -19660,14 +19489,7 @@ const movies = [
             "Espada y brujería"
         ],
         "synopsis": "Tras una larga y cruenta guerra, Uther Pendragon le ruega al mago Merlín que le ayude a seducir a la esposa de su nuevo aliado, el Duque de Cornwall. Merlín accede, pero a condición de que el fruto de esa unión le sea entregado. Esa misma noche, es concebido Arturo. Dieciocho años después, los nobles de un reino cuyo trono está vacante intentan apoderarse de Excalibur, la espada mágica que está incrustada en una piedra desde la muerte de Uther.",
-        "screenings": [
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-12-13",
-                "time": "11:45",
-                "version": "Presentación + proyección + coloquio - Embajadores Río"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "los-que-se-quedan-2023",
@@ -20288,13 +20110,7 @@ const movies = [
             "Comedia"
         ],
         "synopsis": "Madrid, 1880. La joven Angelina, prometida del formal Germán, se deja seducir por el apuesto Rodolfo y huye con él, arrojando sobre su familia una mancha imperdonable. El brigadier, guardián inflexible del honor familiar, sale con Germán en persecución de los amantes.",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-12-11",
-                "time": "19:00"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "occidente-y-sabotaje-1962",
@@ -20320,12 +20136,6 @@ const movies = [
         ],
         "synopsis": "Años 60. Ramón y Enrique son dos terroristas con un pasado republicano y afiliación en las Brigadas Internacionales. Llegarán a Madrid para llevar a cabo un atraco al Banco España e implicarse en actividades subversivas con la idea de desestabilizar el país. A medida que avanzan en sus planes se irán enfrentado a las fuerzas de seguridad.",
         "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-12-11",
-                "time": "20:30",
-                "version": "Copia restaurada por Filmoteca Española - Sesión precedida de presentación"
-            },
             {
                 "cinema": "Cine Doré",
                 "date": "2026-12-29",
@@ -20360,13 +20170,7 @@ const movies = [
             "Comedia dramática"
         ],
         "synopsis": "La historia de dos familias vecinas de una casa en la Praga de la década de los 60. Las ideologías que defienden son contrarias, procomunistas o anticomunistas, y eso les mantiene en permanente conflicto. Además, los padres y los hijos están separados por un abismo emocional y social. Para unos los hijos son unos rebeldes y para otros los padres son simplemente idiotas.",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-12-12",
-                "time": "17:30"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "romancero-marroqui-1939",
@@ -20386,12 +20190,6 @@ const movies = [
         ],
         "synopsis": "Documental que recoge el espíritu y el trabajo cotidiano de la familia del campesino Aalami. El recorrido de éste por la zona en busca de trabajo, su contacto con la ciudad, los zocos, las fiestas, los pueblos nómadas, su aislamiento en el ejército, y su intervención en la Guerra Civil Española. Tiene la intención de rendir homenaje a la participación del pueblo marroquí al lado de las tropas franquistas durante la contienda española.",
         "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-12-12",
-                "time": "19:00",
-                "version": "Sesión acompañada del cortometraje:\n\n¡En pie la juventud! (por la independencia de España) (1937, España, 17'): documental producido durante la Guerra Civil Española por el bando republicano, con el fin de animar a la movilización a los jóvenes españoles para luchar frente al avance de las tropas nacionales.\n\nDuración total de la sesión: 119'"
-            },
             {
                 "cinema": "Cine Doré",
                 "date": "2026-12-23",
@@ -20426,14 +20224,7 @@ const movies = [
             "Boxeo"
         ],
         "synopsis": "Alina, madre soltera romaní repudiada por su familia, vive en Hamburgo, en donde trata de sacar adelante a sus dos hijos. Descubrirá un ring en un sótano y conocerá a un antiguo boxeador, que le dejará entrenar para luchar y poder sacar adelante a su familia.",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-12-12",
-                "time": "20:30",
-                "version": "Presentación a cargo de Ismael Cortés y coloquio moderado por María García Mayo"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "naquerar-2026",
@@ -20452,14 +20243,7 @@ const movies = [
             "Baile"
         ],
         "synopsis": "Documental dirigido por José Romero y Patricio Hidalgo que recupera la historia de Camelamos naquerar (“queremos hablar”, en lenguaje caló) a través de imágenes de archivo, testimonios y nuevas interpretaciones. Creada en 1976 por el poeta José Heredia Maya y el bailaor y coreógrafo Mario Maya, esta obra unió poesía, danza y música para denunciar la discriminación sufrida por el colectivo gitano y reclamar el reconocimiento de su identidad cultural.",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-12-13",
-                "time": "17:30",
-                "version": "Sesión precedida de presentación a cargo de Ismael Cortés y de coloquio moderado por María García Mayo, con presencia del director José Romero"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "mientras-dure-la-guerra-2019",
@@ -20494,14 +20278,7 @@ const movies = [
             "Franquismo"
         ],
         "synopsis": "Salamanca, verano de 1936. Miguel de Unamuno, rector de la universidad, apoya públicamente la sublevación militar con la esperanza de que ponga orden en el país, y el gobierno republicano lo destituye. La detención y el fusilamiento de amigos y colegas le harán replantearse su postura.",
-        "screenings": [
-            {
-                "cinema": "Cine Doré",
-                "date": "2026-12-13",
-                "time": "20:30",
-                "version": "Sesión acompañada del cortometraje:\n\nFranco en Salamanca I y II (1937, 11'): materiales producidos para su oferta a noticiarios extranjeros. La banda sonora consta nada más de sonido ambiente y diálogos, lo que indica que en la mezcla final se pondría la locución en el idioma concreto del país al que fueran finalmente destinadas las imágenes.\n\nExisten dos versiones muy similares de esta obra:\n\nLa versión I \"A los niños alemanes\" recoge la recepción al embajador alemán en Salamanca, Franco trabajando en su despacho habla a la cámara, y termina con un pequeño discurso de la niña Carmen Franco Polo \"Carmencita\", que acaba con la frase \"un beso a todos los niños del mundo\".\n\nLa versión II \"A los niños españoles\" incluye los planos de Franco trabajando en su despacho y su discurso hablando a cámara. Además, la niña \"Carmencita\" da un pequeño discurso, que termina, a diferencia de la versión I, con la frase: \"¡Viva España!\"."
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "el-perro-que-no-calla-2021",
@@ -21031,14 +20808,7 @@ const movies = [
             "Documental"
         ],
         "synopsis": "Para quien convive con un angioedema hereditario, una rara enfermedad genética, la cotidianidad está marcada por la espera de un enemigo invisible: de repente, el cuerpo se inflama y se deforma sin previo aviso, justo como la metamorfosis de Mr. Hyde. Acompañado por la voz en off de Gianmarco Tognazzi, el documental entrelaza los testimonios íntimos de pacientes, familiares y médicos en cinco capítulos emotivos. Una narración intensa y necesaria que transforma la fragilidad en conciencia, celebrando el valor de reliliciencia y las nuevas esperanzas ofrecidas por la investigación científica.",
-        "screenings": [
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-12-11",
-                "time": "19:00",
-                "version": "Entrada libre hasta completar aforo"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "il-mut-il-cuet-e-il-vuarp-2025",
@@ -21054,14 +20824,7 @@ const movies = [
             "Documental"
         ],
         "synopsis": "Tres amigos con discapacidad – Narciso, comerciante de arte mudo, Paolo, ex atleta paralímpico cojo, y Marco, cantautor ciego – implican al director Stefano en un desafío fuera de lo común: grabar juntos una película western real entre las montañas de Friuli. Una película documental abrumadora y auto irónica que juega con los lugares comunes y transforma la cámara en un extraordinario instrumento de libertad, amistad y rescate.",
-        "screenings": [
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-12-11",
-                "time": "20:30",
-                "version": "Entrada libre hasta completar el aforo"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "la-herencia-de-flora-2024",
@@ -21095,14 +20858,7 @@ const movies = [
             "Histórico"
         ],
         "synopsis": "Basada en hechos reales, retrata la vida de Flora Tristán, precursora del feminismo y de la defensa de los derechos sociales en el siglo XIX.",
-        "screenings": [
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-12-12",
-                "time": "17:00",
-                "version": "Presentación. Entrada libre hasta completar aforo"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "raiz-2024",
@@ -21126,14 +20882,7 @@ const movies = [
             "Drama"
         ],
         "synopsis": "Esta película propone un acercamiento a la cotidianidad del mundo andino desde la mirada de un niño quechua. Por ello, el universo que se construye tiene la marca de la ingenuidad y de la transparencia propias de la edad, desde una narración simple que permite atrapar la sensibilidad de las infancias.",
-        "screenings": [
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-12-12",
-                "time": "21:30",
-                "version": "Entrada libre hasta completar aforo"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "islandia-2023",
@@ -21158,14 +20907,7 @@ const movies = [
             "Drama"
         ],
         "synopsis": "Emilia es una joven viuda, que junto a su pequeña hija Irina, viaja por el río rumbo a Islandia en los años 50. Debido al bajo caudal, se quedan varadas en Santos, un pequeño poblado de la Amazonía peruana. El tiempo que permanecen allí es suficiente para que cambie el rumbo de sus vidas. Emilia se convierte en la primera maestra del pueblo. 50 años después, su legado permanece.",
-        "screenings": [
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-12-13",
-                "time": "21:00",
-                "version": "Entrada libre hasta completar aforo"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "fuga-2024",
@@ -21188,14 +20930,7 @@ const movies = [
             "Romance"
         ],
         "synopsis": "En el corazón de la Amazonia peruana, Saor, un joven indio andrógino, lleva un ataúd. Lleva a Valentina, su amante, de vuelta a su pueblo natal para enterrarla. Cuando Valentina dejó este pueblo hace años, antes de convertirse en cantante transexual en una ciudad lejana, la gente de aquí la conocía como Pol. El pasado y la muerte de Valentina siguen siendo un enigma.",
-        "screenings": [
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-12-13",
-                "time": "17:00",
-                "version": "Entrada libre hasta completar aforo"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "el-corazon-del-lobo-2025",
@@ -21222,14 +20957,7 @@ const movies = [
             "Thriller"
         ],
         "synopsis": "Aquiles, un niño amazónico, es secuestrado por el grupo terrorista Sendero Luminoso. A través de su testimonio, asistimos a su tránsito forzado de víctima a combatiente y a su desesperado intento por escapar.",
-        "screenings": [
-            {
-                "cinema": "Cine Estudio (Círculo de Bellas Artes)",
-                "date": "2026-12-13",
-                "time": "19:00",
-                "version": "Entrada libre hasta completar aforo"
-            }
-        ]
+        "screenings": []
     },
     {
         "id": "un-mundo-para-julius-2021",
@@ -21563,16 +21291,6 @@ const movies = [
         ],
         "synopsis": "Un verano, mientras cursa tercero de primaria, un chico callado llamado Tsubasa conoce a Kyotaro, el centro de admiración de la clase, y ambos se hacen íntimos amigos. Dentro de su pequeño mundo, comparten momentos irremplazables, hasta que un pequeño incidente rompe repentinamente su relación.",
         "screenings": [
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-12-11",
-                "time": "22:30"
-            },
-            {
-                "cinema": "Cines Embajadores",
-                "date": "2026-12-12",
-                "time": "22:35"
-            },
             {
                 "cinema": "Cines Embajadores",
                 "date": "2026-12-14",
@@ -22428,6 +22146,213 @@ const movies = [
                 "cinema": "Sala Berlanga",
                 "date": "2026-12-17",
                 "time": "20:30"
+            }
+        ]
+    },
+    {
+        "id": "la-bruja-2015",
+        "title": "La bruja",
+        "originalTitle": "The Witch",
+        "poster": "images/la-bruja-2015.jpg",
+        "director": "Robert Eggers",
+        "cast": [
+            "Anya Taylor-Joy",
+            "Ralph Ineson",
+            "Kate Dickie",
+            "Harvey Scrimshaw",
+            "Lucas Dawson",
+            "Ellie Grainger",
+            "Julian Richings",
+            "Bathsheba Garnett",
+            "Sarah Stephens",
+            "Jeff Smith"
+        ],
+        "year": 2015,
+        "duration": 92,
+        "country": "Estados Unidos",
+        "genres": [
+            "Terror",
+            "Drama"
+        ],
+        "synopsis": "Nueva Inglaterra, 1630. Un matrimonio de colonos cristianos, con cinco hijos, vive cerca de un bosque que, según las creencias populares, está dominado por el mal. Cuando el hijo recién nacido desaparece y los cultivos no crecen, los miembros de la familia se rebelan los unos contra los otros: un mal sobrenatural les acecha en el bosque cercano.",
+        "screenings": [
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2026-12-29",
+                "time": "20:15",
+                "version": "Embajadores Río"
+            }
+        ]
+    },
+    {
+        "id": "el-faro-2019",
+        "title": "El faro",
+        "originalTitle": "The Lighthouse",
+        "poster": "images/el-faro-2019.jpg",
+        "director": "Robert Eggers",
+        "cast": [
+            "Willem Dafoe",
+            "Robert Pattinson",
+            "Valeriia Karaman"
+        ],
+        "year": 2019,
+        "duration": 110,
+        "country": "Estados Unidos",
+        "genres": [
+            "Drama",
+            "Fantástico",
+            "Terror"
+        ],
+        "synopsis": "Una remota y misteriosa isla de Nueva Inglaterra en la década de 1890. El veterano farero Thomas Wake (Willem Dafoe) y su joven ayudante Ephraim Winslow (Robert Pattinson) deberán convivir durante cuatro semanas. Su objetivo será mantener el faro en buenas condiciones hasta que llegue el relevo que les permita volver a tierra. Pero las cosas se complicarán cuando surjan conflictos por jerarquías de poder entre ambos.",
+        "screenings": [
+            {
+                "cinema": "Cines Embajadores",
+                "date": "2027-01-04",
+                "time": "20:15",
+                "version": "Embajadores Río"
+            }
+        ]
+    },
+    {
+        "id": "rats-ano-225-despues-del-holocausto-1984",
+        "title": "Rats: Año 225, después del holocausto",
+        "originalTitle": "Rats: Notte di terrore",
+        "poster": "images/rats-ano-225-despues-del-holocausto-1984.jpg",
+        "director": "Bruno Mattei, Claudio Fragasso",
+        "cast": [
+            "Ottaviano Dell'Acqua",
+            "Geretta Geretta",
+            "Massimo Vanni",
+            "Gianni Franco",
+            "Ann-Gisel Glass",
+            "Jean-Christophe Brétigniere",
+            "Fausto Lombardi",
+            "Henry Luciani",
+            "Cindy Leadbetter",
+            "Christian Fremont"
+        ],
+        "year": 1984,
+        "duration": 97,
+        "country": "Italia",
+        "genres": [
+            "Terror",
+            "Ciencia ficción"
+        ],
+        "synopsis": "En el año 2230, 225 años después de que el holocausto nuclear acabara con el planeta entero, la sociedad ha renacido dividida en dos facciones: una sociedad subterránea y los carroñeros arriba en los páramos. Un grupo de carroñeros llega a una ciudad infestada con ratas carnívoras...",
+        "screenings": [
+            {
+                "cinema": "mk2 Palacio de Hielo",
+                "date": "2027-02-06",
+                "time": "16:40"
+            }
+        ]
+    },
+    {
+        "id": "inframan-1975",
+        "title": "Inframan",
+        "originalTitle": "Zhong guo chao ren",
+        "poster": "images/inframan-1975.jpg",
+        "director": "Hua Shan",
+        "cast": [
+            "Danny Lee",
+            "Wang Hsieh",
+            "Yuan Man-Tzu",
+            "Terry Liu",
+            "Wen-Wei Lin",
+            "Fanny Leung",
+            "Bruce Le",
+            "Lau Cheun",
+            "Yuen Shun-Yi",
+            "Lo Wai",
+            "Chiang Yang"
+        ],
+        "year": 1975,
+        "duration": 88,
+        "country": "Hong Kong",
+        "genres": [
+            "Fantástico",
+            "Acción",
+            "Ciencia ficción"
+        ],
+        "synopsis": "El caos total sucede cuando algunos monstruos del centro de la Tierra son traídos a la superficie para pelear contra sus residentes. Afortunadamente, Inframan está allí para salvar la situación.",
+        "screenings": [
+            {
+                "cinema": "mk2 Palacio de Hielo",
+                "date": "2027-02-07",
+                "time": "16:30"
+            }
+        ]
+    },
+    {
+        "id": "cutrecon-16-maraton-zombiton-2027",
+        "title": "CutreCon 16: Maratón ZOMBITÓN con \"Zombie 3\" + \"Thunder Cops\" + Película Sorpresa",
+        "originalTitle": "Zombi 3 + Meng gui zhuang gui + Película Sorpresa",
+        "poster": "images/cutrecon-16-maraton-zombiton-2027.jpg",
+        "director": "Lucio Fulci, Bruno Mattei, Jeffrey Lau",
+        "cast": [
+            "Varios"
+        ],
+        "year": 1988,
+        "duration": 300,
+        "country": "Italia, Hong Kong",
+        "genres": [
+            "Terror",
+            "Acción",
+            "Comedia"
+        ],
+        "synopsis": "Los muertos vivientes tomarán la CUTRECON 16 en «ZOMBITÓN», una intensa maratón de tres películas que lleva el género zombi hasta las cotas más insospechadas del disparate. Incluye la versión íntegra y sin censura de «Zombie 3» (1988), accidentada despedida de Lucio Fulci del género con Bruno Mattei al frente de un rodaje caótico, y «Thunder Cops» (1989), enloquecida producción hongkonesa que mezcla kung-fu, cine policial, zombis, fantasmas, mafiosos y hechiceros. El título de la tercera película se anunciará próximamente.",
+        "screenings": [
+            {
+                "cinema": "mk2 Palacio de Hielo",
+                "date": "2027-02-07",
+                "time": "18:30",
+                "version": "CutreCon 16 - Maratón (3 películas)"
+            }
+        ]
+    },
+    {
+        "id": "el-gran-lebowski-1998",
+        "title": "El gran Lebowski",
+        "originalTitle": "The Big Lebowski",
+        "poster": "images/el-gran-lebowski-1998.jpg",
+        "director": "Joel Coen",
+        "cast": [
+            "Jeff Bridges",
+            "John Goodman",
+            "Julianne Moore",
+            "Steve Buscemi",
+            "David Huddleston",
+            "Philip Seymour Hoffman",
+            "Sam Elliott",
+            "Peter Stormare",
+            "John Turturro",
+            "Tara Reid",
+            "Ben Gazzara",
+            "Mark Pellegrino",
+            "Jon Polito",
+            "David Thewlis",
+            "Flea",
+            "Carlos Leon",
+            "Philip Moon",
+            "Torsten Voges",
+            "Jimmie Dale Gilmore",
+            "Jack Kehler",
+            "Richard Gant",
+            "Christian Clemenson"
+        ],
+        "year": 1998,
+        "duration": 117,
+        "country": "Estados Unidos",
+        "genres": [
+            "Comedia"
+        ],
+        "synopsis": "El Nota (Jeff Bridges), un vago que vive en Los Angeles, un día es confundido por un par de matones con el millonario Jeffrey Lebowski, con quien sólo comparte nombre y apellido.\n\nDespués de que orinen en su alfombra, el Nota decide ir a ver a \"El gran Lebowski\". De este encuentro surgirá un trato: el Nota recibirá una gran recompensa si consigue encontrar a la mujer del magnate.",
+        "screenings": [
+            {
+                "cinema": "Palacio de la prensa",
+                "date": "2027-01-28",
+                "time": "19:30",
+                "version": "Coloquio posterior con Ernesto Sevilla, @Guillevandrei, @Starringedu_ y @Huetemuchacho"
             }
         ]
     },
