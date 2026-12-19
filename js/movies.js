@@ -15538,6 +15538,12 @@ const movies = [
                 "time": "21:45",
                 "version": "Presentación"
 
+            },
+            {
+                "cinema": "Casa América",
+                "date": "2027-01-12",
+                "time": "18:00",
+                "version": "Coloquio posterior con Meritxell Colell"
             }
         ]
     },
@@ -22353,6 +22359,470 @@ const movies = [
                 "date": "2027-01-28",
                 "time": "19:30",
                 "version": "Coloquio posterior con Ernesto Sevilla, @Guillevandrei, @Starringedu_ y @Huetemuchacho"
+            }
+        ]
+    },
+    {
+        "id": "noche-de-paz-noche-de-muerte-2-1987",
+        "title": "Noche de paz, noche de muerte 2",
+        "originalTitle": "Silent Night, Deadly Night Part 2",
+        "poster": "images/noche-de-paz-noche-de-muerte-2-1987.jpg",
+        "director": "Lee Harry",
+        "cast": [
+            "Eric Freeman",
+            "James Newman",
+            "Elizabeth Kaitan",
+            "Jean Miller",
+            "Darrel Guilbeau",
+            "Brian Michael Henley",
+            "Corrine Gelfan",
+            "Michael Combatti",
+            "Kenneth Brian James",
+            "Ron Moriarty",
+            "Frank Novak",
+            "Randall Boffman"
+        ],
+        "year": 1987,
+        "duration": 88,
+        "country": "Estados Unidos",
+        "genres": [
+            "Terror",
+            "Comedia",
+            "Drama"
+        ],
+        "synopsis": "Rick, el hermano menor del asesino del hacha disfrazado de Santa Claus, revive los crímenes de su hermano mayor y sigue la tradición familiar.",
+        "screenings": [
+            {
+                "cinema": "Artistic Metropol",
+                "date": "2026-12-21",
+                "time": "22:00"
+            }
+        ]
+    },
+    {
+        "id": "no-abrir-hasta-navidad-1984",
+        "title": "No abrir hasta Navidad",
+        "originalTitle": "Don't Open Till Christmas",
+        "poster": "images/no-abrir-hasta-navidad-1984.jpg",
+        "director": "Edmund Purdom",
+        "cast": [
+            "Edmund Purdom",
+            "Alan Lake",
+            "Belinda Mayne",
+            "Mark Jones",
+            "Caroline Munro",
+            "Kelly Baker"
+        ],
+        "year": 1984,
+        "duration": 86,
+        "country": "Reino Unido",
+        "genres": [
+            "Terror",
+            "Slasher"
+        ],
+        "synopsis": "",
+        "screenings": [
+            {
+                "cinema": "Artistic Metropol",
+                "date": "2026-12-23",
+                "time": "22:00"
+            }
+        ]
+    },
+    {
+        "id": "robotia-2024",
+        "title": "Robotia, la película",
+        "originalTitle": "Robotia",
+        "poster": "images/robotia-2024.jpg",
+        "director": "Diego Cagide, Diego Lucero",
+        "cast": [
+            "Jon Plazaola",
+            "Leire Martínez"
+        ],
+        "year": 2024,
+        "duration": 84,
+        "country": "España",
+        "genres": [
+            "Animación",
+            "Infantil"
+        ],
+        "synopsis": "En un mundo habitado por androides que viven, sueñan y crecen, dos robots son construidos en la misma fábrica. Con los mismos materiales y al mismo tiempo. Pero van a pasar años antes de que puedan encontrarse. Alex, que tiene un aparente defecto de fabricación, es llevado por sus padres a un pueblo pequeño en las afueras, mientras Bibi crece en un entorno conservador y de enorme exigencia, controlada por padres y maestros. Alex y Bibi aman el fútbol. Él cree que no puede jugar. A ella no la dejan. Y sin embargo, junto a un grupo de robots maravilloso y delirante, van a encontrarse en una cancha de fútbol. Y cuando surge la posibilidad de apuntarse en un campeonato infantil, Alex y sus amigos van a hacer lo imposible para que Bibi participe, y les demuestre a todos lo que es capaz de hacer para alcanzar su sueño.",
+        "screenings": [
+            {
+                "cinema": "Casa de México",
+                "date": "2027-01-17",
+                "time": "12:00"
+            }
+        ]
+    },
+    {
+        "id": "robot-dreams-2023",
+        "title": "Robot Dreams",
+        "originalTitle": "Robot Dreams",
+        "poster": "images/robot-dreams-2023.jpg",
+        "director": "Pablo Berger",
+        "cast": [
+            "Animación"
+        ],
+        "year": 2023,
+        "duration": 102,
+        "country": "España",
+        "genres": [
+            "Animación",
+            "Ciencia ficción",
+            "Drama",
+            "Comedia"
+        ],
+        "synopsis": "Basada en la popular novela gráfica de Sara Varon. Dog es un perro solitario que vive en Manhattan. Un día decide construirse un robot, para que sea amigo. Su amistad crece, hasta hacerse inseparables, al ritmo del Nueva York de los 80. Una noche de verano, Dog, con gran pena, se ve obligado a abandonar al robot en la playa.",
+        "screenings": [
+            {
+                "cinema": "Casa de México",
+                "date": "2027-02-07",
+                "time": "12:00"
+            }
+        ]
+    },
+    {
+        "id": "el-angel-en-el-reloj-2017",
+        "title": "El ángel en el reloj",
+        "originalTitle": "El ángel en el reloj",
+        "poster": "images/el-angel-en-el-reloj-2017.jpg",
+        "director": "Miguel Ángel Uriegas",
+        "cast": [
+            "Zoe Mora",
+            "Erick Elías",
+            "Laura Flores",
+            "Mireya Mendoza",
+            "Leonardo de Lozanne",
+            "Camila Sodi"
+        ],
+        "year": 2017,
+        "duration": 88,
+        "country": "México",
+        "genres": [
+            "Animación",
+            "Fantástico",
+            "Drama"
+        ],
+        "synopsis": "",
+        "screenings": [
+            {
+                "cinema": "Casa de México",
+                "date": "2027-03-07",
+                "time": "17:00"
+            }
+        ]
+    },
+    {
+        "id": "un-reino-para-todos-nosotros-2023",
+        "title": "Un reino para todos nosotros",
+        "originalTitle": "Un reino para todos nosotros",
+        "poster": "images/un-reino-para-todos-nosotros-2023.jpg",
+        "director": "Miguel Ángel Uriegas",
+        "cast": [
+            "Animación"
+        ],
+        "year": 2023,
+        "duration": 86,
+        "country": "México",
+        "genres": [
+            "Animación"
+        ],
+        "synopsis": "Fran y Serendín son hermanos y viven en el Gran Arrabal. Ambos sueñan con algún día dejar su pueblo y viajar a El Reino, un paraíso en la tierra resguardado detrás de grandes murallas. Para eso tendrán que montar a La Bestia, una criatura enorme que los mercaderes usan para transportar mercancías hacia El Reino. Una situación inesperada complica los planes de Fran y Serendín, separándolos. Hermana y hermano emprenderán una aventura para encontrarse de nuevo y al mismo tiempo encontrarse a sí mismos, en un mundo fantástico dividido por fronteras visibles e invisibles.",
+        "screenings": [
+            {
+                "cinema": "Casa de México",
+                "date": "2027-05-09",
+                "time": "12:00"
+            }
+        ]
+    },
+    {
+        "id": "atrapa-la-bandera-2015",
+        "title": "Atrapa la bandera",
+        "originalTitle": "Atrapa la bandera",
+        "poster": "images/atrapa-la-bandera-2015.jpg",
+        "director": "Enrique Gato",
+        "cast": [
+            "Dani Rovira",
+            "Michelle Jenner",
+            "Carmen Calvell",
+            "Javier Balas",
+            "Camilo García",
+            "Marta Barbará",
+            "Fernando Cabrera"
+        ],
+        "year": 2015,
+        "duration": 97,
+        "country": "España",
+        "genres": [
+            "Animación",
+            "Aventuras",
+            "Comedia",
+            "Ciencia ficción"
+        ],
+        "synopsis": "Richard Carson, un ambicioso multimillonario, quiere apropiarse del satélite terrestre y explotar la fuente de energía limpia y real del futuro, el Helio 3. Para ello, deberá borrar de la Historia la gesta de los astronautas del Apolo XI y sus famosos primeros pasos por la Luna, algo que el 40% de la población mundial cree que es mentira. Y el único capaz de impedir que se salga con la suya es un simpático y decidido surfero de 12 años, Mike Goldwing. Con la ayuda de sus amigos -el friki Marty, la futura periodista Amy y un pequeño lagarto con aspiraciones de ser Godzilla-, viajan a la Luna acompañados por el abuelo de Mike, un antiguo astronauta que lleva años distanciado de su familia. Ahora está en las manos de Mike no sólo salvar el futuro de la Tierra, sino el de su propia familia.",
+        "screenings": [
+            {
+                "cinema": "Casa de México",
+                "date": "2027-06-13",
+                "time": "12:00"
+            }
+        ]
+    },
+    {
+        "id": "autos-porros-y-rocanrol-2025",
+        "title": "Autos, porros y rocanrol",
+        "originalTitle": "Autos, mota y rocanrol",
+        "poster": "images/autos-porros-y-rocanrol-2025.jpg",
+        "director": "José Manuel Cravioto",
+        "cast": [
+            "Alejandro Speitzer",
+            "Emiliano Zurita",
+            "Ianis Guerrero",
+            "Ruy Senderos",
+            "Juan Pablo de Santiago",
+            "Luis Curiel",
+            "Enrique Arrison",
+            "Alex Fernández",
+            "Fran Hevia",
+            "Mikel Mateos",
+            "Verónica Terán",
+            "Carlos Moreno Cravioto",
+            "Fermín Martínez",
+            "José Salof",
+            "Gabriel Angulo",
+            "Ana Sofía Gatica",
+            "Mercedes Hernández",
+            "Tiaré Scanda",
+            "Nicolasa Ortíz Monasterio",
+            "Amorita Rasgado",
+            "Carla Adell",
+            "Mao García",
+            "Luis Humberto Navejas",
+            "Pedro Damián",
+            "Brenda Moreno"
+        ],
+        "year": 2025,
+        "duration": 94,
+        "country": "México",
+        "genres": [
+            "Comedia",
+            "Falso documental",
+            "Música"
+        ],
+        "synopsis": "1971. Justino y el Negro querían organizar unas carreras de coches y un pequeño concierto. Pero todo salió mal y terminaron haciendo el concierto más grande de la historia de México: el festival de Avándaro, descrito por la prensa como «una asquerosa orgía hippie de encueramiento, mariguaniza, degenere sexual, mugre, pelos, sangre y muerte», suficiente para hundir el negocio y salir huyendo del país.",
+        "screenings": [
+            {
+                "cinema": "Casa de México",
+                "date": "2027-01-07",
+                "time": "19:00"
+            }
+        ]
+    },
+    {
+        "id": "las-mutaciones-2024",
+        "title": "Las mutaciones",
+        "originalTitle": "Las mutaciones",
+        "poster": "images/las-mutaciones-2024.jpg",
+        "director": "Jorge Ramírez Suárez",
+        "cast": [
+            "Tony Dalton",
+            "Mónica del Carmen",
+            "Vicky Araico",
+            "Verónica Langer",
+            "José Carriedo",
+            "Sophie Valencia",
+            "Bastian Calva"
+        ],
+        "year": 2024,
+        "duration": 122,
+        "country": "México",
+        "genres": [
+            "Drama"
+        ],
+        "synopsis": "Raúl, abogado, tiene que ser operado de urgencia y pierde la lengua y el habla. Esto cambia su vida y su relación con su esposa y sus hijos adolescentes. Elodia, la empleada doméstica, le regala un loro parlanchín que solo sabe decir leperadas. El loro se convierte en el interlocutor imaginario de Raúl y Elodia en su enfermera sui generis, quien le da más importancia a las curaciones milagrosas y a los rezos que a las posibilidades de la medicina.",
+        "screenings": [
+            {
+                "cinema": "Casa de México",
+                "date": "2027-01-08",
+                "time": "19:00"
+            }
+        ]
+    },
+    {
+        "id": "brigada-2045-2025",
+        "title": "Brigada 2045",
+        "originalTitle": "Brigada 2045",
+        "poster": "images/brigada-2045-2025.jpg",
+        "director": "Olivia Luengas",
+        "cast": [
+            "Documental"
+        ],
+        "year": 2025,
+        "duration": 105,
+        "country": "México",
+        "genres": [
+            "Documental"
+        ],
+        "synopsis": "En medio de una crisis de incendios forestales sin precedentes que rodea una gran ciudad latinoamericana, un equipo de bomberos forestales se une para combatir las llamas, lidiando tanto con una emergencia climática como con el colapso social.",
+        "screenings": [
+            {
+                "cinema": "Casa de México",
+                "date": "2027-01-09",
+                "time": "19:00"
+            }
+        ]
+    },
+    {
+        "id": "la-reserva-2025",
+        "title": "La reserva",
+        "originalTitle": "La reserva",
+        "poster": "images/la-reserva-2025.jpg",
+        "director": "Pablo Pérez Lombardini",
+        "cast": [
+            "Carolina Guzmán"
+        ],
+        "year": 2025,
+        "duration": 92,
+        "country": "México",
+        "genres": [
+            "Thriller"
+        ],
+        "synopsis": "Una guardabosques lucha por proteger el bosque que rodea su pueblo de la tala ilegal. Rodada con actores no profesionales, retrata la lucha real de los defensores del medio ambiente de toda América Latina contra la deforestación.",
+        "screenings": [
+            {
+                "cinema": "Casa de México",
+                "date": "2027-01-15",
+                "time": "19:00"
+            }
+        ]
+    },
+    {
+        "id": "el-sendero-azul-2025",
+        "title": "El sendero azul",
+        "originalTitle": "O Último Azul",
+        "poster": "images/el-sendero-azul-2025.jpg",
+        "director": "Gabriel Mascaro",
+        "cast": [
+            "Denise Weinberg",
+            "Rodrigo Santoro",
+            "Miriam Socarrás",
+            "Adanilo",
+            "Rosa Malagueta",
+            "Clarissa Pinheiro",
+            "Dimas Mendonça",
+            "Daniel Ferrat",
+            "Heitor Lóris",
+            "Rafael César",
+            "Isabela Catão",
+            "Daniela Reis",
+            "Diego Bauer",
+            "Aldenor Santos",
+            "Tony Ferreira",
+            "Karol Medeiros",
+            "Erismar Fernandes Rodrigues",
+            "Júlia Kahane",
+            "Robson Ney",
+            "Luana Brandão",
+            "Italo Rui",
+            "Amanda Costa",
+            "Italo Bruce",
+            "Matheus Sabbá",
+            "Paulo Queiroz",
+            "Wallace Abreu",
+            "Jôce Mendes",
+            "Rhuann Gabriel",
+            "Arthur Gabriel",
+            "Maria Alice",
+            "Ana Oliveira",
+            "Maurício Santtos",
+            "Klindson Cruz",
+            "Isadora Gibson"
+        ],
+        "year": 2025,
+        "duration": 86,
+        "country": "Brasil, México",
+        "genres": [
+            "Aventuras",
+            "Drama",
+            "Fantástico",
+            "Ciencia ficción"
+        ],
+        "synopsis": "Tereza, de 77 años, ha vivido siempre en una pequeña ciudad industrial de Brasil. Un día recibe una notificación oficial del gobierno para trasladarse a una colonia remota, creada para que los jubilados pasen sus 'últimos años' y así dejar espacio a los más jóvenes para que sigan siendo plenamente productivos. Pero en lugar de aceptar este destino impuesto, Tereza se rebela y decide embarcarse en un viaje transformador por el Amazonas para cumplir un último deseo antes de que le arrebaten su libertad. Esto marcará su vida para siempre.",
+        "screenings": [
+            {
+                "cinema": "Casa de México",
+                "date": "2027-01-16",
+                "time": "19:00"
+            }
+        ]
+    },
+    {
+        "id": "cocodrilos-2025",
+        "title": "Cocodrilos",
+        "originalTitle": "Cocodrilos",
+        "poster": "images/cocodrilos-2025.jpg",
+        "director": "J. Xavier Velasco",
+        "cast": [
+            "Hoze Meléndez",
+            "Arcelia Ramírez",
+            "Mayra Sérbulo",
+            "Carlos Aragón",
+            "Aída López",
+            "Teresita Sánchez",
+            "Hamlet Ramírez",
+            "Manuel Cruz Vivas",
+            "Karem Momo Ruiz",
+            "Carlos Ortega",
+            "Manuel Domínguez",
+            "Cristian Carballido"
+        ],
+        "year": 2025,
+        "duration": 103,
+        "country": "México",
+        "genres": [
+            "Drama",
+            "Thriller"
+        ],
+        "synopsis": "Un joven fotoperiodista de la ciudad de Veracruz, México, arriesgará su vida para descubrir una verdad estremecedora tras asumir la investigación que su amiga y mentora periodista dejó inconclusa al caer víctima del crimen organizado.",
+        "screenings": [
+            {
+                "cinema": "Casa de México",
+                "date": "2027-01-29",
+                "time": "19:00"
+            }
+        ]
+    },
+    {
+        "id": "mujeres-del-alba-2023",
+        "title": "Mujeres del alba",
+        "originalTitle": "Mujeres del alba",
+        "poster": "images/mujeres-del-alba-2023.jpg",
+        "director": "Jimena Montemayor",
+        "cast": [
+            "Valeria Torres",
+            "Shaula Ponce",
+            "Chantal Frias",
+            "Yolanda Abbud L.",
+            "Myriam Bravo",
+            "Yoshira Escárrega",
+            "Catalina López",
+            "Yadira Pérez",
+            "Berenice Mastretta"
+        ],
+        "year": 2023,
+        "duration": 95,
+        "country": "México",
+        "genres": [
+            "Drama"
+        ],
+        "synopsis": "1965, Chihuahua México. Un grupo de mujeres lucha por cambiar un país, enseñando el amor a una causa y a quienes la encarnan.",
+        "screenings": [
+            {
+                "cinema": "Casa de México",
+                "date": "2027-01-30",
+                "time": "19:00"
             }
         ]
     },
